@@ -35,9 +35,10 @@ def setup():
     label(ax, 8.55, 4.68, f"{review} is our assumption.", 17, bold=True)
     label(ax, .55, 5.63, "What we can use", 23, bold=True)
     label(ax, .55, 6.24, "Public country Top 10", 23)
-    label(ax, .55, 6.81, "Entry within the release window", 16, color=GREEN)
+    label(ax, .55, 6.81, "Entry = in a country's Top 10 within 8 weeks of release", 16, color=GREEN)
     label(ax, 8.55, 5.63, "What we cannot measure", 23, bold=True)
     label(ax, 8.55, 6.24, "Viewers, revenue or promotion", 22)
+    label(ax, 8.55, 7.48, "The list sets an order to review,\nnot a go/no-go decision.", 16, color=GREEN)
     label(ax, .55, 8.33, "Industry example: Netflix Technology Blog (2020)", 12, color=GREEN)
     save(fig, "r_02_review_scope")
 
@@ -62,7 +63,8 @@ def timeline():
         period = row["set"].split("released ")[1].replace("-", "–")
         label(ax, x + .21, y + 1.62, f"Titles released {period}", 16)
     label(ax, .55, 7.54, f"Tangerines decision date: {lead.decision_date}", 19, bold=True)
-    label(ax, .55, 8.15, "Previously explored; not an independent evaluation", 17, color=GREEN)
+    label(ax, .55, 8.01, "Only titles whose 8-week window closed by the decision date are used.", 17, bold=True)
+    label(ax, .55, 8.48, "Previously explored; not an independent evaluation", 17, color=GREEN)
     save(fig, "r_03_sample_timeline")
 
 
@@ -76,7 +78,7 @@ def language_regions():
     frame = frame.set_index(["language", "region"])
     fig, ax = canvas(2, TITLES[4])
     label(ax, .55, 1.63, "Overseas entry rates by title language and market region", 18, color=GREEN)
-    start, step, row_step = 3.22, 1.52, .47
+    start, step, row_step = 3.22, 1.52, .44
     for col, region in enumerate(region_labels):
         label(ax, start + col * step + .70, 2.36, region, 14, bold=True, align="center")
     for index, (code, name) in enumerate(languages.items()):
@@ -88,9 +90,11 @@ def language_regions():
             x = start + col * step
             focus = index < 2 and col == 0
             shade = to_hex(colormaps["Greens"](min(.86, .10 + row.rate * .86)))
-            box(ax, x, y, 1.43, .42, GOLD if focus else shade)
+            box(ax, x, y, 1.43, .40, GOLD if focus else shade)
             label(ax, x + .715, y + .25, f"{row.rate:.0%}", 16, align="center", bold=focus,
                   color="white" if not focus and row.rate > .53 else INK)
+    german_n = frame.loc[("de", regions[0]), "n_titles"]
+    label(ax, .55, 7.72, f"Languages with few titles have wide intervals (e.g. German, n={german_n}).", 12)
     for x, code in ((.55, "ko"), (8.10, "en")):
         row = frame.loc[(code, regions[0])]
         box(ax, x, 8.00, 7.34, .61, GOLD)
@@ -121,13 +125,16 @@ def reach_contrast():
         label(ax, x + 2.48, 4.61, count, 44, bold=True, color=GREEN)
         label(ax, x + 2.48, 5.13, "Overseas markets entered", 17)
     label(ax, .55, 6.02, f"Shared market: {names.loc[common.item()]}", 22, bold=True, color=GREEN)
-    label(ax, .55, 6.68, f"Overseas markets entered · {entries.n.sum()} titles", 16, bold=True)
+    under_ten = entries.loc[entries.markets.isin(["0", "1-4", "5-9"]), "n"].sum() / entries.n.sum()
+    label(ax, .55, 7.09, f"{under_ten:.0%} entered fewer than 10\noverseas markets", 20, bold=True, color=GREEN)
+    ax.plot([5.95, 5.95, 9.72, 9.72], [6.64, 6.49, 6.49, 6.64], lw=1.5, color=GREEN)
     for index, row in enumerate(entries.itertuples()):
         x, height = 5.95 + index * 1.52, row.n / entries.n.max() * 1.22
         box(ax, x, 8.15 - height, .73, height, GREEN if index < 3 else "#869b87")
         label(ax, x + .365, 7.94 - height, row.n, 12, align="center")
         label(ax, x + .365, 8.45, row.markets.replace("-", "–"), 12, align="center")
     label(ax, .55, 8.42, "Posters: TMDB", 12, color=GREEN)
+    label(ax, 10.1, 8.76, "Overseas markets entered (2022–23 titles)", 12, align="center")
     save(fig, "r_05_reach_contrast")
 
 
