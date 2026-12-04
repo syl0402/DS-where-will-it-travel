@@ -203,5 +203,239 @@
    "torch": "2.15.0+cpu"
   },
   "all_text_sha256": "1ef535c154ff3ab50438bc6d5a56c5423aad67791fc14813ef19a74dd0afa818"
+ },
+ "rq1": {
+  "rows": [
+   {
+    "group": "overall",
+    "method": "G",
+    "n": 234,
+    "top5_corr": 0.2864,
+    "rest_corr": 0.184505,
+    "diff": 0.101895,
+    "ci_lo": 0.085994,
+    "ci_hi": 0.119635,
+    "n_group": null,
+    "excluded_zero": null,
+    "excluded_all": null
+   },
+   {
+    "group": "en-US",
+    "method": "G",
+    "n": 125,
+    "top5_corr": 0.229399,
+    "rest_corr": 0.087996,
+    "diff": 0.141402,
+    "ci_lo": 0.11535,
+    "ci_hi": 0.167129,
+    "n_group": 185.0,
+    "excluded_zero": 54.0,
+    "excluded_all": 6.0
+   },
+   {
+    "group": "ko-KR",
+    "method": "G",
+    "n": 31,
+    "top5_corr": 0.43231,
+    "rest_corr": 0.345882,
+    "diff": 0.086428,
+    "ci_lo": 0.057402,
+    "ci_hi": 0.114302,
+    "n_group": 35.0,
+    "excluded_zero": 3.0,
+    "excluded_all": 1.0
+   },
+   {
+    "group": "en-GB",
+    "method": "G",
+    "n": 27,
+    "top5_corr": 0.084068,
+    "rest_corr": 0.07249,
+    "diff": 0.011578,
+    "ci_lo": -0.019213,
+    "ci_hi": 0.040366,
+    "n_group": 35.0,
+    "excluded_zero": 8.0,
+    "excluded_all": 0.0
+   },
+   {
+    "group": "es-ES",
+    "method": "G",
+    "n": 20,
+    "top5_corr": 0.23123,
+    "rest_corr": 0.176836,
+    "diff": 0.054394,
+    "ci_lo": 0.003732,
+    "ci_hi": 0.106816,
+    "n_group": 28.0,
+    "excluded_zero": 8.0,
+    "excluded_all": 0.0
+   },
+   {
+    "group": "ja-JP",
+    "method": "G",
+    "n": 13,
+    "top5_corr": 0.361532,
+    "rest_corr": 0.31108,
+    "diff": 0.050452,
+    "ci_lo": -0.070519,
+    "ci_hi": 0.156748,
+    "n_group": 24.0,
+    "excluded_zero": 11.0,
+    "excluded_all": 0.0
+   },
+   {
+    "group": "hi-IN",
+    "method": "G",
+    "n": 18,
+    "top5_corr": 0.741488,
+    "rest_corr": 0.661903,
+    "diff": 0.079584,
+    "ci_lo": 0.048595,
+    "ci_hi": 0.106755,
+    "n_group": 20.0,
+    "excluded_zero": 2.0,
+    "excluded_all": 0.0
+   },
+   {
+    "group": "overall",
+    "method": "G+T",
+    "n": 234,
+    "top5_corr": 0.309267,
+    "rest_corr": 0.181105,
+    "diff": 0.128162,
+    "ci_lo": 0.111896,
+    "ci_hi": 0.145207,
+    "n_group": null,
+    "excluded_zero": null,
+    "excluded_all": null
+   },
+   {
+    "group": "en-US",
+    "method": "G+T",
+    "n": 125,
+    "top5_corr": 0.265655,
+    "rest_corr": 0.086473,
+    "diff": 0.179182,
+    "ci_lo": 0.153821,
+    "ci_hi": 0.20416,
+    "n_group": 185.0,
+    "excluded_zero": 54.0,
+    "excluded_all": 6.0
+   },
+   {
+    "group": "ko-KR",
+    "method": "G+T",
+    "n": 31,
+    "top5_corr": 0.429671,
+    "rest_corr": 0.346409,
+    "diff": 0.083262,
+    "ci_lo": 0.042781,
+    "ci_hi": 0.12531,
+    "n_group": 35.0,
+    "excluded_zero": 3.0,
+    "excluded_all": 1.0
+   },
+   {
+    "group": "en-GB",
+    "method": "G+T",
+    "n": 27,
+    "top5_corr": 0.09001,
+    "rest_corr": 0.071076,
+    "diff": 0.018934,
+    "ci_lo": -0.020842,
+    "ci_hi": 0.057083,
+    "n_group": 35.0,
+    "excluded_zero": 8.0,
+    "excluded_all": 0.0
+   },
+   {
+    "group": "es-ES",
+    "method": "G+T",
+    "n": 20,
+    "top5_corr": 0.21366,
+    "rest_corr": 0.18311,
+    "diff": 0.03055,
+    "ci_lo": -0.01268,
+    "ci_hi": 0.07459,
+    "n_group": 28.0,
+    "excluded_zero": 8.0,
+    "excluded_all": 0.0
+   },
+   {
+    "group": "ja-JP",
+    "method": "G+T",
+    "n": 13,
+    "top5_corr": 0.427154,
+    "rest_corr": 0.264207,
+    "diff": 0.162948,
+    "ci_lo": 0.085644,
+    "ci_hi": 0.241614,
+    "n_group": 24.0,
+    "excluded_zero": 11.0,
+    "excluded_all": 0.0
+   },
+   {
+    "group": "hi-IN",
+    "method": "G+T",
+    "n": 18,
+    "top5_corr": 0.754744,
+    "rest_corr": 0.65638,
+    "diff": 0.098364,
+    "ci_lo": 0.059011,
+    "ci_hi": 0.13602,
+    "n_group": 20.0,
+    "excluded_zero": 2.0,
+    "excluded_all": 0.0
+   }
+  ],
+  "groups": {
+   "en-US": {
+    "n_group": 185,
+    "n_used": 125,
+    "excluded_zero": 54,
+    "excluded_all": 6
+   },
+   "ko-KR": {
+    "n_group": 35,
+    "n_used": 31,
+    "excluded_zero": 3,
+    "excluded_all": 1
+   },
+   "en-GB": {
+    "n_group": 35,
+    "n_used": 27,
+    "excluded_zero": 8,
+    "excluded_all": 0
+   },
+   "es-ES": {
+    "n_group": 28,
+    "n_used": 20,
+    "excluded_zero": 8,
+    "excluded_all": 0
+   },
+   "ja-JP": {
+    "n_group": 24,
+    "n_used": 13,
+    "excluded_zero": 11,
+    "excluded_all": 0
+   },
+   "hi-IN": {
+    "n_group": 20,
+    "n_used": 18,
+    "excluded_zero": 2,
+    "excluded_all": 0
+   }
+  },
+  "positive_groups": {
+   "G": 6,
+   "G+T": 6
+  },
+  "poster_case": {
+   "tmdb_id": 131305,
+   "name": "Celebrity",
+   "n_top5_changed": 3
+  },
+  "note": "descriptive interval conditional on fixed pairs and market means"
  }
 }
