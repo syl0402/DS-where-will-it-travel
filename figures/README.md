@@ -3,7 +3,7 @@
 
 ## Codex 지침
 - **담당자의 여섯 질문(Q1~Q6)이 이야기의 축이다**(team_guide/presentation_guide.md). 모든 장 위쪽에 같은 모양의 작은 질문 띠를 두고, 제목은 기법 이름이 아니라 담당자의 질문이나 답으로 쓴다. 화면 문구는 team_guide/slide_copy.md(최신). 모델에는 쉬운 이름을 붙인다: M0 Base list, M1 + Language & country, M2 + Genre, M3 + Comparables
-- 이야기 순서와 장별 그림은 docs/project_plan.md 9절. 장 번호와 문구가 다르면 slide_copy.md가 우선. **발표를 이끄는 작품은 폭싹 속았수다(When Life Gives You Tangerines, lead_*.csv)**: 1장(결과 숨김) → 8장(인도네시아 한 칸) → 9장(순위 변화, 적중 숨김) → 12장 카드(결과 공개) → 14장. 규칙으로 고른 3편(case_*.csv)과 EDA·RQ1 사례는 바꾸지 않으며 13장 비교 그림과 부록에서 쓴다. 12장에는 "Chosen for familiarity; an illustration, not evidence"를 적는다
+- 이야기 순서와 장별 그림은 docs/project_plan.md 9절. 장 번호와 문구가 다르면 slide_copy.md가 우선. **발표를 이끄는 작품은 폭싹 속았수다(When Life Gives You Tangerines, lead_*.csv)**: 1장(결과 숨김) → 8장(인도네시아 한 칸) → 9장(순위 변화, 적중 숨김) → 12장 카드(결과 공개) → 14장. 규칙으로 고른 3편(case_*.csv)과 EDA·RQ1 사례는 바꾸지 않으며 13장 비교 그림과 부록에서 쓴다. 12장은 간결한 두 상태(12a 결과 숨김, 12b 공개)이고 9-2절의 모든 구역을 담은 전체 카드는 부록. 12b에는 "Chosen for familiarity; an illustration, not evidence"를 적는다
 - 카드: 9-2절의 구역을 모두 넣는다. 확률·신뢰도 표시 금지, 순위로 표시. 유사도는 "얼마나 닮았나"로만 쓴다
 - RQ2 그림은 "10곳 중 몇 곳"으로 쓰고 무작위와 상한을 함께 그린다. 시장 10칸 도식 포함
 - 포스터는 TMDB 출처를 적고, 없으면 제목 상자로 대신한다
@@ -64,3 +64,27 @@
 RQ1 포스터 사례: Celebrity (rq1_poster_case.csv, 규칙으로 선정). 같은 기간 작품의 사후 비교(Mask Girl은 Celebrity보다 늦게 공개)라고 표시하고, Mask Girl의 5위→1위를 강조. 슬라이드 7: 표본 흐름 502→327→234편, 전체 행에 +0.13 [0.11, 0.15]. poster_path는 TMDB 경로, 이미지는 posters/에 내려받는다(4단계). G 상위 3: Somebody, Daily Dose of Sunshine, Doona! / G+T 상위 3: Mask Girl, Doona!, Remarriage & Desires.
 
 ## 최종 그림
+
+| 장 | 파일 (PNG + SVG) | 원본 | 메시지 |
+|---|---|---|---|
+| 1 | `r_01_tangerines_prerelease` | `lead_titles`의 작품 메타데이터, TMDB 포스터, `team_guide/slide_copy.md` | 공개 전 상황을 가정하고 담당자의 질문 네 개를 순서대로 제시한다. 작품의 진입과 적중은 공개하지 않는다. |
+| 2 | `r_02_review_scope` | `market_names`, `lead_titles`, `slide_copy.md` | 93개 후보에서 처음 검토할 10곳으로 문제를 좁힌다. |
+| 3 | `r_03_sample_timeline` | `sample_timeline`, `lead_titles` | 검증용 학습·검증과 최종 학습의 구성을 구분하고 결정일을 표시한다. |
+| 4 | `r_04_language_region_heatmap` | `eda_language_region` | 동아시아·동남아시아의 한국어와 영어 작품 진입률 및 구간을 강조한다. |
+| 5 | `r_05_reach_contrast` | `eda_contrast_pair`, `eda_entry_counts`, `market_names`, `results.json`, TMDB 포스터 | 극단 사례 두 작품의 진입 범위 차이와 공통 시장을 제시한다. |
+| 6 | `r_06_synopsis_comparison` | `rq1_poster_case`, TMDB 포스터 | Celebrity의 장르 기준과 장르·줄거리 기준 상위 작품을 대조한다. |
+| 7 | `r_07_rq1_association` | `rq1_groups`, `sample_timeline` | 묶음별 상관 차이와 기술적 구간 및 표본 흐름을 표시한다. |
+| 8 | `r_08_tangerines_indonesia` | `lead_evidence`, `lead_ranks`, `market_names` | 인도네시아 순위 86→3→1과 그때 사용한 이력 정보를 단계별로 읽는다. 유사작 이력은 참고이며 실제 진입은 공개하지 않는다. |
+| 9 | `r_09_tangerines_rank_changes` | `lead_ranks`, `market_names` | 상위 10곳 목록에서 바뀐 시장 수는 10→1→0이다. 선은 목록에 남은 시장의 순위 이동을 나타낸다. |
+| 10 | `r_10_hits_per_ten` | `rq2_metrics`, `rq2_diffs`, `results.json` | 평가 작품 453편의 평균 적중 수와 M2−M0의 짝지은 비교를 강조하고, M3−M2의 구간을 0선과 함께 제시한다. |
+| 11 | `r_11_paired_model_complexity` | `model_complexity`, `rq2_metrics`, `rq2_diffs`, `rq3_groups`, `results.json` | 같은 입력을 쓴 ANN과 M3의 짝지은 적중 차이를 제시한다. 평가 작품은 453편이며 구간은 0을 포함한다. |
+| 12a | `r_12a_tangerines_card` | `lead_titles`, `lead_ranks`, `lead_comparables`, `market_names`, TMDB 포스터 | M2 검토 목록과 참고 작품을 소개한다. 작품의 진입과 적중은 공개하지 않는다. |
+| 12b | `r_12b_tangerines_reveal` | 12a 원본 및 `rq2_hits_distribution`, `results.json` | 같은 위치에서 M0 1/10, M2 10/10을 공개한다. 친숙함으로 고른 사례임을 밝히고 전체 453편의 적중 분포를 병기한다. |
+| 13 | `r_13_rule_selected_cases` | `case_compare`, `case_titles`, `lead_titles`, `results.json`, TMDB 포스터 | 규칙 선정 세 작품의 M0→M2 적중을 비교하고 친숙한 대표작은 다른 표식으로 구분한다. |
+| 14 | `r_14_review_workflow` | `lead_ranks`, `lead_comparables`, `market_names`, `slide_copy.md` | 첫 장의 네 질문에 답하고 검토 목록의 활용 순서를 제안한다. |
+| A1 | `r_A1_tangerines_full_card` | 12b 원본 및 `lead_evidence` | 상세 이력과 참고 작품 정보를 보여 준다. M2가 쓰는 이력값과 M3 순위·유사작 이력 참고값을 구분한다. |
+| A2 | `r_A2_cashero_full_card` | `case_titles`, `case_ranks`, `case_evidence`, `case_comparables`, `market_names`, `rq2_hits_distribution`, `results.json`, TMDB 포스터 | 121편 중 50% 위치 작품의 상세 카드. |
+| A3 | `r_A3_the_royals_full_card` | A2와 같은 원본 | 121편 중 75% 위치 작품의 상세 카드. |
+| A4 | `r_A4_heweliusz_full_card` | A2와 같은 원본 | 121편 중 25% 위치 작품의 상세 카드. |
+
+1장·12장·A1은 `scripts/viz/lead_slides.py`, 8–11장은 `scripts/viz/model_slides.py`, 2–7장·13–14장·A2–A4는 `scripts/viz/story_slides.py`로 생성한다.

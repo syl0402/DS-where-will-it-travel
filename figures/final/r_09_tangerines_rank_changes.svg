@@ -1,0 +1,671 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1152pt" height="648pt" viewBox="0 0 1152 648" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-04T13:14:42.059641</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 648 
+L 1152 648 
+L 1152 0 
+L 0 0 
+z
+" style="fill: #f8f6ef"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 0 0 
+L 1152 0 
+L 1152 44.64 
+L 0 44.64 
+z
+" clip-path="url(#p263d322db1)" style="fill: #20312a"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 776.16 8.64 
+L 1022.4 8.64 
+L 1022.4 36 
+L 776.16 36 
+z
+" clip-path="url(#p263d322db1)" style="fill: #f6dda1"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 71.28 176.4 
+L 280.8 176.4 
+L 280.8 208.08 
+L 71.28 208.08 
+z
+" clip-path="url(#p263d322db1)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 71.28 212.4 
+L 280.8 212.4 
+L 280.8 244.08 
+L 71.28 244.08 
+z
+" clip-path="url(#p263d322db1)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 71.28 248.4 
+L 280.8 248.4 
+L 280.8 280.08 
+L 71.28 280.08 
+z
+" clip-path="url(#p263d322db1)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 71.28 284.4 
+L 280.8 284.4 
+L 280.8 316.08 
+L 71.28 316.08 
+z
+" clip-path="url(#p263d322db1)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 71.28 320.4 
+L 280.8 320.4 
+L 280.8 352.08 
+L 71.28 352.08 
+z
+" clip-path="url(#p263d322db1)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 71.28 356.4 
+L 280.8 356.4 
+L 280.8 388.08 
+L 71.28 388.08 
+z
+" clip-path="url(#p263d322db1)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 71.28 392.4 
+L 280.8 392.4 
+L 280.8 424.08 
+L 71.28 424.08 
+z
+" clip-path="url(#p263d322db1)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 71.28 428.4 
+L 280.8 428.4 
+L 280.8 460.08 
+L 71.28 460.08 
+z
+" clip-path="url(#p263d322db1)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 71.28 464.4 
+L 280.8 464.4 
+L 280.8 496.08 
+L 71.28 496.08 
+z
+" clip-path="url(#p263d322db1)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 71.28 500.4 
+L 280.8 500.4 
+L 280.8 532.08 
+L 71.28 532.08 
+z
+" clip-path="url(#p263d322db1)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 348.48 176.4 
+L 558 176.4 
+L 558 208.08 
+L 348.48 208.08 
+z
+" clip-path="url(#p263d322db1)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 348.48 212.4 
+L 558 212.4 
+L 558 244.08 
+L 348.48 244.08 
+z
+" clip-path="url(#p263d322db1)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 348.48 248.4 
+L 558 248.4 
+L 558 280.08 
+L 348.48 280.08 
+z
+" clip-path="url(#p263d322db1)" style="fill: #f6dda1"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 348.48 284.4 
+L 558 284.4 
+L 558 316.08 
+L 348.48 316.08 
+z
+" clip-path="url(#p263d322db1)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 348.48 320.4 
+L 558 320.4 
+L 558 352.08 
+L 348.48 352.08 
+z
+" clip-path="url(#p263d322db1)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 348.48 356.4 
+L 558 356.4 
+L 558 388.08 
+L 348.48 388.08 
+z
+" clip-path="url(#p263d322db1)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 348.48 392.4 
+L 558 392.4 
+L 558 424.08 
+L 348.48 424.08 
+z
+" clip-path="url(#p263d322db1)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 348.48 428.4 
+L 558 428.4 
+L 558 460.08 
+L 348.48 460.08 
+z
+" clip-path="url(#p263d322db1)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 348.48 464.4 
+L 558 464.4 
+L 558 496.08 
+L 348.48 496.08 
+z
+" clip-path="url(#p263d322db1)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 348.48 500.4 
+L 558 500.4 
+L 558 532.08 
+L 348.48 532.08 
+z
+" clip-path="url(#p263d322db1)" style="fill: #f6dda1"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 625.68 176.4 
+L 835.2 176.4 
+L 835.2 208.08 
+L 625.68 208.08 
+z
+" clip-path="url(#p263d322db1)" style="fill: #f6dda1"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 625.68 212.4 
+L 835.2 212.4 
+L 835.2 244.08 
+L 625.68 244.08 
+z
+" clip-path="url(#p263d322db1)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 625.68 248.4 
+L 835.2 248.4 
+L 835.2 280.08 
+L 625.68 280.08 
+z
+" clip-path="url(#p263d322db1)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 625.68 284.4 
+L 835.2 284.4 
+L 835.2 316.08 
+L 625.68 316.08 
+z
+" clip-path="url(#p263d322db1)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 625.68 320.4 
+L 835.2 320.4 
+L 835.2 352.08 
+L 625.68 352.08 
+z
+" clip-path="url(#p263d322db1)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 625.68 356.4 
+L 835.2 356.4 
+L 835.2 388.08 
+L 625.68 388.08 
+z
+" clip-path="url(#p263d322db1)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_30">
+    <path d="M 625.68 392.4 
+L 835.2 392.4 
+L 835.2 424.08 
+L 625.68 424.08 
+z
+" clip-path="url(#p263d322db1)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_31">
+    <path d="M 625.68 428.4 
+L 835.2 428.4 
+L 835.2 460.08 
+L 625.68 460.08 
+z
+" clip-path="url(#p263d322db1)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_32">
+    <path d="M 625.68 464.4 
+L 835.2 464.4 
+L 835.2 496.08 
+L 625.68 496.08 
+z
+" clip-path="url(#p263d322db1)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_33">
+    <path d="M 625.68 500.4 
+L 835.2 500.4 
+L 835.2 532.08 
+L 625.68 532.08 
+z
+" clip-path="url(#p263d322db1)" style="fill: #f6dda1"/>
+   </g>
+   <g id="patch_34">
+    <path d="M 902.88 176.4 
+L 1112.4 176.4 
+L 1112.4 208.08 
+L 902.88 208.08 
+z
+" clip-path="url(#p263d322db1)" style="fill: #f6dda1"/>
+   </g>
+   <g id="patch_35">
+    <path d="M 902.88 212.4 
+L 1112.4 212.4 
+L 1112.4 244.08 
+L 902.88 244.08 
+z
+" clip-path="url(#p263d322db1)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_36">
+    <path d="M 902.88 248.4 
+L 1112.4 248.4 
+L 1112.4 280.08 
+L 902.88 280.08 
+z
+" clip-path="url(#p263d322db1)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_37">
+    <path d="M 902.88 284.4 
+L 1112.4 284.4 
+L 1112.4 316.08 
+L 902.88 316.08 
+z
+" clip-path="url(#p263d322db1)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_38">
+    <path d="M 902.88 320.4 
+L 1112.4 320.4 
+L 1112.4 352.08 
+L 902.88 352.08 
+z
+" clip-path="url(#p263d322db1)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_39">
+    <path d="M 902.88 356.4 
+L 1112.4 356.4 
+L 1112.4 388.08 
+L 902.88 388.08 
+z
+" clip-path="url(#p263d322db1)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_40">
+    <path d="M 902.88 392.4 
+L 1112.4 392.4 
+L 1112.4 424.08 
+L 902.88 424.08 
+z
+" clip-path="url(#p263d322db1)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_41">
+    <path d="M 902.88 428.4 
+L 1112.4 428.4 
+L 1112.4 460.08 
+L 902.88 460.08 
+z
+" clip-path="url(#p263d322db1)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_42">
+    <path d="M 902.88 464.4 
+L 1112.4 464.4 
+L 1112.4 496.08 
+L 902.88 496.08 
+z
+" clip-path="url(#p263d322db1)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_43">
+    <path d="M 902.88 500.4 
+L 1112.4 500.4 
+L 1112.4 532.08 
+L 902.88 532.08 
+z
+" clip-path="url(#p263d322db1)" style="fill: #e8eee5"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 558 408.24 
+L 625.68 408.24 
+" clip-path="url(#p263d322db1)" style="fill: none; stroke: #728f7a; stroke-width: 1.35; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 558 444.24 
+L 625.68 444.24 
+" clip-path="url(#p263d322db1)" style="fill: none; stroke: #728f7a; stroke-width: 1.35; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 558 336.24 
+L 625.68 300.24 
+" clip-path="url(#p263d322db1)" style="fill: none; stroke: #728f7a; stroke-width: 1.35; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 558 480.24 
+L 625.68 480.24 
+" clip-path="url(#p263d322db1)" style="fill: none; stroke: #728f7a; stroke-width: 1.35; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 558 300.24 
+L 625.68 336.24 
+" clip-path="url(#p263d322db1)" style="fill: none; stroke: #728f7a; stroke-width: 1.35; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 558 228.24 
+L 625.68 264.24 
+" clip-path="url(#p263d322db1)" style="fill: none; stroke: #728f7a; stroke-width: 1.35; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 558 192.24 
+L 625.68 228.24 
+" clip-path="url(#p263d322db1)" style="fill: none; stroke: #728f7a; stroke-width: 1.35; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 558 372.24 
+L 625.68 372.24 
+" clip-path="url(#p263d322db1)" style="fill: none; stroke: #728f7a; stroke-width: 1.35; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 558 264.24 
+L 625.68 192.24 
+" clip-path="url(#p263d322db1)" style="fill: none; stroke: #728f7a; stroke-width: 1.35; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 835.2 408.24 
+L 902.88 408.24 
+" clip-path="url(#p263d322db1)" style="fill: none; stroke: #728f7a; stroke-width: 1.35; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 835.2 444.24 
+L 902.88 444.24 
+" clip-path="url(#p263d322db1)" style="fill: none; stroke: #728f7a; stroke-width: 1.35; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 835.2 300.24 
+L 902.88 336.24 
+" clip-path="url(#p263d322db1)" style="fill: none; stroke: #728f7a; stroke-width: 1.35; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 835.2 480.24 
+L 902.88 480.24 
+" clip-path="url(#p263d322db1)" style="fill: none; stroke: #728f7a; stroke-width: 1.35; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 835.2 336.24 
+L 902.88 372.24 
+" clip-path="url(#p263d322db1)" style="fill: none; stroke: #728f7a; stroke-width: 1.35; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 835.2 516.24 
+L 902.88 516.24 
+" clip-path="url(#p263d322db1)" style="fill: none; stroke: #728f7a; stroke-width: 1.35; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_16">
+    <path d="M 835.2 264.24 
+L 902.88 264.24 
+" clip-path="url(#p263d322db1)" style="fill: none; stroke: #728f7a; stroke-width: 1.35; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_17">
+    <path d="M 835.2 228.24 
+L 902.88 228.24 
+" clip-path="url(#p263d322db1)" style="fill: none; stroke: #728f7a; stroke-width: 1.35; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_18">
+    <path d="M 835.2 372.24 
+L 902.88 300.24 
+" clip-path="url(#p263d322db1)" style="fill: none; stroke: #728f7a; stroke-width: 1.35; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_19">
+    <path d="M 835.2 192.24 
+L 902.88 192.24 
+" clip-path="url(#p263d322db1)" style="fill: none; stroke: #728f7a; stroke-width: 1.35; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #ffffff" x="37.44" y="27" transform="rotate(-0 37.44 27)">WHERE WILL IT TRAVEL?</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #d9e4db" x="672.48" y="27" transform="rotate(-0 672.48 27)">Q1</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #d9e4db" x="712.8" y="27" transform="rotate(-0 712.8 27)">Q2</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #d9e4db" x="753.12" y="27" transform="rotate(-0 753.12 27)">Q3</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="785.52" y="27" transform="rotate(-0 785.52 27)">Q4  Which information works?</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #d9e4db" x="1049.04" y="27" transform="rotate(-0 1049.04 27)">Q5</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #d9e4db" x="1089.36" y="27" transform="rotate(-0 1089.36 27)">Q6</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 30px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="37.44" y="92.100937" transform="rotate(-0 37.44 92.100937)">How the top 10 changes as information is added</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="71.28" y="139.32" transform="rotate(-0 71.28 139.32)">M0  Base list</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="80.64" y="196.92" transform="rotate(-0 80.64 196.92)">Martinique</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #20312a" x="58.32" y="196.92" transform="rotate(-0 58.32 196.92)">1</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="80.64" y="232.92" transform="rotate(-0 80.64 232.92)">New Caledonia</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #20312a" x="58.32" y="232.92" transform="rotate(-0 58.32 232.92)">2</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="80.64" y="268.92" transform="rotate(-0 80.64 268.92)">Guadeloupe</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #20312a" x="58.32" y="268.92" transform="rotate(-0 58.32 268.92)">3</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="80.64" y="304.92" transform="rotate(-0 80.64 304.92)">Canada</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #20312a" x="58.32" y="304.92" transform="rotate(-0 58.32 304.92)">4</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="80.64" y="340.92" transform="rotate(-0 80.64 340.92)">Malta</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #20312a" x="58.32" y="340.92" transform="rotate(-0 58.32 340.92)">5</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="80.64" y="376.92" transform="rotate(-0 80.64 376.92)">Slovakia</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #20312a" x="58.32" y="376.92" transform="rotate(-0 58.32 376.92)">6</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="80.64" y="412.92" transform="rotate(-0 80.64 412.92)">Réunion</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #20312a" x="58.32" y="412.92" transform="rotate(-0 58.32 412.92)">7</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="80.64" y="448.92" transform="rotate(-0 80.64 448.92)">United Arab Emirates</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #20312a" x="58.32" y="448.92" transform="rotate(-0 58.32 448.92)">8</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="80.64" y="484.92" transform="rotate(-0 80.64 484.92)">Mauritius</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #20312a" x="58.32" y="484.92" transform="rotate(-0 58.32 484.92)">9</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="80.64" y="520.92" transform="rotate(-0 80.64 520.92)">Hungary</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #20312a" x="58.32" y="520.92" transform="rotate(-0 58.32 520.92)">10</text>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="348.48" y="127.08" transform="rotate(-0 348.48 127.08)">M1</text>
+   </g>
+   <g id="text_31">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="348.48" y="151.56" transform="rotate(-0 348.48 151.56)">+ Language &amp; country</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="357.84" y="196.92" transform="rotate(-0 357.84 196.92)">Singapore</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="357.84" y="232.92" transform="rotate(-0 357.84 232.92)">Hong Kong</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="357.84" y="268.92" transform="rotate(-0 357.84 268.92)">Indonesia</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="357.84" y="304.92" transform="rotate(-0 357.84 304.92)">Malaysia</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="357.84" y="340.92" transform="rotate(-0 357.84 340.92)">Vietnam</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="357.84" y="376.92" transform="rotate(-0 357.84 376.92)">Thailand</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="357.84" y="412.92" transform="rotate(-0 357.84 412.92)">Philippines</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="357.84" y="448.92" transform="rotate(-0 357.84 448.92)">Taiwan</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="357.84" y="484.92" transform="rotate(-0 357.84 484.92)">Qatar</text>
+   </g>
+   <g id="text_41">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="357.84" y="520.92" transform="rotate(-0 357.84 520.92)">Japan · out</text>
+   </g>
+   <g id="text_42">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="625.68" y="139.32" transform="rotate(-0 625.68 139.32)">M2  + Genre</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="635.04" y="196.92" transform="rotate(-0 635.04 196.92)">Indonesia</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="635.04" y="232.92" transform="rotate(-0 635.04 232.92)">Singapore</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="635.04" y="268.92" transform="rotate(-0 635.04 268.92)">Hong Kong</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="635.04" y="304.92" transform="rotate(-0 635.04 304.92)">Vietnam</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="635.04" y="340.92" transform="rotate(-0 635.04 340.92)">Malaysia</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="635.04" y="376.92" transform="rotate(-0 635.04 376.92)">Thailand</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="635.04" y="412.92" transform="rotate(-0 635.04 412.92)">Philippines</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="635.04" y="448.92" transform="rotate(-0 635.04 448.92)">Taiwan</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="635.04" y="484.92" transform="rotate(-0 635.04 484.92)">Qatar</text>
+   </g>
+   <g id="text_52">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="635.04" y="520.92" transform="rotate(-0 635.04 520.92)">Saudi Arabia · in</text>
+   </g>
+   <g id="text_53">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="902.88" y="139.32" transform="rotate(-0 902.88 139.32)">M3  + Comparables</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #32664f" x="902.88" y="162.36" transform="rotate(-0 902.88 162.36)">Reference only</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="912.24" y="196.92" transform="rotate(-0 912.24 196.92)">Indonesia</text>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="912.24" y="232.92" transform="rotate(-0 912.24 232.92)">Singapore</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="912.24" y="268.92" transform="rotate(-0 912.24 268.92)">Hong Kong</text>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="912.24" y="304.92" transform="rotate(-0 912.24 304.92)">Thailand</text>
+   </g>
+   <g id="text_59">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="912.24" y="340.92" transform="rotate(-0 912.24 340.92)">Vietnam</text>
+   </g>
+   <g id="text_60">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="912.24" y="376.92" transform="rotate(-0 912.24 376.92)">Malaysia</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="912.24" y="412.92" transform="rotate(-0 912.24 412.92)">Philippines</text>
+   </g>
+   <g id="text_62">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="912.24" y="448.92" transform="rotate(-0 912.24 448.92)">Taiwan</text>
+   </g>
+   <g id="text_63">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="912.24" y="484.92" transform="rotate(-0 912.24 484.92)">Qatar</text>
+   </g>
+   <g id="text_64">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="912.24" y="520.92" transform="rotate(-0 912.24 520.92)">Saudi Arabia</text>
+   </g>
+   <g id="text_65">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #32664f" x="314.64" y="566.28" transform="rotate(-0 314.64 566.28)">10 replaced</text>
+   </g>
+   <g id="text_66">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #32664f" x="591.84" y="566.28" transform="rotate(-0 591.84 566.28)">1 replaced</text>
+   </g>
+   <g id="text_67">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #32664f" x="869.04" y="566.28" transform="rotate(-0 869.04 566.28)">0 replaced</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p263d322db1">
+   <rect x="0" y="0" width="1152" height="648"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1152pt" height="648pt" viewBox="0 0 1152 648" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-04T13:17:01.286483</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 648 
+L 1152 648 
+L 1152 0 
+L 0 0 
+z
+" style="fill: #f8f6ef"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 0 0 
+L 1152 0 
+L 1152 44.64 
+L 0 44.64 
+z
+" clip-path="url(#p355f90009c)" style="fill: #20312a"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 655.2 8.64 
+L 901.44 8.64 
+L 901.44 36 
+L 655.2 36 
+z
+" clip-path="url(#p355f90009c)" style="fill: #f6dda1"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 39.6 164.88 
+L 287.28 164.88 
+L 287.28 501.12 
+L 39.6 501.12 
+z
+" clip-path="url(#p355f90009c)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 313.92 164.88 
+L 561.6 164.88 
+L 561.6 316.08 
+L 313.92 316.08 
+z
+" clip-path="url(#p355f90009c)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 588.24 164.88 
+L 835.92 164.88 
+L 835.92 316.08 
+L 588.24 316.08 
+z
+" clip-path="url(#p355f90009c)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 313.92 343.44 
+L 835.92 343.44 
+L 835.92 501.12 
+L 313.92 501.12 
+z
+" clip-path="url(#p355f90009c)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 862.56 164.88 
+L 1110.24 164.88 
+L 1110.24 501.12 
+L 862.56 501.12 
+z
+" clip-path="url(#p355f90009c)" style="fill: #f6dda1"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #ffffff" x="37.44" y="27" transform="rotate(-0 37.44 27)">WHERE WILL IT TRAVEL?</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="664.56" y="27" transform="rotate(-0 664.56 27)">Q1  Which markets first?</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #d9e4db" x="928.08" y="27" transform="rotate(-0 928.08 27)">Q2</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #d9e4db" x="968.4" y="27" transform="rotate(-0 968.4 27)">Q3</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #d9e4db" x="1008.72" y="27" transform="rotate(-0 1008.72 27)">Q4</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #d9e4db" x="1049.04" y="27" transform="rotate(-0 1049.04 27)">Q5</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #d9e4db" x="1089.36" y="27" transform="rotate(-0 1089.36 27)">Q6</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 30px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="37.44" y="92.100937" transform="rotate(-0 37.44 92.100937)">Past titles only: what we knew at the decision date</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="54.72" y="199.08" transform="rotate(-0 54.72 199.08)">History only</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 32px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #32664f" x="54.72" y="248.04" transform="rotate(-0 54.72 248.04)">148</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="54.72" y="286.2" transform="rotate(-0 54.72 286.2)">Titles released 2021H2</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="329.04" y="199.08" transform="rotate(-0 329.04 199.08)">Validation training</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 32px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #32664f" x="329.04" y="248.04" transform="rotate(-0 329.04 248.04)">253</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="329.04" y="286.2" transform="rotate(-0 329.04 286.2)">Titles released 2022</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="603.36" y="199.08" transform="rotate(-0 603.36 199.08)">Validation</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 32px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #32664f" x="603.36" y="248.04" transform="rotate(-0 603.36 248.04)">203</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="603.36" y="286.2" transform="rotate(-0 603.36 286.2)">Titles released 2023</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="329.04" y="377.64" transform="rotate(-0 329.04 377.64)">Final training</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 32px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #32664f" x="329.04" y="426.6" transform="rotate(-0 329.04 426.6)">502</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="329.04" y="464.76" transform="rotate(-0 329.04 464.76)">Titles released 2022–23</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="877.68" y="199.08" transform="rotate(-0 877.68 199.08)">Evaluation</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 32px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #32664f" x="877.68" y="248.04" transform="rotate(-0 877.68 248.04)">453</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="877.68" y="286.2" transform="rotate(-0 877.68 286.2)">Titles released 2024–25</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="39.6" y="547.56" transform="rotate(-0 39.6 547.56)">Tangerines decision date: 2025-01-01</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #32664f" x="39.6" y="591.48" transform="rotate(-0 39.6 591.48)">Previously explored; not an independent evaluation</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p355f90009c">
+   <rect x="0" y="0" width="1152" height="648"/>
+  </clipPath>
+ </defs>
+</svg>
