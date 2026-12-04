@@ -25,4 +25,4 @@
 | docs/reference_code/s4_features_original.py | beyond-borders | 참고만. **군집은 쓰지 않고, 자국 칸 제외는 새로 구현** |
 | viz_style, course_*, review_prompt, team_guide_rules | born-local | 그대로 |
 
-원본이 필요하면 읽기만: beyond-borders/data/raw/tmdb_cache, raw/netflix. 이전 결과·그림·슬라이드·2026 자료는 가져오지 않았다. git 저장소는 아직 만들지 않았다.
+원본이 필요하면 읽기만: beyond-borders/data/raw/tmdb_cache, raw/netflix. 이전 결과·그림·슬라이드·2026 자료는 가져오지 않았다. Git 원격(비공개): https://github.com/syl0402/DS-where-will-it-travel
