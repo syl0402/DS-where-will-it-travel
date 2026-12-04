@@ -187,9 +187,9 @@ EXACT = {
     "●  M0 Base list": "●  M0 기본 목록", "●  M2 Review list": "●  M2 검토 목록",
     # slide 14
     "How to build and use the review list": "검토 목록을 만들고 쓰는 법",
-    "Qatar and Saudi Arabia are on the list": "카타르와 사우디아라비아가 목록에 있음",
+    "Qatar (Middle East) is on the list": "카타르(중동)가 목록에 있음",
     "A Time Called You, Doona!, Love to Hate You (reference only)": "너의 시간 속으로, 이두나!, 연애대전 (참고용)",
-    "The Indonesia team": "인도네시아 담당 지역팀",
+    "The Singapore team": "싱가포르 담당 지역팀",
     "Our proposal; not tested.": "우리의 제안이며, 검증하지 않았습니다.",
     "Build the\nM1 list": "M1 목록\n만들기", "Look at\nsimilar titles": "비슷한 작품\n살펴보기",
     "Check availability,\ndubbing and promotion\nwith the team": "지역팀과 함께\n공개 여부, 더빙,\n홍보 확인하기",
@@ -242,8 +242,8 @@ EXACT.update({  # slides 10, 11 and 14 after the model-choice revision
     "M3: 12 coefficients; ANN: 1,045 parameters in total": "M3 계수 12개, ANN 파라미터 모두 1,045개",
     "Start: M1 list · Extension: M2 (+ genre, episodes) ·\nOn hold: comparables, synopsis embeddings, neural networks (gain not confirmed)":
         "우선 도입: M1 목록 · 확장 대안: M2 (+ 장르·회차) ·\n보류: 유사작, 줄거리 임베딩, 신경망 (이득 확인 안 됨)",
-    "Answers above: the Tangerines list shown earlier. The M1 list also hit 10 of 10.":
-        "위 답은 앞에서 본 폭싹 속았수다 목록. M1 목록도 10곳 모두 적중.",
+    "Answers above: the M1 list (10 of 10 hit). The M2 list shown earlier starts with Indonesia.":
+        "위 답은 M1 목록(10곳 모두 적중). 앞에서 본 M2 목록은 인도네시아가 1위.",
     "Start with language, country and region history; add genre as an extension.": "언어·제작국·지역 이력부터 쓰고, 장르는 확장으로 더한다.",
     "Availability and promotion unobserved; the pre-set rule was applied to evaluation-period results, so performance may be slightly optimistic.":
         "제공 여부와 홍보는 관측하지 못했고, 미리 정한 규칙을 평가 기간 결과로 적용해 성과가 다소 낙관적일 수 있음.",

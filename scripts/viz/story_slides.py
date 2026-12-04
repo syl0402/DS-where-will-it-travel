@@ -235,14 +235,14 @@ def cases():
 
 
 def action_plan():
-    shortlist = rank_data().nsmallest(10, "rank_M2")
+    shortlist = rank_data().nsmallest(10, "rank_M1")  # the recommended model's list
     later = shortlist.loc[shortlist.name.isin(["Qatar", "Saudi Arabia"]), "name"].tolist()
     refs = read("lead_comparables").sort_values("rank")["name"].tolist()
-    if len(later) != 2 or len(refs) != 3 or shortlist.iloc[0]["name"] != "Indonesia":
+    if later != ["Qatar"] or len(refs) != 3 or shortlist.iloc[0]["name"] != "Singapore":
         raise ValueError("Saved market list differs from the closing answers")
     answers = (
         f"{', '.join(shortlist.name.iloc[:3])}… ({len(shortlist)} markets)",
-        f"{' and '.join(later)} are on the list",
+        f"{later[0]} (Middle East) is on the list",
         f"{', '.join(refs)} (reference only)",
         f"The {shortlist.iloc[0]['name']} team",
     )
@@ -257,7 +257,7 @@ def action_plan():
              "Check availability,\ndubbing and promotion\nwith the team", "Record\nand update")
     lead_hits = read("lead_titles", ["hits_M1"]).iloc[0]
     label(ax, .55, 4.39, "Our proposal; not tested.", 14, color=GREEN)
-    label(ax, 15.45, 4.39, f"Answers above: the Tangerines list shown earlier. The M1 list also hit {int(lead_hits.hits_M1)} of 10.",
+    label(ax, 15.45, 4.39, f"Answers above: the M1 list ({int(lead_hits.hits_M1)} of 10 hit). The M2 list shown earlier starts with Indonesia.",
           14, color=GREEN, align="right")
     for index, step in enumerate(steps):
         x = .55 + index * 3.79

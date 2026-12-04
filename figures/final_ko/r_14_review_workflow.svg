@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-04T16:18:22.456228</dc:date>
+    <dc:date>2026-12-04T16:42:45.124145</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -35,7 +35,7 @@ L 1152 0
 L 1152 44.64 
 L 0 44.64 
 z
-" clip-path="url(#p05ae0d7d57)" style="fill: #20312a"/>
+" clip-path="url(#p10bc9a6311)" style="fill: #20312a"/>
    </g>
    <g id="patch_3">
     <path d="M 856.8 8.64 
@@ -43,7 +43,7 @@ L 1103.04 8.64
 L 1103.04 36 
 L 856.8 36 
 z
-" clip-path="url(#p05ae0d7d57)" style="fill: #f6dda1"/>
+" clip-path="url(#p10bc9a6311)" style="fill: #f6dda1"/>
    </g>
    <g id="patch_4">
     <path d="M 39.6 118.08 
@@ -51,7 +51,7 @@ L 1112.4 118.08
 L 1112.4 158.4 
 L 39.6 158.4 
 z
-" clip-path="url(#p05ae0d7d57)" style="fill: #e8eee5"/>
+" clip-path="url(#p10bc9a6311)" style="fill: #e8eee5"/>
    </g>
    <g id="patch_5">
     <path d="M 52.56 125.28 
@@ -59,7 +59,7 @@ L 57.6 125.28
 L 57.6 151.2 
 L 52.56 151.2 
 z
-" clip-path="url(#p05ae0d7d57)" style="fill: #32664f"/>
+" clip-path="url(#p10bc9a6311)" style="fill: #32664f"/>
    </g>
    <g id="patch_6">
     <path d="M 39.6 164.16 
@@ -67,7 +67,7 @@ L 1112.4 164.16
 L 1112.4 204.48 
 L 39.6 204.48 
 z
-" clip-path="url(#p05ae0d7d57)" style="fill: #f0eee4"/>
+" clip-path="url(#p10bc9a6311)" style="fill: #f0eee4"/>
    </g>
    <g id="patch_7">
     <path d="M 52.56 171.36 
@@ -75,7 +75,7 @@ L 57.6 171.36
 L 57.6 197.28 
 L 52.56 197.28 
 z
-" clip-path="url(#p05ae0d7d57)" style="fill: #32664f"/>
+" clip-path="url(#p10bc9a6311)" style="fill: #32664f"/>
    </g>
    <g id="patch_8">
     <path d="M 39.6 210.24 
@@ -83,7 +83,7 @@ L 1112.4 210.24
 L 1112.4 250.56 
 L 39.6 250.56 
 z
-" clip-path="url(#p05ae0d7d57)" style="fill: #e8eee5"/>
+" clip-path="url(#p10bc9a6311)" style="fill: #e8eee5"/>
    </g>
    <g id="patch_9">
     <path d="M 52.56 217.44 
@@ -91,7 +91,7 @@ L 57.6 217.44
 L 57.6 243.36 
 L 52.56 243.36 
 z
-" clip-path="url(#p05ae0d7d57)" style="fill: #32664f"/>
+" clip-path="url(#p10bc9a6311)" style="fill: #32664f"/>
    </g>
    <g id="patch_10">
     <path d="M 39.6 256.32 
@@ -99,7 +99,7 @@ L 1112.4 256.32
 L 1112.4 296.64 
 L 39.6 296.64 
 z
-" clip-path="url(#p05ae0d7d57)" style="fill: #f0eee4"/>
+" clip-path="url(#p10bc9a6311)" style="fill: #f0eee4"/>
    </g>
    <g id="patch_11">
     <path d="M 52.56 263.52 
@@ -107,7 +107,7 @@ L 57.6 263.52
 L 57.6 289.44 
 L 52.56 289.44 
 z
-" clip-path="url(#p05ae0d7d57)" style="fill: #32664f"/>
+" clip-path="url(#p10bc9a6311)" style="fill: #32664f"/>
    </g>
    <g id="patch_12">
     <path d="M 39.6 331.92 
@@ -115,7 +115,7 @@ L 292.32 331.92
 L 292.32 414 
 L 39.6 414 
 z
-" clip-path="url(#p05ae0d7d57)" style="fill: #e8eee5"/>
+" clip-path="url(#p10bc9a6311)" style="fill: #e8eee5"/>
    </g>
    <g id="patch_13">
     <path d="M 312.48 331.92 
@@ -123,7 +123,7 @@ L 565.2 331.92
 L 565.2 414 
 L 312.48 414 
 z
-" clip-path="url(#p05ae0d7d57)" style="fill: #e8eee5"/>
+" clip-path="url(#p10bc9a6311)" style="fill: #e8eee5"/>
    </g>
    <g id="patch_14">
     <path d="M 585.36 331.92 
@@ -131,7 +131,7 @@ L 838.08 331.92
 L 838.08 414 
 L 585.36 414 
 z
-" clip-path="url(#p05ae0d7d57)" style="fill: #f6dda1"/>
+" clip-path="url(#p10bc9a6311)" style="fill: #f6dda1"/>
    </g>
    <g id="patch_15">
     <path d="M 858.24 331.92 
@@ -139,7 +139,7 @@ L 1110.96 331.92
 L 1110.96 414 
 L 858.24 414 
 z
-" clip-path="url(#p05ae0d7d57)" style="fill: #e8eee5"/>
+" clip-path="url(#p10bc9a6311)" style="fill: #e8eee5"/>
    </g>
    <g id="patch_16">
     <path d="M 39.6 431.28 
@@ -147,7 +147,7 @@ L 1112.4 431.28
 L 1112.4 499.68 
 L 39.6 499.68 
 z
-" clip-path="url(#p05ae0d7d57)" style="fill: #20312a"/>
+" clip-path="url(#p10bc9a6311)" style="fill: #20312a"/>
    </g>
    <g id="text_1">
     <text style="font-weight: 700; font-size: 12px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start; fill: #ffffff" x="37.44" y="27" transform="rotate(-0 37.44 27)">WHERE WILL IT TRAVEL?</text>
@@ -177,13 +177,13 @@ z
     <text style="font-weight: 700; font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="69.84" y="145.08" transform="rotate(-0 69.84 145.08)">어느 시장을 먼저 볼까?</text>
    </g>
    <g id="text_10">
-    <text style="font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start; fill: #32664f" x="534.24" y="145.08" transform="rotate(-0 534.24 145.08)">인도네시아, 싱가포르, 홍콩… (10곳)</text>
+    <text style="font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start; fill: #32664f" x="534.24" y="145.08" transform="rotate(-0 534.24 145.08)">싱가포르, 홍콩, 인도네시아… (10곳)</text>
    </g>
    <g id="text_11">
     <text style="font-weight: 700; font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="69.84" y="191.16" transform="rotate(-0 69.84 191.16)">가까운 나라 말고도 갈 만한 시장이 있을까?</text>
    </g>
    <g id="text_12">
-    <text style="font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start; fill: #32664f" x="534.24" y="191.16" transform="rotate(-0 534.24 191.16)">카타르와 사우디아라비아가 목록에 있음</text>
+    <text style="font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start; fill: #32664f" x="534.24" y="191.16" transform="rotate(-0 534.24 191.16)">카타르(중동)가 목록에 있음</text>
    </g>
    <g id="text_13">
     <text style="font-weight: 700; font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="69.84" y="237.24" transform="rotate(-0 69.84 237.24)">어떤 과거 작품을 참고할까?</text>
@@ -195,13 +195,13 @@ z
     <text style="font-weight: 700; font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="69.84" y="283.32" transform="rotate(-0 69.84 283.32)">어느 지역팀에 먼저 연락할까?</text>
    </g>
    <g id="text_16">
-    <text style="font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start; fill: #32664f" x="534.24" y="283.32" transform="rotate(-0 534.24 283.32)">인도네시아 담당 지역팀</text>
+    <text style="font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start; fill: #32664f" x="534.24" y="283.32" transform="rotate(-0 534.24 283.32)">싱가포르 담당 지역팀</text>
    </g>
    <g id="text_17">
     <text style="font-size: 14px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start; fill: #32664f" x="39.6" y="320.76" transform="rotate(-0 39.6 320.76)">우리의 제안이며, 검증하지 않았습니다.</text>
    </g>
    <g id="text_18">
-    <text style="font-size: 14px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: end; fill: #32664f" x="1112.4" y="320.76" transform="rotate(-0 1112.4 320.76)">위 답은 앞에서 본 폭싹 속았수다 목록. M1 목록도 10곳 모두 적중.</text>
+    <text style="font-size: 14px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: end; fill: #32664f" x="1112.4" y="320.76" transform="rotate(-0 1112.4 320.76)">위 답은 M1 목록(10곳 모두 적중). 앞에서 본 M2 목록은 인도네시아가 1위.</text>
    </g>
    <g id="text_19">
     <text style="font-weight: 700; font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #20312a" transform="translate(134.79625 369.55875)">M1 목록</text>
@@ -248,7 +248,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p05ae0d7d57">
+  <clipPath id="p10bc9a6311">
    <rect x="0" y="0" width="1152" height="648"/>
   </clipPath>
  </defs>
