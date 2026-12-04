@@ -36,6 +36,8 @@
 |---|---|---|
 | rq1_groups (n=234편) | 내용이 가까운 5편과의 진입 패턴 상관 0.31, 나머지 0.18, 차이 +0.13(기술적 구간 0.11~0.15) | 6개 묶음 모두 양(+)이지만 영국(+0.02)과 스페인(+0.03)은 작고 구간에 0이 있다. 줄거리를 더한 차이는 미국·일본·인도·영국에서 크고 한국·스페인에서는 G만 쓴 값보다 크지 않다. 예측 성과가 아니다 |
 
+부록 ann_curve (scripts/s3_fig.py): 선택된 ANN의 학습 손실은 30 epoch까지 줄지만 검증 손실은 24 epoch에서 가장 낮고 이후 약간 높다(0.487→0.490). 가벼운 과적합 신호이며 epoch는 고정값을 유지한다. 숫자는 figures/data/ann_curves.csv.
+
 RQ1 포스터 사례: Celebrity (rq1_poster_case.csv, 규칙으로 선정). 같은 기간 작품의 사후 비교(Mask Girl은 Celebrity보다 늦게 공개)라고 표시하고, Mask Girl의 5위→1위를 강조. 슬라이드 7: 표본 흐름 502→327→234편, 전체 행에 +0.13 [0.11, 0.15]. poster_path는 TMDB 경로, 이미지는 posters/에 내려받는다(4단계). G 상위 3: Somebody, Daily Dose of Sunshine, Doona! / G+T 상위 3: Mask Girl, Doona!, Remarriage & Desires.
 
 ## 최종 그림

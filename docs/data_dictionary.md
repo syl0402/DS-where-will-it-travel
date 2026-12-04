@@ -29,3 +29,5 @@
 
 ## 줄거리 임베딩 (1단계)
 data/processed/embeddings.parquet: tmdb_id, text_sha256, e0~e383 (정규화, 2021 하반기~2025년 1,267편, 빈 줄거리 7편은 NaN). 모델·revision·버전은 embeddings_meta.json과 results.json의 embedding. 잘린 줄거리 0편, 같은 줄거리 1쌍(Elite 단편 2편, 2021년). 다시 계산하지 않음(scripts/s1_embed.py가 덮어쓰기 거부).
+
+data/processed/posters.parquet: TMDB 포스터 경로(표시용). models.joblib: 재학습한 모형(main 502편, sens 541편), 해시는 results.json의 rq2_selection.

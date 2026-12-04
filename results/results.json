@@ -437,5 +437,112 @@
    "n_top5_changed": 3
   },
   "note": "descriptive interval conditional on fixed pairs and market means"
+ },
+ "rq2_selection": {
+  "valid_p10_by_k": {
+   "5": 0.5536945812807882,
+   "10": 0.5566502463054187,
+   "20": 0.5507389162561577
+  },
+  "k": 10,
+  "valid_p10_ann": {
+   "8/0.01": 0.5532019704433497,
+   "8/1": 0.5561576354679804,
+   "16/0.01": 0.5600985221674877,
+   "16/1": 0.5605911330049261
+  },
+  "ann": {
+   "nodes": 16,
+   "alpha": 1
+  },
+  "valid_p10_context": {
+   "M0": 0.3527093596059114,
+   "M1": 0.5374384236453201,
+   "M2": 0.5467980295566502,
+   "M3": 0.5566502463054187,
+   "M3a": 0.5541871921182266
+  },
+  "valid_context": {
+   "ceiling": 0.6610837438423645,
+   "random": 0.2888198757763975
+  },
+  "n_train": 253,
+  "n_valid": 203,
+  "n_refit": 502,
+  "closeness_cut": 0.7360747458161252,
+  "rq3_group_counts": {
+   "us_english": {
+    "near": 138,
+    "far": 1
+   },
+   "other": {
+    "near": 211,
+    "far": 103
+   }
+  },
+  "ann_curve": {
+   "epoch1": {
+    "train_loss": 0.62908,
+    "valid_loss": 0.68422
+   },
+   "epoch30": {
+    "train_loss": 0.38396,
+    "valid_loss": 0.48974
+   },
+   "best_valid_epoch": 24,
+   "best_valid_loss": 0.4868852175215256
+  },
+  "coefficients_standardised": {
+   "M1": {
+    "base": 0.002832,
+    "same_lang": 0.317455,
+    "same_region": 0.316884,
+    "h_lang": 0.167441,
+    "h_origin": 0.493348,
+    "w_lang": -0.031503,
+    "intercept": -1.338052
+   },
+   "M2": {
+    "base": -0.434716,
+    "same_lang": 0.605922,
+    "same_region": 0.154363,
+    "h_lang": 0.026306,
+    "h_origin": 0.747069,
+    "w_lang": -0.002038,
+    "h_genre": 0.759353,
+    "w_genre": 0.333775,
+    "log_ep": 0.04979,
+    "intercept": -1.565663
+   },
+   "M3": {
+    "base": -0.321998,
+    "same_lang": 0.535695,
+    "same_region": 0.288655,
+    "h_lang": -0.047296,
+    "h_origin": 0.624998,
+    "w_lang": -0.127865,
+    "h_genre": 0.486052,
+    "w_genre": 0.077031,
+    "log_ep": 0.054209,
+    "h_comp": 0.389523,
+    "w_comp": 0.311883,
+    "intercept": -1.576481
+   },
+   "M3a": {
+    "base": -0.269928,
+    "same_lang": 0.539928,
+    "same_region": 0.331677,
+    "h_lang": -0.073943,
+    "h_origin": 0.625909,
+    "w_lang": -0.182453,
+    "h_genre": 0.473945,
+    "w_genre": 0.120332,
+    "log_ep": 0.079052,
+    "h_comp_a": 0.365157,
+    "w_comp_a": 0.33296,
+    "intercept": -1.583508
+   }
+  },
+  "models_sha256": "91a0100d96992f39dcbfe6acdf8c2d6abc3c0805e8283301fe4e9b6c635c0667"
  }
 }
