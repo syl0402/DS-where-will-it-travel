@@ -46,8 +46,8 @@ for l in langs:
         k, n = np.nansum(sub, 1), (~np.isnan(sub)).sum(1)
         b = rng.integers(0, len(t), (2000, len(t)))
         lo, hi = np.percentile(k[b].sum(1) / n[b].sum(1), [2.5, 97.5])
-        rows.append((l, r, len(t), k.sum() / n.sum(), lo, hi))
-H = pd.DataFrame(rows, columns=["language", "region", "n_titles", "rate", "ci_lo", "ci_hi"])
+        rows.append((l, r, len(t), int(n.sum()), k.sum() / n.sum(), lo, hi))
+H = pd.DataFrame(rows, columns=["language", "region", "n_titles", "n_overseas_cells", "rate", "ci_lo", "ci_hi"])
 save(H, "eda_language_region")
 P = H.pivot(index="language", columns="region", values="rate").loc[langs, REG]
 fig, ax = plt.subplots(figsize=(12, 6.5))
@@ -58,8 +58,10 @@ for i in range(len(langs)):
     for j in range(8):
         ax.text(j, i, f"{P.iloc[i, j]:.0%}", ha="center", va="center", color="white" if P.iloc[i, j] > P.max().max() * .55 else v.TEXT)
 ax.tick_params(length=0)
-ax.set_title(f"Korean titles entered {P.loc['ko', 'EAsia']:.0%} of East Asian market cells, English titles {P.loc['en', 'EAsia']:.0%}", fontsize=16)
-ax.set_xlabel("Home markets excluded; (n) = markets in region. US titles: NorthAm = Canada only. Intervals in eda_language_region.csv", fontsize=11)
+q = H.set_index(["language", "region"])
+cell = {l: f"{q.rate[l, 'EAsia']:.0%} ({q.ci_lo[l, 'EAsia']:.0%}-{q.ci_hi[l, 'EAsia']:.0%}, {q.n_titles[l, 'EAsia']} titles)" for l in ("ko", "en")}
+ax.set_title(f"East Asia entry rate: Korean {cell['ko']},\nEnglish {cell['en']}", fontsize=16)
+ax.set_xlabel("Share of overseas title-market cells. (n) = all markets in the region; each title's home market is left out of its cells\n(Korean titles: 9 of 10 in EAsia; US titles: Canada only in NorthAm). 0% means none observed, not impossible.", fontsize=11)
 fig.colorbar(im, label="Share of title-market cells entered", format=lambda x, _: f"{x:.0%}")
 show(fig, "eda_1_language_region")
 R["language_region"] = {l: dict(n=int((S.lang == l).sum()), **{r: round(float(P.loc[l, r]), 4) for r in REG}) for l in langs}
@@ -97,7 +99,8 @@ for a, i in enumerate(ko):
         if jac >= .5:
             m = O[i] & O[j]
             pairs.append((np.corrcoef(Z[i, m], Z[j, m])[0, 1], max(S.release[i], S.release[j]), i, j, jac))
-pairs.sort(key=lambda p: (round(p[0], 12), -p[1].value, S.tmdb_id[p[2]]))
+# ties: rounding only absorbs float noise; then most recent release of the pair, then both tmdb_ids
+pairs.sort(key=lambda p: (round(p[0], 12), -p[1].value, *sorted((S.tmdb_id[p[2]], S.tmdb_id[p[3]]))))
 r, _, i, j, jac = pairs[0]
 allr = np.array([p[0] for p in pairs])
 E = pd.DataFrame(dict(market=C, region=creg, title_a=NX[i], title_b=NX[j]))
