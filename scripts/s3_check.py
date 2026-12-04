@@ -50,6 +50,10 @@ for a in rng.choice(len(ref), 12, replace=False):           # naive pandas recom
         z = pd.DataFrame(dict(s=s.round(12), r=H.release.to_numpy(), i=H.tmdb_id.to_numpy())).sort_values(["s", "r", "i"], ascending=[False, False, True]).index[:10]
         wt = 10 * s[z] / s[z].sum()
         assert np.isclose(F["h_comp"][a, c], ((wt * Xh[z, c] * ov[z]).sum() + 5 * b) / ((wt * ov[z]).sum() + 5))
+        s = (L + G) / 2                                     # M3a: synopsis left out, comparables chosen again
+        z = pd.DataFrame(dict(s=s.round(12), r=H.release.to_numpy(), i=H.tmdb_id.to_numpy())).sort_values(["s", "r", "i"], ascending=[False, False, True]).index[:10]
+        wt = 10 * s[z] / s[z].sum()
+        assert np.isclose(F["h_comp_a"][a, c], ((wt * Xh[z, c] * ov[z]).sum() + 5 * b) / ((wt * ov[z]).sum() + 5))
 print("naive recomputation matches")
 res = []
 for r in range(5):                                          # fake outcomes: rows shuffled across titles
@@ -57,9 +61,9 @@ for r in range(5):                                          # fake outcomes: row
     A, B = f.build(S, Xf, C, O, tr, 10), f.build(S, Xf, C, O, va, 10)
     ids = S.tmdb_id.iloc[va]
     sc = {"M0": B["base"], **{m: mo.Logit(c).fit(A, Xf[tr], O[tr]).score(B) for m, c in f.COLS.items()}}
-    res.append({m: mo.p10(s, Xf[va], O[va], ids).mean() for m, s in sc.items()})
+    res.append({m: mo.p10(s, Xf[va], O[va], ids).mean() for m, s in sc.items()} | {"random": ((Xf[va] * O[va]).sum(1) / O[va].sum(1)).mean()})
 R = pd.DataFrame(res)
-print("fake outcomes P@10\n", R.round(3).to_string(), "\nrandom", round(X.mean(), 3), "\nmean M3-M0", round((R.M3 - R.M0).mean(), 4), "M3-M2", round((R.M3 - R.M2).mean(), 4))
+print("fake outcomes P@10\n", R.round(3).to_string(), "\nmean M3-M0", round((R.M3 - R.M0).mean(), 4), "M3-M2", round((R.M3 - R.M2).mean(), 4))
 an = mo.Ann(f.COLS["M3"], 8, 1).fit(A, Xf[tr], O[tr])
 print("ANN fake run", round(mo.p10(an.score(B), Xf[va], O[va], ids).mean(), 3))
 # additive logit: title-level variables must not change the order within a title
