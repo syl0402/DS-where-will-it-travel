@@ -780,5 +780,23 @@
     "name": "The Royals"
    }
   }
+ },
+ "hits_distribution": {
+  "mean_M2": 6.19205298013245,
+  "median_M2": 8.0,
+  "share_10": 0.434878587196468,
+  "n_10": 197,
+  "n_0": 90,
+  "n_0_entered_none": 74,
+  "n_1_to_7": 121,
+  "n_8_to_10": 242,
+  "n_under10_markets": 161,
+  "n_at_ceiling": 308,
+  "case_hits": {
+   "weak": 8,
+   "lead": 10,
+   "good": 10
+  },
+  "median_M1": 8.0
  }
 }

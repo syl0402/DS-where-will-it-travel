@@ -19,6 +19,9 @@
 ## 시각화 작업 상태 (Codex는 🟢만 작업)
 🟡 자료는 모두 준비됨(figures/data, figures/posters). 4단계 외부 검토가 끝나면 🟢로 바꾼다. 지침은 ../figures/README.md
 
+## 발표 메시지
+../team_guide/presentation_guide.md (장별 메시지, 하지 않는 말, 사례 말하는 법)
+
 ## 사용자 결정 대기
 발표일
 
