@@ -3,7 +3,7 @@
 1. CLAUDE.md → STATUS.md → 이 문서 → project_plan.md
 2. 사용자가 기획안을 승인했는지 확인하고 decision_log에 적는다. 승인 전에는 분석하지 않는다.
 3. `.venv/Scripts/python -u -X utf8 scripts/s0_check.py`가 OK인지 확인한다(결과값 미출력).
-4. 1단계: 임베딩 저장. sentence-transformers와 torch는 아직 설치하지 않았다(사용자 확인 뒤 설치). 앱 제어 DLL 차단이 계속되면 Colab에서 계산한다(입력은 tmdb_id, overview, 출력은 parquet).
+4. (완료) 임베딩은 data/processed/embeddings.parquet에 저장됨. 이전 메모: sentence-transformers와 torch는 아직 설치하지 않았다(사용자 확인 뒤 설치). 앱 제어 DLL 차단이 계속되면 Colab에서 계산한다(입력은 tmdb_id, overview, 출력은 parquet).
 
 ## 확정된 결정 (다시 논의하지 않음)
 - 이전 작업과 자료·방법이 겹치는 것은 사용자가 승인했다.

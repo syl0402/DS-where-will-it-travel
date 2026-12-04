@@ -26,3 +26,6 @@
 미진입 157편(장르 결측 포함 1,125편 기준) 중 143편은 존재 확인, 14편은 0으로 둠.
 
 포스터 경로는 아직 저장하지 않음(4단계에서 사례 작품만). TMDB `type`은 공개 뒤 바뀔 수 있어 쓰지 않음.
+
+## 줄거리 임베딩 (1단계)
+data/processed/embeddings.parquet: tmdb_id, text_sha256, e0~e383 (정규화, 2021 하반기~2025년 1,267편, 빈 줄거리 7편은 NaN). 모델·revision·버전은 embeddings_meta.json과 results.json의 embedding. 잘린 줄거리 0편, 같은 줄거리 1쌍(Elite 단편 2편, 2021년). 다시 계산하지 않음(scripts/s1_embed.py가 덮어쓰기 거부).

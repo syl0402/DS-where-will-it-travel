@@ -1,1 +1,207 @@
-{}
+{
+ "eda": {
+  "language_region": {
+   "en": {
+    "n": 257,
+    "LatAm": 0.2421,
+    "NorthAm": 0.47,
+    "Europe": 0.3583,
+    "MENA": 0.2811,
+    "SAsia": 0.2363,
+    "EAsia": 0.1306,
+    "SSA": 0.352,
+    "Oceania": 0.4379
+   },
+   "es": {
+    "n": 50,
+    "LatAm": 0.3679,
+    "NorthAm": 0.19,
+    "Europe": 0.2602,
+    "MENA": 0.2967,
+    "SAsia": 0.14,
+    "EAsia": 0.012,
+    "SSA": 0.32,
+    "Oceania": 0.22
+   },
+   "ko": {
+    "n": 35,
+    "LatAm": 0.3739,
+    "NorthAm": 0.1429,
+    "Europe": 0.1723,
+    "MENA": 0.4333,
+    "SAsia": 0.4171,
+    "EAsia": 0.7079,
+    "SSA": 0.3886,
+    "Oceania": 0.3048
+   },
+   "ja": {
+    "n": 24,
+    "LatAm": 0.0616,
+    "NorthAm": 0.0,
+    "Europe": 0.0063,
+    "MENA": 0.0417,
+    "SAsia": 0.025,
+    "EAsia": 0.1991,
+    "SSA": 0.025,
+    "Oceania": 0.0556
+   },
+   "hi": {
+    "n": 20,
+    "LatAm": 0.0043,
+    "NorthAm": 0.025,
+    "Europe": 0.0,
+    "MENA": 0.2792,
+    "SAsia": 0.7625,
+    "EAsia": 0.03,
+    "SSA": 0.18,
+    "Oceania": 0.05
+   },
+   "pt": {
+    "n": 18,
+    "LatAm": 0.1008,
+    "NorthAm": 0.0,
+    "Europe": 0.0961,
+    "MENA": 0.0787,
+    "SAsia": 0.0556,
+    "EAsia": 0.0111,
+    "SSA": 0.1222,
+    "Oceania": 0.0741
+   },
+   "it": {
+    "n": 15,
+    "LatAm": 0.0725,
+    "NorthAm": 0.0333,
+    "Europe": 0.1521,
+    "MENA": 0.1167,
+    "SAsia": 0.08,
+    "EAsia": 0.0,
+    "SSA": 0.08,
+    "Oceania": 0.0667
+   },
+   "tr": {
+    "n": 14,
+    "LatAm": 0.236,
+    "NorthAm": 0.0714,
+    "Europe": 0.2706,
+    "MENA": 0.4805,
+    "SAsia": 0.2286,
+    "EAsia": 0.0214,
+    "SSA": 0.3286,
+    "Oceania": 0.2381
+   },
+   "pl": {
+    "n": 12,
+    "LatAm": 0.1558,
+    "NorthAm": 0.0833,
+    "Europe": 0.1562,
+    "MENA": 0.1111,
+    "SAsia": 0.05,
+    "EAsia": 0.05,
+    "SSA": 0.2,
+    "Oceania": 0.1944
+   },
+   "fr": {
+    "n": 12,
+    "LatAm": 0.0725,
+    "NorthAm": 0.0,
+    "Europe": 0.0625,
+    "MENA": 0.0556,
+    "SAsia": 0.0,
+    "EAsia": 0.0,
+    "SSA": 0.1667,
+    "Oceania": 0.2222
+   },
+   "de": {
+    "n": 10,
+    "LatAm": 0.4478,
+    "NorthAm": 0.65,
+    "Europe": 0.6781,
+    "MENA": 0.4667,
+    "SAsia": 0.34,
+    "EAsia": 0.23,
+    "SSA": 0.42,
+    "Oceania": 0.6
+   }
+  },
+  "entry_counts": {
+   "n": 502,
+   "zero": 142,
+   "under10": 264,
+   "all_markets": 7,
+   "median": 8.0,
+   "share_under_5pct": 0.4243027888446215,
+   "p10_ceiling": 0.5737051792828686,
+   "p10_random": 0.24068982338945963,
+   "mean_rate_2022": 0.20801289819030114,
+   "mean_rate_2023": 0.2888198757763975
+  },
+  "contrast_pair": {
+   "nested": true,
+   "n_korean_titles": 31,
+   "n_pairs": 121,
+   "correlation": -0.059902445996006935,
+   "median_correlation_of_pairs": 0.41842062935271546,
+   "jaccard": 1.0,
+   "rule": "lowest correlation, deliberately extreme",
+   "titles": [
+    {
+     "tmdb_id": 210905,
+     "name": "Physical: 100",
+     "genres": "Reality",
+     "release": "2023-01-24",
+     "overview": "One hundred contestants in top physical shape compete in a series of grueling challenges to claim the honor — and cash reward — as the last one standing.",
+     "n_overseas": 81,
+     "markets": "AE|AR|AT|AU|BE|BG|BH|BO|BR|BS|CA|CH|CL|CO|CR|CY|CZ|DE|DK|EE|EG|ES|FI|FR|GB|GP|GR|GT|HK|HR|HU|ID|IE|IL|IN|IS|IT|JM|JO|KE|KW|LB|LT|LU|LV|MA|MQ|MT|MU|MV|MX|MY|NC|NL|NO|NZ|OM|PA|PE|PH|PL|PT|PY|QA|RE|RO|RS|SA|SE|SG|SI|SK|TH|TR|TT|TW|US|UY|VE|VN|ZA"
+    },
+    {
+     "tmdb_id": 226907,
+     "name": "Siren: Survive the Island",
+     "genres": "Reality",
+     "release": "2023-05-30",
+     "overview": "24 female police officers, firefighters, bodyguards, soldiers, athletes and stuntwomen team up by profession to compete for survival on a remote island.",
+     "n_overseas": 1,
+     "markets": "SG"
+    }
+   ]
+  },
+  "description": {
+   "n": 502,
+   "languages": 22,
+   "words_median": 24.0,
+   "words_under20": 30,
+   "empty": 3,
+   "coproduced": 7,
+   "genre_tags": {
+    "Drama": 214,
+    "Documentary": 115,
+    "Comedy": 103,
+    "Crime": 100,
+    "Reality": 75,
+    "Animation": 65,
+    "Sci-Fi & Fantasy": 62,
+    "Mystery": 62,
+    "Action & Adventure": 59,
+    "Kids|Family": 41
+   }
+  }
+ },
+ "embedding": {
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "dim": 384,
+  "n_titles": 1267,
+  "n_empty": 7,
+  "normalized": true,
+  "fine_tuned": false,
+  "max_seq_length": 256,
+  "longest_tokens": 174,
+  "n_truncated": 0,
+  "max_abs_diff_on_rerun_100": 9.685754776000977e-08,
+  "versions": {
+   "sentence_transformers": "5.7.0",
+   "transformers": "4.57.6",
+   "torch": "2.15.0+cpu"
+  },
+  "all_text_sha256": "1ef535c154ff3ab50438bc6d5a56c5423aad67791fc14813ef19a74dd0afa818"
+ }
+}

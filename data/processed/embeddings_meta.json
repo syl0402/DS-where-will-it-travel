@@ -1,0 +1,19 @@
+{
+ "model": "sentence-transformers/all-MiniLM-L6-v2",
+ "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+ "dim": 384,
+ "n_titles": 1267,
+ "n_empty": 7,
+ "normalized": true,
+ "fine_tuned": false,
+ "max_seq_length": 256,
+ "longest_tokens": 174,
+ "n_truncated": 0,
+ "max_abs_diff_on_rerun_100": 9.685754776000977e-08,
+ "versions": {
+  "sentence_transformers": "5.7.0",
+  "transformers": "4.57.6",
+  "torch": "2.15.0+cpu"
+ },
+ "all_text_sha256": "1ef535c154ff3ab50438bc6d5a56c5423aad67791fc14813ef19a74dd0afa818"
+}
