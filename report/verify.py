@@ -1,8 +1,9 @@
 """Check that the report PDF matches the DOCX text and that key numbers agree with results/results.json.
-Run: .venv/Scripts/python -u -X utf8 report/verify.py
+Run: .venv/Scripts/python -u -X utf8 report/verify.py [where_will_it_travel_team_brief]
 """
 import json
 import re
+import sys
 from pathlib import Path
 
 import pypdfium2 as pdfium
@@ -10,8 +11,9 @@ from docx import Document
 
 ROOT = Path(__file__).resolve().parents[1]
 R = json.loads((ROOT / "results" / "results.json").read_text(encoding="utf8"))
-doc = Document(ROOT / "report" / "where_will_it_travel_team_report.docx")
-pdf = pdfium.PdfDocument(str(ROOT / "report" / "where_will_it_travel_team_report.pdf"))
+NAME = sys.argv[1] if len(sys.argv) > 1 else "where_will_it_travel_team_report"
+doc = Document(ROOT / "report" / f"{NAME}.docx")
+pdf = pdfium.PdfDocument(str(ROOT / "report" / f"{NAME}.pdf"))
 
 
 def norm(s):

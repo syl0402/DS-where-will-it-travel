@@ -1,10 +1,11 @@
 ﻿# Export the report PDF with Word: compact and update the table of contents, then save as PDF.
 # Word opens a uniquely named temporary copy (avoids Word's "this file caused a serious error" prompt after an
 # interrupted run); the updated copy then replaces the DOCX.
-# Run from the project root: powershell -ExecutionPolicy Bypass -File report/to_pdf.ps1
+# Run from the project root: powershell -ExecutionPolicy Bypass -File report/to_pdf.ps1 [-Name where_will_it_travel_team_brief]
+param([string]$Name = "where_will_it_travel_team_report")
 $root = Split-Path -Parent $PSScriptRoot
-$docx = Join-Path $root "report\where_will_it_travel_team_report.docx"
-$pdf = Join-Path $root "report\where_will_it_travel_team_report.pdf"
+$docx = Join-Path $root "report\$Name.docx"
+$pdf = Join-Path $root "report\$Name.pdf"
 $tmp = Join-Path $env:TEMP ("wwit_report_" + [guid]::NewGuid().ToString("N").Substring(0, 8) + ".docx")
 Copy-Item $docx $tmp
 $word = New-Object -ComObject Word.Application

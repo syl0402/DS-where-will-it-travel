@@ -1,5 +1,5 @@
 """Render the report PDF for a visual check: page count, headings per page, and contact sheets (4 pages each).
-Run: .venv/Scripts/python -u -X utf8 report/check_pdf.py [out_dir]
+Run: .venv/Scripts/python -u -X utf8 report/check_pdf.py [out_dir] [pdf_name]
 """
 import sys
 from pathlib import Path
@@ -8,7 +8,7 @@ import pypdfium2 as pdfium
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
-PDF = ROOT / "report" / "where_will_it_travel_team_report.pdf"
+PDF = ROOT / "report" / ((sys.argv[2] if len(sys.argv) > 2 else "where_will_it_travel_team_report") + ".pdf")
 OUT = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "report" / "_check"
 OUT.mkdir(parents=True, exist_ok=True)
 
