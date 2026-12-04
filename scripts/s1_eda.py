@@ -119,7 +119,7 @@ ax.set_yticks(y, [f"{q} ({(E.region == q).sum()})" for q in REG])
 ax.invert_yaxis()
 ax.set_xlabel("Markets entered")
 ax.legend(frameon=False, loc="lower right", fontsize=12)
-ax.set_title(f"Same language and genre, very different reach\n(extreme pair by rule, r = {r:.2f}; median of {len(pairs)} Korean pairs {np.median(allr):.2f})")
+ax.set_title(f"Same Language, Same Genre, Very Different Global Reach\n(extreme pair by rule, r = {r:.2f}; median of {len(pairs)} Korean pairs {np.median(allr):.2f})", fontsize=15)
 show(fig, "eda_3_contrast_pair")
 
 # data description table (not a figure)
