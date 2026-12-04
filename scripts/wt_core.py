@@ -27,9 +27,8 @@ def markets():
     return sorted(set(ch[ch.week <= "2021-12-26"].country_iso2) - {"RU"})
 
 
-def load(max_release, keep_no=False):
-    """S titles, X entry matrix (titles x markets), C markets, O overseas mask.
-    max_release stays "2023-12-31" until the single final evaluation."""
+def meta(max_release, keep_no=False):
+    """Title metadata only; entries are not read."""
     S = pd.read_parquet(ROOT / "data/processed/titles.parquet")
     S = S[(S.release <= max_release) & (S.genres != "")]
     S["glob"] = S.rep_glob.fillna("NA")                 # post-release report: sample condition only, never a feature
@@ -38,13 +37,20 @@ def load(max_release, keep_no=False):
     S = S.drop(columns=OUTCOME_COLS + ["rep_glob"]).reset_index(drop=True)
     D = pd.read_parquet(ROOT / "data/processed/tmdb_details.parquet", columns=["tmdb_id", "overview"])
     S = S.merge(D, on="tmdb_id", how="left", validate="1:1")
+    S["closed"] = S.w1 + pd.Timedelta(days=56)          # Sunday of chart week 8 + 7 days
+    S["qs"] = S.release.dt.to_period("Q").dt.start_time  # decision date: first day of the release quarter
+    return S
+
+
+def load(max_release, keep_no=False):
+    """S titles, X entry matrix (titles x markets), C markets, O overseas mask.
+    max_release stays "2023-12-31" until the single final evaluation."""
+    S = meta(max_release, keep_no)
     E = pd.read_parquet(ROOT / "data/processed/entries.parquet", columns=["tmdb_id", "country_iso2"],
                         filters=[("tmdb_id", "in", S.tmdb_id.tolist())])   # only rows of titles released by max_release
     C = markets()
     X = (E.assign(v=1).pivot_table(index="tmdb_id", columns="country_iso2", values="v", fill_value=0)
          .reindex(index=S.tmdb_id, columns=C, fill_value=0).to_numpy(float))
-    S["closed"] = S.w1 + pd.Timedelta(days=56)          # Sunday of chart week 8 + 7 days
-    S["qs"] = S.release.dt.to_period("Q").dt.start_time  # decision date: first day of the release quarter
     O = np.array([~np.isin(C, o.split("|")) for o in S.origin])
     return S, X, C, O
 

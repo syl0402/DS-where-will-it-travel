@@ -91,6 +91,8 @@ for m in METHODS:
     for k, j in enumerate(tops[m], 1):
         case.append(("comparable", m, k) + rec(j) + (sim.jaccard(G[i], G[j]), t[j]))
 P = pd.DataFrame(case, columns=["role", "method", "rank", "tmdb_id", "name", "genres", "release", "overview", "n_overseas", "markets", "G", "T"])
+P = P.merge(pd.read_parquet(w.ROOT / "data/processed/posters.parquet"), on="tmdb_id", how="left", validate="m:1")   # TMDB path, display only
+P["poster_file"] = [f"posters/{t}.jpg" if p else "" for t, p in zip(P.tmdb_id, P.poster_path.fillna(""))]
 P.to_csv(v.DATA / "rq1_poster_case.csv", index=False, encoding="utf-8-sig")
 
 names = {"en-US": "US English", "en-GB": "UK English", "ko-KR": "Korean", "es-ES": "Spanish (Spain)", "ja-JP": "Japanese", "hi-IN": "Hindi (India)"}
