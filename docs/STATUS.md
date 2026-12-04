@@ -45,3 +45,4 @@
 ✅ 발표 자료 M1 우선 반영 (2026-12-04): 슬라이드 10·11·14(영·한), slide_copy.md 대본 10·11·14, presentation_guide.md Q&A
 ✅ 보조 p값 (2026-12-04): scripts/s9_pvalues.py → results.json supplementary_pvalues (짝지은 t-검정, 확인용 부호 뒤집기). 간결판 표 8·9·5.4절, 상세판 표 15·16·5.5절, Project Brief ⑥·비교표, method_rationale, 가이드 Q&A에 반영. 사전 규칙 불변
 ✅ 최종 점검 (2026-12-04): 간결판 18쪽(핵심 요약 1쪽, 표 7 검증·평가·ROC-AUC), 상세판 28쪽, Project Brief 4쪽(RQ3, 사전 규칙은 ⑥, 검증 vs 평가). 활용 답은 M1 목록 기준(싱가포르 1위). verify·s7 통과
+✅ 슬라이드+대본 한글판 (2026-12-04): slides/slides_with_script_ko.pdf (A4 가로 18쪽: 1~14장, 12a·12b 한 쪽, 부록 A1~A4). 만드는 법: report/build_slides_script.py → report/to_pdf.ps1 -Name slides_with_script_ko → PDF를 slides/로 이동. 대본은 team_guide/slide_copy.md에서 읽음
