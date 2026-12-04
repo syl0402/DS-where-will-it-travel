@@ -20,3 +20,6 @@
 
 ## 내부 자체 평가 (공식 기준 아님)
 목적 적합성 / 방법 선택 / 실행 정확성 / 해석 / 산출물 / 연결, 각 5점, 총점 30
+
+## 발표에 자연스럽게 반영할 관점 (2026-12-04 사용자 전달, 공식 배점 아님)
+일곱 질문(What·Why·How·When·Limitations·Interpretation·Application)과 Feature Engineering, Classification, Correlation, Model Complexity, Hyperparameter Tuning, Overfitting·Regularization, Data Leakage, Validation·Evaluation, Business Application. 장을 늘리지 않고 기존 이야기에 녹인다. 강조: Feature Engineering, Classification, Evaluation, Complexity, Application.

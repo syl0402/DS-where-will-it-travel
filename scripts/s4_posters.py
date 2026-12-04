@@ -10,6 +10,8 @@ D.mkdir(exist_ok=True)
 L = [pd.read_csv(v.DATA / f"{n}.csv")[["tmdb_id", "poster_path"]] for n in ("case_titles", "case_comparables")]
 r = pd.read_csv(v.DATA / "rq1_poster_case.csv")
 L.append(r[r["rank"] <= 3][["tmdb_id", "poster_path"]])
+allp = pd.read_parquet(w.ROOT / "data/processed/posters.parquet")
+L.append(allp[allp.tmdb_id.isin([210905, 226907])])         # Physical: 100, Siren (slide 5)
 P = pd.concat(L).dropna().drop_duplicates("tmdb_id")
 for t, p in P.itertuples(index=False):
     f = D / f"{t}.jpg"

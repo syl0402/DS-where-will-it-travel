@@ -798,5 +798,42 @@
    "good": 10
   },
   "median_M1": 8.0
- }
+ },
+ "model_complexity": [
+  {
+   "model": "M0",
+   "inputs": 1,
+   "parameters": 0,
+   "networks_averaged": 1,
+   "parameters_total": 0
+  },
+  {
+   "model": "M1",
+   "inputs": 6,
+   "parameters": 7,
+   "networks_averaged": 1,
+   "parameters_total": 7
+  },
+  {
+   "model": "M2",
+   "inputs": 9,
+   "parameters": 10,
+   "networks_averaged": 1,
+   "parameters_total": 10
+  },
+  {
+   "model": "M3",
+   "inputs": 11,
+   "parameters": 12,
+   "networks_averaged": 1,
+   "parameters_total": 12
+  },
+  {
+   "model": "ANN",
+   "inputs": 11,
+   "parameters": 209,
+   "networks_averaged": 5,
+   "parameters_total": 1045
+  }
+ ]
 }

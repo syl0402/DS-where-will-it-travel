@@ -1,0 +1,6 @@
+﻿set,from,to,n_titles
+"History only, released 2021H2",2021-07-01,2021-12-31,148
+"Validation training, released 2022",2022-01-01,2022-12-31,253
+"Validation, released 2023",2023-01-01,2023-12-31,203
+"Final training, released 2022-23",2022-01-01,2023-12-31,502
+"Evaluation, released 2024-25",2024-01-01,2025-12-31,453

@@ -47,22 +47,25 @@ fig.savefig(AN / "rq2_diffs.png")
 # 3. lead title: market order M0 -> M3 (required model-explanation figure)
 R, T = pd.read_csv(v.DATA / "case_ranks.csv", keep_default_na=False), pd.read_csv(v.DATA / "case_titles.csv").set_index("role").loc["lead"]
 R = R[R.role == "lead"]
-fig, ax = plt.subplots(figsize=(10, 7))
 ms = ["M0", "M1", "M2", "M3"]
+fig, ax = plt.subplots(figsize=(10, 7))
+# slide 9 hides outcomes; they are shown on slide 12
 for j, m in enumerate(ms):
     for r in R[R[f"rank_{m}"] <= 10].itertuples():
         k = getattr(r, f"rank_{m}")
-        ax.add_patch(plt.Rectangle((j - .3, k - .4), .6, .8, color=v.ACCENT if r.entered else "#e6e6e6", lw=0))
-        ax.text(j, k, r.market, ha="center", va="center", color="white" if r.entered else v.TEXT, fontweight="bold")
+        ax.add_patch(plt.Rectangle((j - .3, k - .4), .6, .8, color=v.SUPPORT if m != "M3" else v.NEUTRAL, lw=0))
+        ax.text(j, k, r.market, ha="center", va="center", color="white", fontweight="bold")
         if j < 3 and (n := getattr(r, f"rank_{ms[j + 1]}")) <= 10:
             ax.plot([j + .3, j + .7], [k, n], color=v.NEUTRAL, lw=1)
 ax.set(xlim=(-.5, 3.5), ylim=(10.6, .3))
-ax.set_xticks(range(4), [f"{m}\n{T[f'hits_{m}']} of 10 hit" for m in ms])
+ax.set_xticks(range(4), [m + ("\n(reference)" if m == "M3" else "") for m in ms])
 ax.set_yticks(range(1, 11))
 ax.tick_params(length=0)
-ax.set_title(f"{T['name']}: all 10 change from M0 to M1, then almost none\n(red = entered Top 10; title set by rule, 50% position)", fontsize=14)
+ax.set_title(f"{T['name']}: 10, then 1, then 0 of the top-10 markets change\n(order still moves: Thailand goes from 6th to 1st, M1 to M2)", fontsize=14)
 m = {x: set(R[R[f'rank_{x}'] <= 10].market) for x in ms}
-assert not m["M0"] & m["M1"]
+assert [10 - len(m[a] & m[b]) for a, b in zip(ms, ms[1:])] == [10, 1, 0]
+th = R.set_index("market").loc["TH"]
+assert (th.rank_M1, th.rank_M2) == (6, 1)
 print("sets M1/M2/M3", len(m["M1"] & m["M2"]), len(m["M2"] & m["M3"]))
 fig.savefig(AN / "case_lead_ranks.png")
 # 4. RQ3

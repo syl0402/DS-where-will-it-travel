@@ -1,0 +1,94 @@
+﻿market,name,region
+AE,United Arab Emirates,MENA
+AR,Argentina,LatAm
+AT,Austria,Europe
+AU,Australia,Oceania
+BD,Bangladesh,SAsia
+BE,Belgium,Europe
+BG,Bulgaria,Europe
+BH,Bahrain,MENA
+BO,Bolivia,LatAm
+BR,Brazil,LatAm
+BS,Bahamas,LatAm
+CA,Canada,NorthAm
+CH,Switzerland,Europe
+CL,Chile,LatAm
+CO,Colombia,LatAm
+CR,Costa Rica,LatAm
+CY,Cyprus,Europe
+CZ,Czech Republic,Europe
+DE,Germany,Europe
+DK,Denmark,Europe
+DO,Dominican Republic,LatAm
+EC,Ecuador,LatAm
+EE,Estonia,Europe
+EG,Egypt,MENA
+ES,Spain,Europe
+FI,Finland,Europe
+FR,France,Europe
+GB,United Kingdom,Europe
+GP,Guadeloupe,LatAm
+GR,Greece,Europe
+GT,Guatemala,LatAm
+HK,Hong Kong,EAsia
+HN,Honduras,LatAm
+HR,Croatia,Europe
+HU,Hungary,Europe
+ID,Indonesia,EAsia
+IE,Ireland,Europe
+IL,Israel,MENA
+IN,India,SAsia
+IS,Iceland,Europe
+IT,Italy,Europe
+JM,Jamaica,LatAm
+JO,Jordan,MENA
+JP,Japan,EAsia
+KE,Kenya,SSA
+KR,South Korea,EAsia
+KW,Kuwait,MENA
+LB,Lebanon,MENA
+LK,Sri Lanka,SAsia
+LT,Lithuania,Europe
+LU,Luxembourg,Europe
+LV,Latvia,Europe
+MA,Morocco,MENA
+MQ,Martinique,LatAm
+MT,Malta,Europe
+MU,Mauritius,SSA
+MV,Maldives,SAsia
+MX,Mexico,LatAm
+MY,Malaysia,EAsia
+NC,New Caledonia,Oceania
+NG,Nigeria,SSA
+NI,Nicaragua,LatAm
+NL,Netherlands,Europe
+NO,Norway,Europe
+NZ,New Zealand,Oceania
+OM,Oman,MENA
+PA,Panama,LatAm
+PE,Peru,LatAm
+PH,Philippines,EAsia
+PK,Pakistan,SAsia
+PL,Poland,Europe
+PT,Portugal,Europe
+PY,Paraguay,LatAm
+QA,Qatar,MENA
+RE,Réunion,SSA
+RO,Romania,Europe
+RS,Serbia,Europe
+SA,Saudi Arabia,MENA
+SE,Sweden,Europe
+SG,Singapore,EAsia
+SI,Slovenia,Europe
+SK,Slovakia,Europe
+SV,El Salvador,LatAm
+TH,Thailand,EAsia
+TR,Turkey,MENA
+TT,Trinidad and Tobago,LatAm
+TW,Taiwan,EAsia
+UA,Ukraine,Europe
+US,United States,NorthAm
+UY,Uruguay,LatAm
+VE,Venezuela,LatAm
+VN,Vietnam,EAsia
+ZA,South Africa,SSA
