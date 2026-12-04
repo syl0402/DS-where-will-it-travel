@@ -253,9 +253,12 @@ def action_plan():
         box(ax, .73, y + .10, .07, .36, GREEN)
         label(ax, .97, y + .31, question, 16, bold=True)
         label(ax, 7.42, y + .31, answer, 16, color=GREEN)
-    steps = ("Build the\nM2 list", "Look at\nsimilar titles",
+    steps = ("Build the\nM1 list", "Look at\nsimilar titles",
              "Check availability,\ndubbing and promotion\nwith the team", "Record\nand update")
+    lead_hits = read("lead_titles", ["hits_M1"]).iloc[0]
     label(ax, .55, 4.39, "Our proposal; not tested.", 14, color=GREEN)
+    label(ax, 15.45, 4.39, f"Answers above: the Tangerines list shown earlier. The M1 list also hit {int(lead_hits.hits_M1)} of 10.",
+          14, color=GREEN, align="right")
     for index, step in enumerate(steps):
         x = .55 + index * 3.79
         box(ax, x, 4.61, 3.51, 1.14, GOLD if index == 2 else PALE)
@@ -263,10 +266,10 @@ def action_plan():
         if index < len(steps) - 1:
             label(ax, x + 3.65, 5.18, "→", 16, align="center", color=GREEN)
     box(ax, .55, 5.99, 14.9, .95, INK)
-    label(ax, .79, 6.17, "Default: M2 list · If simplicity matters most: M1 ·\n"
+    label(ax, .79, 6.17, "Start: M1 list · Extension: M2 (+ genre, episodes) ·\n"
           "On hold: comparables, synopsis embeddings, neural networks (gain not confirmed)",
           16, bold=True, color="white", va="top")
-    label(ax, .55, 7.32, "Start with language, country and genre history before adding complex AI.", 18, bold=True)
+    label(ax, .55, 7.32, "Start with language, country and region history; add genre as an extension.", 18, bold=True)
     label(ax, .55, 7.77, "Gives an order, not a go/no-go decision.", 16, bold=True)
     label(ax, .55, 8.08, "Low demand and no availability both appear as 0.", 12, color=GREEN)
     label(ax, .55, 8.42, "Availability and promotion unobserved; the pre-set rule was applied to evaluation-period results, "

@@ -870,5 +870,116 @@
    "h_genre": 0.31780605812169654,
    "h_comp": 0.7239643825009678
   }
+ },
+ "exploratory_post_hoc": {
+  "M3a-M2": {
+   "diff": 0.0048565121412803515,
+   "ci_lo": 0.0008830022075055177,
+   "ci_hi": 0.009056291390728445,
+   "n": 453,
+   "role": "exploratory, post hoc",
+   "titles_m3a_vs_m2": {
+    "more": 41,
+    "same": 391,
+    "fewer": 21
+   }
+  },
+  "note": "Requested after the 2024-25 results were seen (2026-12-04). Not in the pre-registered rule; M2 stays adopted. Same paired title bootstrap as s4_eval.py on stored per-title P@10; no refit, no re-scoring."
+ },
+ "supplementary_pvalues": {
+  "comparisons": {
+   "M3-M2": {
+    "diff": 0.003973509933774834,
+    "t": 1.841962908456657,
+    "df": 452,
+    "p_t": 0.06613547249584027,
+    "p_signflip": 0.08039598020098995,
+    "n": 453,
+    "ci_excludes_0": false,
+    "agree_with_interval": true,
+    "role": "pre-set main"
+   },
+   "M1-M0": {
+    "diff": 0.1686534216335541,
+    "t": 13.73443649924374,
+    "df": 452,
+    "p_t": 4.0241838056003604e-36,
+    "p_signflip": 4.999750012499375e-05,
+    "n": 453,
+    "ci_excludes_0": true,
+    "agree_with_interval": true,
+    "role": "supporting"
+   },
+   "M2-M1": {
+    "diff": 0.005739514348785872,
+    "t": 1.615313045343923,
+    "df": 452,
+    "p_t": 0.106940684636413,
+    "p_signflip": 0.12274386280685966,
+    "n": 453,
+    "ci_excludes_0": false,
+    "agree_with_interval": true,
+    "role": "supporting"
+   },
+   "M3-M3a": {
+    "diff": -0.000883002207505518,
+    "t": -0.5542758791544189,
+    "df": 452,
+    "p_t": 0.5796641798199925,
+    "p_signflip": 0.6788160591970401,
+    "n": 453,
+    "ci_excludes_0": false,
+    "agree_with_interval": true,
+    "role": "supporting"
+   },
+   "ANN-M3": {
+    "diff": 0.001766004415011037,
+    "t": 0.762417465851657,
+    "df": 452,
+    "p_t": 0.4462085574209546,
+    "p_signflip": 0.5126243687815609,
+    "n": 453,
+    "ci_excludes_0": false,
+    "agree_with_interval": true,
+    "role": "supporting"
+   },
+   "M2-M0": {
+    "diff": 0.17439293598233996,
+    "t": 14.597723064177083,
+    "df": 452,
+    "p_t": 8.110981123846146e-40,
+    "p_signflip": 4.999750012499375e-05,
+    "n": 453,
+    "ci_excludes_0": true,
+    "agree_with_interval": true,
+    "role": "supporting"
+   },
+   "M3-M0": {
+    "diff": 0.1783664459161148,
+    "t": 14.944390844687485,
+    "df": 452,
+    "p_t": 2.526139934333399e-41,
+    "p_signflip": 4.999750012499375e-05,
+    "n": 453,
+    "ci_excludes_0": true,
+    "agree_with_interval": true,
+    "role": "supporting"
+   },
+   "M3a-M2": {
+    "diff": 0.0048565121412803515,
+    "t": 2.2796132171450507,
+    "df": 452,
+    "p_t": 0.02309582308106396,
+    "p_signflip": 0.030348482575871208,
+    "n": 453,
+    "ci_excludes_0": true,
+    "agree_with_interval": true,
+    "role": "post hoc"
+   }
+  },
+  "alpha": 0.05,
+  "test": "paired t-test, two-sided (scipy.stats.ttest_rel)",
+  "check": "sign-flip randomization test, 20,000 draws, numpy default_rng(0)",
+  "note": "Requested after the 2024-25 results were seen (2026-12-04). Supplementary only: the adoption rule (paired title bootstrap interval, lower bound > 0) and M2 are unchanged. No correction for multiple comparisons; M3-M2 is the single pre-set main comparison. Stored per-title P@10 only; no refit, no re-scoring."
  }
 }

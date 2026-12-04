@@ -43,7 +43,13 @@ expect = {
     "rq1": f"+{[r for r in R['rq1']['rows'] if r['group'] == 'overall' and r['method'] == 'G+T'][0]['diff']:.2f}",
     "hist": str(R["talk_lead"]["history_titles"]), "n_eval": str(R["rq2_eval"]["n"]), "n_train": str(R["rq2_selection"]["n_refit"]),
 }
+# Precision@10 (%, %p) is the core unit; hits per 10 is the business reading. Either form counts.
+PCT = {"random": M["random"]["p10"], "M0": M["M0"]["p10"], "M1": M["M1"]["p10"], "M2": M["M2"]["p10"], "M3": M["M3"]["p10"],
+       "M3a": M["M3a"]["p10"], "ANN": M["ANN"]["p10"], "ceiling": M["ceiling"]["p10"]}
+alt = {k: f"{v * 100:.1f}%" for k, v in PCT.items()}
+alt.update({k: f"+{D[k]['diff'] * 100:.1f}%p" for k in ("M1-M0", "M2-M1", "M3-M2", "ANN-M3", "M2-M0")})
+found = {k: norm(v) in pdf_text or (k in alt and norm(alt[k]) in pdf_text) for k, v in expect.items()}
 for k, v in expect.items():
-    print(f"  {k:8s} {v:>6s} {'ok' if norm(v) in pdf_text else 'NOT FOUND'}")
-assert not missing and all(norm(v) in pdf_text for v in expect.values())
+    print(f"  {k:8s} {v:>6s} / {alt.get(k, '-'):>8s} {'ok' if found[k] else 'NOT FOUND'}")
+assert not missing and all(found.values())
 print("PDF matches DOCX; key numbers found")

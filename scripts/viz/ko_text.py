@@ -139,7 +139,22 @@ EXACT = {
     # slide 9
     "How the top 10 changes as information is added": "정보를 더할수록 상위 10곳이 바뀐다",
     # slide 10
-    "6.2 of 10 correct, against 4.5 from the base list": "10곳 중 6.2곳 적중, 기본 목록은 4.5곳",
+    "Precision@10 61.9%, against 44.5% from the base list": "Precision@10 61.9%, 기본 목록은 44.5%",
+    "Precision@10 = share of the 10 recommended markets that reached Top 10 · 453 titles": "Precision@10 = 추천 10곳 중 실제 Top 10에 든 비율 · 453편",
+    "Best possible is not 100%: many titles entered fewer than 10 overseas markets.": "최대가 100%가 아닌 이유: 해외 10곳 미만에 진입한 작품이 많음",
+    "Pre-set check for comparables: M3 only if M3 − M2 has interval > 0 and ≥ 1%p.\nNot met → added value of comparables not confirmed; M2 stays.":
+        "유사작 검증의 사전 규칙: M3 − M2의 구간 > 0이고 1%p 이상일 때만 M3.\n충족 못함 → 유사작의 추가 가치 확인 못함, M2 유지.",
+    "Model": "모델", "Precision\n@10": "Precision\n@10", "Gain vs\nprevious": "앞 모델\n대비 개선", "p-value\n[95% interval]": "p값\n[95% 구간]",
+    "Gain\n≥ 1%p?": "1%p\n이상?", "Estimated\nparameters": "추정\n파라미터", "Suggested use": "제안",
+    "Not used": "쓰지 않음", "baseline": "기준", "+ neural network\n   (same inputs as M3)": "+ 신경망\n   (M3와 같은 입력)",
+    "Gain: paired difference from the previous step (M3a: from M2). p-value: two-sided paired t-test per title; interval: paired title bootstrap. No correction for multiple comparisons.":
+        "개선 = 같은 작품끼리 앞 단계 대비 평균 차이(M3a는 M2 대비). p값: 작품별 짝지은 t-검정(양측), 구간: 작품 부트스트랩. 다중비교 보정 없음.",
+    "Significant is not the same as meaningful: M2 → M3a has p < 0.05 but adds only 0.5%p. The pre-set comparables check is on slide 10.":
+        "통계적 유의 ≠ 실질적 의미: M2 → M3a는 p < 0.05지만 0.5%p 개선에 그침. 유사작 검증의 사전 규칙은 10장.",
+    "Language, country and region history give most of the gain (+16.9%p). Later steps add under 1%p\nwhile needing more information and parameters → start with M1; keep M2 as an extension.":
+        "개선의 대부분은 언어·제작국·지역 이력에서 (+16.9%p). 이후 단계는 1%p 미만인데\n정보와 파라미터는 더 필요 → M1부터 도입, M2는 확장 대안.",
+    "A post hoc business suggestion weighing Precision@10, gains, p-values, intervals, the 1%p threshold and model size. Costs were not measured: not shown to be cost-optimal.":
+        "Precision@10, 개선 폭, p값·구간, 1%p 기준, 모델 크기를 함께 보고 결과 확인 후 도출한 제안. 비용은 재지 않아 경제적 최적은 아님.",
     "Random list": "무작위 목록", "Best possible": "가능한 최대",
     "Not 10: many titles entered fewer than 10 overseas markets.": "최대가 10이 아닌 이유: 해외 10곳 미만에 진입한 작품이 많음",
     "Interval includes 0; the pre-set rule keeps M2.": "구간이 0을 포함하므로 미리 정한 규칙대로 M2를 유지합니다.",
@@ -176,7 +191,7 @@ EXACT = {
     "A Time Called You, Doona!, Love to Hate You (reference only)": "너의 시간 속으로, 이두나!, 연애대전 (참고용)",
     "The Indonesia team": "인도네시아 담당 지역팀",
     "Our proposal; not tested.": "우리의 제안이며, 검증하지 않았습니다.",
-    "Build the\nM2 list": "M2 목록\n만들기", "Look at\nsimilar titles": "비슷한 작품\n살펴보기",
+    "Build the\nM1 list": "M1 목록\n만들기", "Look at\nsimilar titles": "비슷한 작품\n살펴보기",
     "Check availability,\ndubbing and promotion\nwith the team": "지역팀과 함께\n공개 여부, 더빙,\n홍보 확인하기",
     "Record\nand update": "기록하고\n갱신하기",
     "Gives an order, not a go/no-go decision.": "순서를 줄 뿐, 진출 여부를 정하지 않습니다.",
@@ -196,21 +211,40 @@ EXACT.update({  # slides 10, 11 and 14 after the model-choice revision
     "+ genre, episodes\n(known before release)": "+ 장르·회차 수\n(공개 전에 아는 정보)",
     "+ comparables\n(synopsis embeddings,\nsimilarity search)": "+ 유사작\n(줄거리 임베딩,\n유사작 탐색)",
     "Same 11 inputs as M3 ·\n5 networks ×\n209 parameters": "M3와 같은 입력 11개 ·\n신경망 5개 ×\n파라미터 209개",
-    "Not adopted": "채택 안 함", "Simpler alternative": "더 단순한 대안",
-    "Recommended default": "기본 권장", "On hold": "보류",
-    "M2  Recommended default": "M2  기본 권장",
+    "Not adopted": "채택 안 함", "Practical start": "실무 우선 도입",
+    "Rule pick · extension": "규칙상 채택 · 확장 대안", "On hold": "보류",
+    "M1  Practical start": "M1  실무 우선 도입", "M2  Pre-set rule pick": "M2  사전 규칙 채택",
     "· same order for every title": "· 작품 특성과 무관한 순서",
     "M0 order is shared within a quarter, before exclusions and tie-breaking.": "M0 순서는 같은 분기 작품이 공유(시장 제외·동점 처리 전).",
-    "Pre-set rule: M3 only if it beats M2; otherwise M2.\nInterval includes 0 → M2.": "미리 정한 규칙: M3가 M2보다 나을 때만 M3, 아니면 M2.\n구간이 0을 포함 → M2.",
-    "M2 reaches 99% of ANN's hits (6.19 vs 6.25) without\nsynopsis embeddings, comparable search or neural networks.":
-        "M2는 줄거리 임베딩, 유사작 탐색, 신경망 없이\nANN 적중의 99%에 도달합니다 (6.19 대 6.25).",
+    "Pre-set rule: M3 only if it beats M2; otherwise M2.\nNot significant (interval includes 0) → M2.": "미리 정한 규칙: M3가 M2보다 나을 때만 M3, 아니면 M2.\n유의하지 않음(구간이 0을 포함) → M2.",
+    "Same logistic regression, one block of information at a time · paired on the same 453 titles": "같은 로지스틱 회귀에 정보를 한 묶음씩 추가 · 같은 453편끼리 짝지어 비교",
+    "Step": "단계", "Information added": "더한 정보", "Mean gain\n(hits per 10)": "평균 개선\n(10곳당)",
+    "p-value": "p값", "Significant?\np < 0.05": "통계적 유의?\np < 0.05", "Meaningful?\ngain ≥ 0.1": "실질적 개선?\n0.1곳 이상",
+    "Recommendation": "추천",
+    "+ language, country,\n   region history": "+ 언어·제작국·\n   지역 이력", "+ genre, episodes": "+ 장르·회차 수",
+    "+ comparables\n   (synopsis embeddings)": "+ 유사작\n   (줄거리 임베딩)", "+ neural network\n   (1,045 parameters)": "+ 신경망\n   (파라미터 1,045개)",
+    "+ comparables found by\n   language and genre": "+ 언어·장르로\n   찾은 유사작",
+    "Start here": "우선 도입", "Extension option": "확장 대안", "Re-test later": "향후 재검증",
+    "Post hoc · chosen after the results were seen, so not confirmed": "사후 탐색 · 결과를 본 뒤 고른 비교라 확증 아님",
+    "Significant: two-sided paired t-test per title (H0: mean gain = 0), p < 0.05. Meaningful: mean gain of at least 0.1 hits per 10, set before scoring.":
+        "통계적 유의: 작품별 짝지은 t-검정, 양측(H0: 평균 개선 = 0), p < 0.05. 실질적 개선: 10곳당 평균 0.1곳 이상(채점 전에 정함).",
+    "No correction for multiple comparisons. The 95% intervals agree with every p-value (report). The pre-set comparables rule: slide 10.":
+        "다중비교 보정은 하지 않음. 95% 구간 판단도 모든 p값과 같음(보고서). 유사작에 대한 사전 규칙: 10장.",
+    "Only M0 → M1 is both significant and meaningful → start with M1; add genre (M2) as an extension.":
+        "통계적·실질적으로 모두 의미 있는 단계는 M0 → M1뿐 → M1부터 도입, 장르(M2)는 확장 대안.",
+    "A suggestion drawn from these results; costs were not measured, so no model is shown to be cost-optimal.":
+        "결과를 보고 도출한 제안이며, 비용은 재지 않아 어느 모델도 경제적 최적이라고 보이지 않음.",
+    "Most of the gain is M0 → M1 (+1.69 hits): start with M1.\nM2 reaches 99% of ANN's hits without synopsis embeddings or neural networks.":
+        "이득은 대부분 M0 → M1에서 나옴 (+1.69곳): 실무는 M1부터.\nM2는 줄거리 임베딩·신경망 없이 ANN 적중의 99%에 도달.",
     "M2 is not shown to beat M1.": "M2가 M1보다 낫다고 확인하지 못함.",
     "ANN − M2 not tested separately.": "ANN − M2는 따로 검정하지 않음.",
     "M3 without synopsis (M3a) 6.24; M3 − M3a −0.01 [−0.04, +0.03].": "줄거리를 뺀 M3(M3a) 6.24곳, M3 − M3a −0.01 [−0.04, +0.03].",
     "M3: 12 coefficients; ANN: 1,045 parameters in total": "M3 계수 12개, ANN 파라미터 모두 1,045개",
-    "Default: M2 list · If simplicity matters most: M1 ·\nOn hold: comparables, synopsis embeddings, neural networks (gain not confirmed)":
-        "기본: M2 목록 · 단순함이 가장 중요하면: M1 ·\n보류: 유사작, 줄거리 임베딩, 신경망 (이득 확인 안 됨)",
-    "Start with language, country and genre history before adding complex AI.": "복잡한 AI를 들이기 전에 언어·제작국·장르 이력부터 쓴다.",
+    "Start: M1 list · Extension: M2 (+ genre, episodes) ·\nOn hold: comparables, synopsis embeddings, neural networks (gain not confirmed)":
+        "우선 도입: M1 목록 · 확장 대안: M2 (+ 장르·회차) ·\n보류: 유사작, 줄거리 임베딩, 신경망 (이득 확인 안 됨)",
+    "Answers above: the Tangerines list shown earlier. The M1 list also hit 10 of 10.":
+        "위 답은 앞에서 본 폭싹 속았수다 목록. M1 목록도 10곳 모두 적중.",
+    "Start with language, country and region history; add genre as an extension.": "언어·제작국·지역 이력부터 쓰고, 장르는 확장으로 더한다.",
     "Availability and promotion unobserved; the pre-set rule was applied to evaluation-period results, so performance may be slightly optimistic.":
         "제공 여부와 홍보는 관측하지 못했고, 미리 정한 규칙을 평가 기간 결과로 적용해 성과가 다소 낙관적일 수 있음.",
 })
@@ -264,6 +298,7 @@ RULES = [  # applied in order to strings without an exact match
     (r"^(%s)(  ·  n=\d+)$" % _langs, lambda m: LANGUAGES[m[1]] + m[2]),
     (r"^(%s) (\d+%%)" % _langs, lambda m: f"{LANGUAGES[m[1]]} {m[2]}"),
     (r"(%s)" % _genres, lambda m: GENRES[m[1]]),
+    (r"^(\d+\.\d+) of 10$", r"10곳 중 \1곳"),
     (r"95% interval", "95% 구간"), (r"^95% CI ", "95% 구간 "),
     (r"([+−]?\d+\.\d+) hits", r"\1곳"),
 ]

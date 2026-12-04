@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-04T13:48:04.806692</dc:date>
+    <dc:date>2026-12-04T16:18:22.456228</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -35,7 +35,7 @@ L 1152 0
 L 1152 44.64 
 L 0 44.64 
 z
-" clip-path="url(#pc82a9079ce)" style="fill: #20312a"/>
+" clip-path="url(#p05ae0d7d57)" style="fill: #20312a"/>
    </g>
    <g id="patch_3">
     <path d="M 856.8 8.64 
@@ -43,7 +43,7 @@ L 1103.04 8.64
 L 1103.04 36 
 L 856.8 36 
 z
-" clip-path="url(#pc82a9079ce)" style="fill: #f6dda1"/>
+" clip-path="url(#p05ae0d7d57)" style="fill: #f6dda1"/>
    </g>
    <g id="patch_4">
     <path d="M 39.6 118.08 
@@ -51,7 +51,7 @@ L 1112.4 118.08
 L 1112.4 158.4 
 L 39.6 158.4 
 z
-" clip-path="url(#pc82a9079ce)" style="fill: #e8eee5"/>
+" clip-path="url(#p05ae0d7d57)" style="fill: #e8eee5"/>
    </g>
    <g id="patch_5">
     <path d="M 52.56 125.28 
@@ -59,7 +59,7 @@ L 57.6 125.28
 L 57.6 151.2 
 L 52.56 151.2 
 z
-" clip-path="url(#pc82a9079ce)" style="fill: #32664f"/>
+" clip-path="url(#p05ae0d7d57)" style="fill: #32664f"/>
    </g>
    <g id="patch_6">
     <path d="M 39.6 164.16 
@@ -67,7 +67,7 @@ L 1112.4 164.16
 L 1112.4 204.48 
 L 39.6 204.48 
 z
-" clip-path="url(#pc82a9079ce)" style="fill: #f0eee4"/>
+" clip-path="url(#p05ae0d7d57)" style="fill: #f0eee4"/>
    </g>
    <g id="patch_7">
     <path d="M 52.56 171.36 
@@ -75,7 +75,7 @@ L 57.6 171.36
 L 57.6 197.28 
 L 52.56 197.28 
 z
-" clip-path="url(#pc82a9079ce)" style="fill: #32664f"/>
+" clip-path="url(#p05ae0d7d57)" style="fill: #32664f"/>
    </g>
    <g id="patch_8">
     <path d="M 39.6 210.24 
@@ -83,7 +83,7 @@ L 1112.4 210.24
 L 1112.4 250.56 
 L 39.6 250.56 
 z
-" clip-path="url(#pc82a9079ce)" style="fill: #e8eee5"/>
+" clip-path="url(#p05ae0d7d57)" style="fill: #e8eee5"/>
    </g>
    <g id="patch_9">
     <path d="M 52.56 217.44 
@@ -91,7 +91,7 @@ L 57.6 217.44
 L 57.6 243.36 
 L 52.56 243.36 
 z
-" clip-path="url(#pc82a9079ce)" style="fill: #32664f"/>
+" clip-path="url(#p05ae0d7d57)" style="fill: #32664f"/>
    </g>
    <g id="patch_10">
     <path d="M 39.6 256.32 
@@ -99,7 +99,7 @@ L 1112.4 256.32
 L 1112.4 296.64 
 L 39.6 296.64 
 z
-" clip-path="url(#pc82a9079ce)" style="fill: #f0eee4"/>
+" clip-path="url(#p05ae0d7d57)" style="fill: #f0eee4"/>
    </g>
    <g id="patch_11">
     <path d="M 52.56 263.52 
@@ -107,7 +107,7 @@ L 57.6 263.52
 L 57.6 289.44 
 L 52.56 289.44 
 z
-" clip-path="url(#pc82a9079ce)" style="fill: #32664f"/>
+" clip-path="url(#p05ae0d7d57)" style="fill: #32664f"/>
    </g>
    <g id="patch_12">
     <path d="M 39.6 331.92 
@@ -115,7 +115,7 @@ L 292.32 331.92
 L 292.32 414 
 L 39.6 414 
 z
-" clip-path="url(#pc82a9079ce)" style="fill: #e8eee5"/>
+" clip-path="url(#p05ae0d7d57)" style="fill: #e8eee5"/>
    </g>
    <g id="patch_13">
     <path d="M 312.48 331.92 
@@ -123,7 +123,7 @@ L 565.2 331.92
 L 565.2 414 
 L 312.48 414 
 z
-" clip-path="url(#pc82a9079ce)" style="fill: #e8eee5"/>
+" clip-path="url(#p05ae0d7d57)" style="fill: #e8eee5"/>
    </g>
    <g id="patch_14">
     <path d="M 585.36 331.92 
@@ -131,7 +131,7 @@ L 838.08 331.92
 L 838.08 414 
 L 585.36 414 
 z
-" clip-path="url(#pc82a9079ce)" style="fill: #f6dda1"/>
+" clip-path="url(#p05ae0d7d57)" style="fill: #f6dda1"/>
    </g>
    <g id="patch_15">
     <path d="M 858.24 331.92 
@@ -139,7 +139,7 @@ L 1110.96 331.92
 L 1110.96 414 
 L 858.24 414 
 z
-" clip-path="url(#pc82a9079ce)" style="fill: #e8eee5"/>
+" clip-path="url(#p05ae0d7d57)" style="fill: #e8eee5"/>
    </g>
    <g id="patch_16">
     <path d="M 39.6 431.28 
@@ -147,7 +147,7 @@ L 1112.4 431.28
 L 1112.4 499.68 
 L 39.6 499.68 
 z
-" clip-path="url(#pc82a9079ce)" style="fill: #20312a"/>
+" clip-path="url(#p05ae0d7d57)" style="fill: #20312a"/>
    </g>
    <g id="text_1">
     <text style="font-weight: 700; font-size: 12px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start; fill: #ffffff" x="37.44" y="27" transform="rotate(-0 37.44 27)">WHERE WILL IT TRAVEL?</text>
@@ -201,51 +201,54 @@ z
     <text style="font-size: 14px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start; fill: #32664f" x="39.6" y="320.76" transform="rotate(-0 39.6 320.76)">우리의 제안이며, 검증하지 않았습니다.</text>
    </g>
    <g id="text_18">
-    <text style="font-weight: 700; font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #20312a" transform="translate(134.79625 369.55875)">M2 목록</text>
-    <text style="font-weight: 700; font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #20312a" transform="translate(141.96 388.52875)">만들기</text>
+    <text style="font-size: 14px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: end; fill: #32664f" x="1112.4" y="320.76" transform="rotate(-0 1112.4 320.76)">위 답은 앞에서 본 폭싹 속았수다 목록. M1 목록도 10곳 모두 적중.</text>
    </g>
    <g id="text_19">
-    <text style="font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #32664f" x="302.4" y="377.64" transform="rotate(-0 302.4 377.64)">→</text>
+    <text style="font-weight: 700; font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #20312a" transform="translate(134.79625 369.55875)">M1 목록</text>
+    <text style="font-weight: 700; font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #20312a" transform="translate(141.96 388.52875)">만들기</text>
    </g>
    <g id="text_20">
+    <text style="font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #32664f" x="302.4" y="377.64" transform="rotate(-0 302.4 377.64)">→</text>
+   </g>
+   <g id="text_21">
     <text style="font-weight: 700; font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #20312a" transform="translate(396.0275 369.75375)">비슷한 작품</text>
     <text style="font-weight: 700; font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #20312a" transform="translate(406.84 388.52875)">살펴보기</text>
    </g>
-   <g id="text_21">
+   <g id="text_22">
     <text style="font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #32664f" x="575.28" y="377.64" transform="rotate(-0 575.28 377.64)">→</text>
    </g>
-   <g id="text_22">
+   <g id="text_23">
     <text style="font-weight: 700; font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #20312a" transform="translate(660.9075 360.31375)">지역팀과 함께</text>
     <text style="font-weight: 700; font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #20312a" transform="translate(653.9075 378.765)">공개 여부, 더빙,</text>
     <text style="font-weight: 700; font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #20312a" transform="translate(660.9075 398.09)">홍보 확인하기</text>
    </g>
-   <g id="text_23">
+   <g id="text_24">
     <text style="font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #32664f" x="848.16" y="377.64" transform="rotate(-0 848.16 377.64)">→</text>
    </g>
-   <g id="text_24">
+   <g id="text_25">
     <text style="font-weight: 700; font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #20312a" transform="translate(952.6 369.64875)">기록하고</text>
     <text style="font-weight: 700; font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #20312a" transform="translate(952.6 388.52875)">갱신하기</text>
    </g>
-   <g id="text_25">
-    <text style="font-weight: 700; font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #ffffff" transform="translate(56.88 459.91375)">기본: M2 목록 · 단순함이 가장 중요하면: M1 ·</text>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #ffffff" transform="translate(56.88 459.32)">우선 도입: M1 목록 · 확장 대안: M2 (+ 장르·회차) ·</text>
     <text style="font-weight: 700; font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #ffffff" transform="translate(56.88 478.2)">보류: 유사작, 줄거리 임베딩, 신경망 (이득 확인 안 됨)</text>
    </g>
-   <g id="text_26">
-    <text style="font-weight: 700; font-size: 18px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="39.6" y="531.72" transform="rotate(-0 39.6 531.72)">복잡한 AI를 들이기 전에 언어·제작국·장르 이력부터 쓴다.</text>
-   </g>
    <g id="text_27">
-    <text style="font-weight: 700; font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="39.6" y="564.12" transform="rotate(-0 39.6 564.12)">순서를 줄 뿐, 진출 여부를 정하지 않습니다.</text>
+    <text style="font-weight: 700; font-size: 18px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="39.6" y="531.72" transform="rotate(-0 39.6 531.72)">언어·제작국·지역 이력부터 쓰고, 장르는 확장으로 더한다.</text>
    </g>
    <g id="text_28">
-    <text style="font-size: 12px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start; fill: #32664f" x="39.6" y="586.44" transform="rotate(-0 39.6 586.44)">수요가 낮아도, 공개되지 않아도 똑같이 0으로 나타납니다.</text>
+    <text style="font-weight: 700; font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="39.6" y="564.12" transform="rotate(-0 39.6 564.12)">순서를 줄 뿐, 진출 여부를 정하지 않습니다.</text>
    </g>
    <g id="text_29">
+    <text style="font-size: 12px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start; fill: #32664f" x="39.6" y="586.44" transform="rotate(-0 39.6 586.44)">수요가 낮아도, 공개되지 않아도 똑같이 0으로 나타납니다.</text>
+   </g>
+   <g id="text_30">
     <text style="font-size: 12px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start; fill: #32664f" x="39.6" y="610.92" transform="rotate(-0 39.6 610.92)">제공 여부와 홍보는 관측하지 못했고, 미리 정한 규칙을 평가 기간 결과로 적용해 성과가 다소 낙관적일 수 있음.</text>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="pc82a9079ce">
+  <clipPath id="p05ae0d7d57">
    <rect x="0" y="0" width="1152" height="648"/>
   </clipPath>
  </defs>

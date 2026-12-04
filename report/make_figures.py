@@ -138,8 +138,8 @@ def similarity():
 def model_ladder():
     fig, ax = canvas(6.6, 3.1, 13.2, 6.2)
     rows = [("M0", "시장의 과거 해외 진입률 base만 (학습 없음)", "1 / 0", PALE),
-            ("M1", "+ 같은 주 언어, 같은 지역, 언어 이력, 제작국 이력, 언어의 세계 이력", "6 / 7", PALE),
-            ("M2", "+ 장르 이력, 장르의 세계 이력, log(1+회차)   ← 채택", "9 / 10", GOLD),
+            ("M1", "+ 같은 주 언어, 같은 지역, 언어 이력, 제작국 이력, 언어의 세계 이력", "6 / 7", GOLD),
+            ("M2", "+ 장르 이력, 장르의 세계 이력, log(1+회차)", "9 / 10", PALE),
             ("M3", "+ 유사작 이력(L+G+T로 고른 10편), 유사작의 세계 이력", "11 / 12", PALE),
             ("M3a", "M3와 같되 유사작을 L+G로만 다시 고름 (줄거리 제외)", "11 / 12", PALE),
             ("ANN", "M3와 같은 입력 11개, 은닉층 1개(16노드), 신경망 5개 평균", "11 / 1,045", PALE)]
@@ -256,7 +256,7 @@ def hits_dist():
     d = pd.read_csv(DATA / "rq2_hits_distribution.csv")
     fig, ax = plt.subplots(figsize=(6.6, 2.5))
     w = 0.27
-    for off, col, colr, lab in ((-w, "M0", GREY, "M0 기본 목록"), (0, "M2", GREEN, "M2 채택"), (w, "ceiling", GOLD, "가능한 최대(상한)")):
+    for off, col, colr, lab in ((-w, "M0", GREY, "M0 기본 목록"), (0, "M2", GREEN, "M2 목록 (사례 그림)"), (w, "ceiling", GOLD, "가능한 최대(상한)")):
         ax.bar(d.hits + off, d[col], width=w, color=colr, label=lab)
     for x, v in zip(d.hits, d.M2):
         ax.text(x, v + 4, str(v), ha="center", fontsize=6.8, color=GREEN)

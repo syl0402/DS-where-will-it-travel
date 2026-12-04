@@ -81,15 +81,17 @@ RQ1 포스터 사례: Celebrity (rq1_poster_case.csv, 규칙으로 선정). 같�
 | 7 | `r_07_rq1_association` | `rq1_groups`, `sample_timeline` | 묶음별 상관 차이와 기술적 구간 및 표본 흐름을 표시한다. |
 | 8 | `r_08_tangerines_indonesia` | `lead_evidence`, `lead_ranks`, `market_names` | 인도네시아 순위 86→3→1과 그때 사용한 이력 정보를 단계별로 읽는다. 유사작 이력은 참고이며 실제 진입은 공개하지 않는다. |
 | 9 | `r_09_tangerines_rank_changes` | `lead_ranks`, `market_names` | 상위 10곳 목록에서 바뀐 시장 수는 10→1→0이다. 선은 목록에 남은 시장의 순위 이동을 나타낸다. |
-| 10 | `r_10_hits_per_ten` | `rq2_metrics`, `rq2_diffs`, `results.json` | 평가 작품 453편에서 기본 목록 M0와 권고 기본값 M2를 비교한다. M3−M2 구간이 0을 포함하므로 사전 규칙에 따라 M2를 유지한다. |
-| 11 | `r_11_paired_model_complexity` | `model_complexity`, `rq2_metrics`, `rq2_diffs`, `rq3_groups`, `results.json` | 평가 작품 453편의 복잡도 계단에서 M0→M1의 짝지은 차이가 가장 크다. M2의 평균 적중은 ANN의 약 99%이며 이후 단계의 구간은 0을 포함한다. |
+| 10 | `r_10_hits_per_ten` | `rq2_metrics`, `rq2_diffs`, `results.json` | 평가 작품 453편의 Precision@10: M2 61.9% vs 기본 목록 M0 44.5%(M2−M0 +17.4%p, p < 0.001, 구간 [15.1, 19.8]). M1 61.3%도 함께 표시. 유사작 검증의 사전 규칙(이 장에서만 설명): M3−M2 +0.4%p, p = 0.066으로 기준 미충족 → 유사작의 추가 가치 확인 못함. |
+| 11 | `r_11_paired_model_complexity` | `model_complexity`, `rq2_metrics`, `rq2_diffs`, `rq3_groups`, `results.json` | 모델 종합 판단표: 더한 정보, Precision@10, 앞 단계 대비 개선, p값 [95% 구간], 1%p 이상 여부, 추정 파라미터, 제안. M0→M1 +16.9%p(p < 0.001)만 두 기준을 넘고 이후 단계는 모두 1%p 미만·유의하지 않음 → M1 우선 도입, M2 확장 대안, M3·ANN 보류, M3a(사후 탐색) 향후 검증 후보. 다중비교 보정 없음, 경제적 최적성 아님. |
 | 12a | `r_12a_tangerines_card` | `lead_titles`, `lead_ranks`, `lead_comparables`, `market_names`, TMDB 포스터 | M2 검토 목록과 참고 작품을 소개한다. 작품의 진입과 적중은 공개하지 않는다. |
 | 12b | `r_12b_tangerines_reveal` | 12a 원본 및 `rq2_hits_distribution`, `results.json` | 같은 위치에서 M0 1/10, M2 10/10을 공개한다. 친숙함으로 고른 사례임을 밝히고 전체 453편의 적중 분포를 병기한다. |
 | 13 | `r_13_rule_selected_cases` | `case_compare`, `case_titles`, `lead_titles`, `results.json`, TMDB 포스터 | 규칙 선정 세 작품의 M0→M2 적중을 비교하고 친숙한 대표작은 다른 표식으로 구분한다. |
-| 14 | `r_14_review_workflow` | `lead_ranks`, `lead_comparables`, `market_names`, `slide_copy.md` | 네 질문과 활용 순서에 기본 M2·단순한 대안 M1·추가 복잡도 보류를 연결한다. 제공 여부·홍보 미관측과 평가 기간에 판정 규칙을 적용한 한계를 명시한다. |
+| 14 | `r_14_review_workflow` | `lead_ranks`, `lead_comparables`, `market_names`, `slide_copy.md` | 네 질문의 답(사전 규칙 M2 목록, 이 작품은 M1도 10/10)과 활용 순서에 실무 우선 M1·확장 대안 M2·추가 복잡도 보류를 연결한다. 제공 여부·홍보 미관측과 평가 기간에 판정 규칙을 적용한 한계를 명시한다. |
 | A1 | `r_A1_tangerines_full_card` | 12b 원본 및 `lead_evidence` | 상세 이력과 참고 작품 정보를 보여 준다. M2가 쓰는 이력값과 M3 순위·유사작 이력 참고값을 구분한다. |
 | A2 | `r_A2_cashero_full_card` | `case_titles`, `case_ranks`, `case_evidence`, `case_comparables`, `market_names`, `rq2_hits_distribution`, `results.json`, TMDB 포스터 | 121편 중 50% 위치 작품의 상세 카드. |
 | A3 | `r_A3_the_royals_full_card` | A2와 같은 원본 | 121편 중 75% 위치 작품의 상세 카드. |
 | A4 | `r_A4_heweliusz_full_card` | A2와 같은 원본 | 121편 중 25% 위치 작품의 상세 카드. |
 
 1장·12장·A1은 `scripts/viz/lead_slides.py`, 8–11장은 `scripts/viz/model_slides.py`, 2–7장·13–14장·A2–A4는 `scripts/viz/story_slides.py`로 생성한다.
+
+보고서 전용 그림 `report/figures/b04_model_tree.png` (report/make_brief_figures.py): 세로형 모형 관계 도식. M0 44.5% → M1 61.3%(+16.9%p, 실무 추천) → M2 61.9%(확장 대안) → M3 62.3% / M3a 62.4%(사후 탐색, 점선) → ANN 62.5%(도입 보류). 간결판 6장과 Project Brief 3쪽에 사용.

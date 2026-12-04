@@ -20,7 +20,7 @@ def svg_text(p):
 
 
 def tidy(s):
-    return re.sub(r"<[^>]+>", " ", s).replace("−", "-").replace("–", "-")
+    return re.sub(r"<[A-Za-z/][^<>]*>", " ", s).replace("−", "-").replace("–", "-")
 
 
 slides_en = {p.stem: tidy(svg_text(p)) for p in sorted((ROOT / "figures" / "final").glob("r_*.svg"))}
@@ -58,8 +58,14 @@ key = {
     "genre 32%": f"{L['market_rates']['h_genre']:.0%}", "comp 72%": f"{L['market_rates']['h_comp']:.0%}",
     "overseas 42": str(L["n_overseas"]), "ANN ratio 99%": f"{M['M2'] / M['ANN']:.0%}",
 }
+# Precision@10 (%, %p) is the core unit since the M1-first revision; the same stored value in that form also counts.
+pct = lambda x: f"{x * 10:.1f}"
+cip = lambda d: f"[{d['ci_lo'] * 100:.1f}, {d['ci_hi'] * 100:.1f}]".replace("-0.0,", "0.0,")
+alt = {m: pct(M[m]) + "%" for m in ("random", "M0", "M1", "M2", "M3", "ANN", "ceiling")}
+alt.update({k: f"+{D[k]['diff'] * 100:.1f}%p" for k in ("M1-M0", "M2-M1", "M3-M2", "ANN-M3", "M2-M0")})
+alt.update({k + " CI": cip(D[k]) for k in ("M1-M0", "M2-M1", "M3-M2", "M2-M0")})
 need = {"slides_en": ["random", "M0", "M2", "ceiling", "M1-M0", "M2-M1", "M3-M2", "ANN-M3", "M2-M0", "RQ1 diff",
-                      "n eval", "base 17%", "lang 70%", "genre 32%", "ID ranks", "ANN ratio 99%"],
+                      "n eval", "base 17%", "lang 70%", "genre 32%", "ID ranks"],  # slide 11 redesign (p-value table) dropped the ANN ratio line
         "slide_copy": ["random", "M0", "M2", "ceiling", "M2-M0 CI", "M1-M0 CI", "M2-M1 CI", "M3-M2 CI", "RQ1 CI",
                        "RQ1 top5", "RQ1 rest", "ID ranks", "lang 70%"],
         "guide": ["M0", "M2", "M1-M0 CI", "M2-M1 CI", "M3-M2 CI", "ANN-M3", "zero entry", "share 10"],
@@ -68,7 +74,7 @@ need["slides_ko"] = need["slides_en"]
 print("1. key numbers")
 for doc, ks in need.items():
     text = DOCS[doc].replace("[+", "[").replace(", +", ", ")  # the report writes intervals as [+1.45, +1.93]
-    miss = [f"{k}={key[k]}" for k in ks if key[k] not in text]
+    miss = [f"{k}={key[k]}" for k in ks if key[k] not in text and not (k in alt and alt[k] in text)]
     print(f"  {doc:10s} {len(ks) - len(miss)}/{len(ks)}", "" if not miss else f"missing {miss}")
     problems += [f"{doc} missing {m}" for m in miss]
 
