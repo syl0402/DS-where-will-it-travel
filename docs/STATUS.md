@@ -21,8 +21,8 @@
 ✅ 최종 그림 1~14장(12a·12b)과 부록 A1~A4, figures/final (2026-12-04 검토 완료)
 ✅ 슬라이드 PDF 조립: slides/where_will_it_travel.pdf (19쪽 = 본편 15 + 부록 4, 16:9, 무손실, scripts/s6_pdf.py). 대본은 PDF에 없고 ../team_guide/slide_copy.md에 있음
 ✅ 한국어판 PDF: slides/where_will_it_travel_ko.pdf (같은 19쪽, figures/final_ko, scripts/viz/ko_slides.py). 영어 그림을 고치면 ko_slides.py → s6_pdf.py --ko 순서로 다시 만듦
-✅ 팀원용 종합 분석 보고서 (2026-12-04): report/where_will_it_travel_team_report.pdf + .docx (A4 세로, 한국어). 만드는 법: report/make_figures.py → report/build_report.py → report/to_pdf.ps1(Word로 목차 갱신·PDF). 새 분석 없음, 숫자는 results.json·figures/data
-✅ 팀원용 보고서 간결판 (2026-12-04): report/where_will_it_travel_team_brief.pdf + .docx (18쪽, 1쪽 핵심 요약; 2026-12-04 최종 개정: 핵심 지표 Precision@10, 모델 종합 판단표(개선 폭·구간·p값·1%p·복잡성), 제안 M1 우선 도입·M2 확장 대안·M3a 향후 검증 후보·M3·ANN 보류, 사전 규칙은 RQ2 유사작 검증 장치로만 설명, 사례 그림은 M2 목록으로 표시). 만드는 법: report/make_figures.py → report/make_brief_figures.py → report/build_brief.py → report/to_pdf.ps1 -Name where_will_it_travel_team_brief → report/verify.py where_will_it_travel_team_brief. 기존 상세판은 28쪽으로 보존(같은 개정 반영)
+✅ 팀원용 종합 분석 보고서 (2026-12-04): report/where_will_it_travel_team_report.pdf (A4 세로, 한국어). 만드는 법: report/make_figures.py → report/build_report.py → report/to_pdf.ps1(Word로 목차 갱신·PDF). 새 분석 없음, 숫자는 results.json·figures/data
+✅ 팀원용 보고서 간결판 (2026-12-04): report/where_will_it_travel_team_brief.pdf (18쪽, 1쪽 핵심 요약; 2026-12-04 최종 개정: 핵심 지표 Precision@10, 모델 종합 판단표(개선 폭·구간·p값·1%p·복잡성), 제안 M1 우선 도입·M2 확장 대안·M3a 향후 검증 후보·M3·ANN 보류, 사전 규칙은 RQ2 유사작 검증 장치로만 설명, 사례 그림은 M2 목록으로 표시). 만드는 법: report/make_figures.py → report/make_brief_figures.py → report/build_brief.py → report/to_pdf.ps1 -Name where_will_it_travel_team_brief → report/verify.py where_will_it_travel_team_brief. 기존 상세판은 28쪽으로 보존(같은 개정 반영) · .docx는 빌드 중간 파일이라 저장소에 두지 않음(.gitignore, 다시 빌드하면 생성)
 ✅ 5단계 최종 검토 (2026-12-04): scripts/s7_final_check.py로 슬라이드(영·한 SVG 글자)·대본·가이드·보고서 숫자와 표현 대조. 꼭 고칠 것 없음. 배정 시간 18:35는 기획안 기준 '18분 이내'보다 35초 김(수업 기준 15–20분은 충족)
 ⬜ 5단계 외부 검토(Codex) → 항목별 판단·반영
 — 리허설 시간 측정: 사용자 판단으로 이 작업 범위에서 제외 (발표 담당자 몫)
