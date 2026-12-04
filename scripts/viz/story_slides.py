@@ -248,22 +248,29 @@ def action_plan():
     )
     fig, ax = canvas(6, TITLES[14])
     for index, (question, answer) in enumerate(zip(OPENING_QUESTIONS, answers)):
-        y = 1.78 + index * .83
-        box(ax, .55, y, 14.9, .72, PALE if index % 2 == 0 else "#f0eee4")
-        box(ax, .73, y + .14, .07, .44, GREEN)
-        label(ax, .97, y + .40, question, 16, bold=True)
-        label(ax, 7.42, y + .40, answer, 16, color=GREEN)
+        y = 1.64 + index * .64
+        box(ax, .55, y, 14.9, .56, PALE if index % 2 == 0 else "#f0eee4")
+        box(ax, .73, y + .10, .07, .36, GREEN)
+        label(ax, .97, y + .31, question, 16, bold=True)
+        label(ax, 7.42, y + .31, answer, 16, color=GREEN)
     steps = ("Build the\nM2 list", "Look at\nsimilar titles",
              "Check availability,\ndubbing and promotion\nwith the team", "Record\nand update")
-    label(ax, .55, 5.47, "Our proposal; not tested.", 14, color=GREEN)
+    label(ax, .55, 4.39, "Our proposal; not tested.", 14, color=GREEN)
     for index, step in enumerate(steps):
         x = .55 + index * 3.79
-        box(ax, x, 5.74, 3.51, 1.50, GOLD if index == 2 else PALE)
-        label(ax, x + 1.755, 6.48, step, 17, align="center", bold=True, va="center")
+        box(ax, x, 4.61, 3.51, 1.14, GOLD if index == 2 else PALE)
+        label(ax, x + 1.755, 5.18, step, 16, align="center", bold=True, va="center")
         if index < len(steps) - 1:
-            label(ax, x + 3.65, 6.50, "→", 16, align="center", color=GREEN)
-    label(ax, .55, 7.89, "Gives an order, not a go/no-go decision.", 20, bold=True)
-    label(ax, .55, 8.38, "Low demand and no availability both appear as 0.", 16, color=GREEN)
+            label(ax, x + 3.65, 5.18, "→", 16, align="center", color=GREEN)
+    box(ax, .55, 5.99, 14.9, .95, INK)
+    label(ax, .79, 6.17, "Default: M2 list · If simplicity matters most: M1 ·\n"
+          "On hold: comparables, synopsis embeddings, neural networks (gain not confirmed)",
+          16, bold=True, color="white", va="top")
+    label(ax, .55, 7.32, "Start with language, country and genre history before adding complex AI.", 18, bold=True)
+    label(ax, .55, 7.77, "Gives an order, not a go/no-go decision.", 16, bold=True)
+    label(ax, .55, 8.08, "Low demand and no availability both appear as 0.", 12, color=GREEN)
+    label(ax, .55, 8.42, "Availability and promotion unobserved; the pre-set rule was applied to evaluation-period results, "
+          "so performance may be slightly optimistic.", 12, color=GREEN)
     save(fig, "r_14_review_workflow")
 
 

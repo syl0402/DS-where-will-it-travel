@@ -145,14 +145,19 @@ def evaluation(metrics, diffs):
     ]
     fig, ax = canvas(4, f"{m2_title} of 10 correct, against {m0_title} from the base list")
     label(ax, .55, 1.81, f"Average hits per 10 recommended markets · {n} titles", 19, color=GREEN)
+    label(ax, 15.45, 1.81, "M0 order is shared within a quarter, before exclusions and tie-breaking.",
+          12, color=GREEN, align="right")
     for index, (model, name) in enumerate(
-        (("random", "Random list"), ("M0", "M0  Base list"), ("M1", "M1  Comparison"), ("M2", "M2  Review list"),
+        (("random", "Random list"), ("M0", "M0  Base list"), ("M1", "M1  Comparison"), ("M2", "M2  Recommended default"),
          ("ceiling", "Best possible"))
     ):
         y = 2.25 + index * .75
         hits = metrics.loc[model, "p10"] * 10
         color = GREEN if model == "M2" else "#899d8a"
-        label(ax, .55, y + .25, name, 16 if model == "M1" else 20, bold=model == "M2")
+        label(ax, .55, y + (.11 if model == "M0" else .25), name,
+              16 if model in ("M1", "M2") else 20, bold=model == "M2")
+        if model == "M0":
+            label(ax, .55, y + .40, "· same order for every title", 14)
         for slot in range(10):
             x = 4.29 + slot * .87
             filled = min(1, max(0, hits - slot))
@@ -175,42 +180,70 @@ def evaluation(metrics, diffs):
           23, bold=True, color="white")
     box(ax, .55, 7.47, 14.9, 1.18, PALE)
     low = 0 if abs(row.ci_lo) < 1e-12 else row.ci_lo * 10
-    label(ax, .81, 7.82, f"M3 − M2: {row['diff'] * 10:+.2f} hits · 95% interval [{low:.2f}, {row.ci_hi * 10:.2f}]", 16)
-    label(ax, .81, 8.23, "Interval includes 0; the pre-set rule keeps M2.", 13)
+    label(ax, .81, 7.75, f"M3 − M2: {row['diff'] * 10:+.2f} hits · 95% interval [{low:.2f}, {row.ci_hi * 10:.2f}]", 16)
+    label(ax, .81, 8.19, "Pre-set rule: M3 only if it beats M2; otherwise M2.\nInterval includes 0 → M2.", 13)
     interval(ax, row, 8.45, 14.99, 7.94, .10)
     save(fig, "r_10_hits_per_ten")
 
 
 def complexity(metrics, diffs):
     sizes = read("model_complexity").set_index("model")
+    saved = json.loads((style.ROOT / "results/results.json").read_text(encoding="utf-8"))
+    for item in saved["model_complexity"]:
+        if any(sizes.loc[item["model"], key] != value for key, value in item.items() if key != "model"):
+            raise ValueError(f"Model complexity mismatch: {item['model']}")
     left, right = sizes.loc["M3"], sizes.loc["ANN"]
-    row = diffs.loc["ANN-M3"]
+    models = ("M0", "M1", "M2", "M3", "ANN")
     if not (left.inputs == right.inputs
             and right.parameters * right.networks_averaged == right.parameters_total
             and all(math.isclose(sizes.loc[model, "hits_per_10"], metrics.loc[model, "p10"] * 10)
-                    for model in ("M3", "ANN"))):
+                    for model in models)):
         raise ValueError("Complexity data do not match the saved model comparison")
-    fig, ax = canvas(5, "Is more complexity worth it? Not confirmed")
-    label(ax, .55, 1.77, f"Same {int(left.inputs)} inputs · {int(row.n)} evaluation titles", 19, color=GREEN)
-    for x, name, detail, saved in (
-        (.55, "M3  Logistic regression", f"{int(left.parameters)} fitted coefficients", left),
-        (8.12, "ANN  Neural networks", f"{int(right.networks_averaged)} networks averaged × {int(right.parameters)} parameters each", right),
-    ):
-        box(ax, x, 2.20, 7.33, 1.51, PALE)
-        label(ax, x + .25, 2.57, name, 21, bold=True)
-        label(ax, x + .25, 3.16, detail, 17)
-        label(ax, x + 7.08, 2.59, f"{saved.hits_per_10:.2f} hits", 19, bold=True, align="right")
-    label(ax, .55, 4.35, "ANN − M3 · paired difference in hits per 10 markets", 21, bold=True)
-    label(ax, .55, 4.86, f"{row['diff'] * 10:+.2f} hits  ·  95% interval [{row.ci_lo * 10:+.2f}, {row.ci_hi * 10:+.2f}]", 19)
-    bound = math.ceil(max(abs(row.ci_lo), abs(row.ci_hi)) * 1000) / 100
-    interval(ax, row, 2.17, 14.02, 5.72, bound, weight=5)
+    hits = metrics.p10 * 10
+    share = round(100 * metrics.loc["M2", "p10"] / metrics.loc["ANN", "p10"])
+    assert share == 99, f"Unexpected rounded M2-to-ANN ratio: {share}%"
+    fig, ax = canvas(5, "Most of the gain comes early; more complexity not confirmed")
+    label(ax, .55, 1.70, f"Hits per 10 recommended markets · {int(metrics.loc['M2', 'n'])} titles", 16, color=GREEN)
+    details = (
+        "Market averages only",
+        "+ language, country,\nregion history",
+        "+ genre, episodes\n(known before release)",
+        "+ comparables\n(synopsis embeddings,\nsimilarity search)",
+        f"Same {int(left.inputs)} inputs as M3 ·\n{int(right.networks_averaged)} networks ×\n{int(right.parameters)} parameters",
+    )
+    judgments = ("Not adopted", "Simpler alternative", "Recommended default", "On hold", "On hold")
+    for index, (name, detail, judgment) in enumerate(zip(models, details, judgments)):
+        x, y = .55 + index * 3.00, 2.35 - index * .115
+        box(ax, x, y, 2.9, 2.50, PALE if name != "M2" else GOLD)
+        label(ax, x + .16, y + .43, name, 22, bold=True)
+        label(ax, x + 2.73, y + .43, f"{hits[name]:.2f}", 25, bold=True, align="right")
+        label(ax, x + .16, y + .83, detail, 16, va="top")
+        label(ax, x + .16, y + 2.18, judgment, 14, bold=True, color=GREEN if name == "M2" else INK)
+    for index, (previous, current) in enumerate(zip(models, models[1:])):
+        row = diffs.loc[f"{current}-{previous}"]
+        positive = row.ci_lo > 0 or row.ci_hi < 0
+        x = 2.03 + index * 3.00
+        color = GREEN if positive else style.MUTED
+        box(ax, x, 4.99, 2.94, .87, PALE if positive else "#ebeae4")
+        low = 0 if abs(row.ci_lo) < 1e-12 else row.ci_lo * 10
+        label(ax, x + 1.47, 5.25, f"{previous} → {current}  {row['diff'] * 10:+.2f} hits",
+              15, bold=True, color=color, align="center")
+        high = format(row.ci_hi * 10, "+.2f" if low < 0 else ".2f")
+        label(ax, x + 1.47, 5.62, f"95% CI [{low:.2f}, {high}]",
+              13, color=color, align="center")
+    box(ax, .55, 6.12, 14.90, .98, INK)
+    label(ax, .80, 6.30, f"M2 reaches {share}% of ANN's hits ({hits['M2']:.2f} vs {hits['ANN']:.2f}) without\n"
+          "synopsis embeddings, comparable search or neural networks.", 18, bold=True, color="white", va="top")
     synopsis = diffs.loc["M3-M3a"]
-    label(ax, .55, 6.88, f"With vs without synopsis: {synopsis['diff'] * 10:+.2f} hits; interval includes zero.", 16)
+    label(ax, .55, 7.41, "M2 is not shown to beat M1.", 12)
+    label(ax, 8.20, 7.41, "ANN − M2 not tested separately.", 12)
+    label(ax, .55, 7.79, f"M3 without synopsis (M3a) {hits['M3a']:.2f}; "
+          f"M3 − M3a {synopsis['diff'] * 10:+.2f} [{synopsis.ci_lo * 10:+.2f}, {synopsis.ci_hi * 10:+.2f}].", 12)
+    label(ax, 8.20, 7.79, f"M3: {int(left.parameters)} coefficients; ANN: {int(right.parameters_total):,} parameters in total", 12)
     groups = read("rq3_groups")
     by_language = groups[(groups.split == "language") & (groups.comparison == "M2-M0")].set_index("group")
     us, other = by_language["diff"][["us_english", "other"]] * 10
-    label(ax, .55, 7.35, f"Both groups: M2 vs M0 · US English {us:+.1f} hits; other titles {other:+.1f}. No between-group test.", 16)
-    label(ax, .55, 8.19, "No added value confirmed, so we keep the list that is easier to explain.", 19, bold=True, color=GREEN)
+    label(ax, .55, 8.27, f"Both groups: M2 vs M0 · US English {us:+.1f} hits; other titles {other:+.1f}. No between-group test.", 12)
     save(fig, "r_11_paired_model_complexity")
 
 

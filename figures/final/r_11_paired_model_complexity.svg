@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-04T13:14:42.538599</dc:date>
+    <dc:date>2026-12-04T13:44:33.426706</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -35,7 +35,7 @@ L 1152 0
 L 1152 44.64 
 L 0 44.64 
 z
-" clip-path="url(#p5effc1686d)" style="fill: #20312a"/>
+" clip-path="url(#pe76839d80f)" style="fill: #20312a"/>
    </g>
    <g id="patch_3">
     <path d="M 816.48 8.64 
@@ -43,58 +43,87 @@ L 1062.72 8.64
 L 1062.72 36 
 L 816.48 36 
 z
-" clip-path="url(#p5effc1686d)" style="fill: #f6dda1"/>
+" clip-path="url(#pe76839d80f)" style="fill: #f6dda1"/>
    </g>
    <g id="patch_4">
-    <path d="M 39.6 158.4 
-L 567.36 158.4 
-L 567.36 267.12 
-L 39.6 267.12 
+    <path d="M 39.6 169.2 
+L 248.4 169.2 
+L 248.4 349.2 
+L 39.6 349.2 
 z
-" clip-path="url(#p5effc1686d)" style="fill: #e8eee5"/>
+" clip-path="url(#pe76839d80f)" style="fill: #e8eee5"/>
    </g>
    <g id="patch_5">
-    <path d="M 584.64 158.4 
-L 1112.4 158.4 
-L 1112.4 267.12 
-L 584.64 267.12 
+    <path d="M 255.6 160.92 
+L 464.4 160.92 
+L 464.4 340.92 
+L 255.6 340.92 
 z
-" clip-path="url(#p5effc1686d)" style="fill: #e8eee5"/>
+" clip-path="url(#pe76839d80f)" style="fill: #e8eee5"/>
    </g>
-   <g id="line2d_1">
-    <path d="M 156.24 411.84 
-L 1009.44 411.84 
-" clip-path="url(#p5effc1686d)" style="fill: none; stroke: #d5d9cb; stroke-width: 1.2; stroke-linecap: square"/>
-   </g>
-   <g id="line2d_2">
-    <path d="M 582.84 388.08 
-L 582.84 433.44 
-" clip-path="url(#p5effc1686d)" style="fill: none; stroke: #20312a; stroke-width: 1.4; stroke-linecap: square"/>
-   </g>
-   <g id="line2d_3">
-    <path d="M 407.948798 411.84 
-L 972.981911 411.84 
-" clip-path="url(#p5effc1686d)" style="fill: none; stroke: #32664f; stroke-width: 5; stroke-linecap: round"/>
-   </g>
-   <g id="line2d_4">
-    <path d="M 690.465355 411.84 
-" clip-path="url(#p5effc1686d)" style="fill: none; stroke: #32664f; stroke-width: 1.5; stroke-linecap: square"/>
-    <defs>
-     <path id="mc555fcf92c" d="M 0 5 
-C 1.326016 5 2.597899 4.473168 3.535534 3.535534 
-C 4.473168 2.597899 5 1.326016 5 0 
-C 5 -1.326016 4.473168 -2.597899 3.535534 -3.535534 
-C 2.597899 -4.473168 1.326016 -5 0 -5 
-C -1.326016 -5 -2.597899 -4.473168 -3.535534 -3.535534 
-C -4.473168 -2.597899 -5 -1.326016 -5 0 
-C -5 1.326016 -4.473168 2.597899 -3.535534 3.535534 
-C -2.597899 4.473168 -1.326016 5 0 5 
+   <g id="patch_6">
+    <path d="M 471.6 152.64 
+L 680.4 152.64 
+L 680.4 332.64 
+L 471.6 332.64 
 z
-" style="stroke: #32664f"/>
-    </defs>
-    <g clip-path="url(#p5effc1686d)">
-     <use xlink:href="#mc555fcf92c" x="690.465355" y="411.84" style="fill: #32664f; stroke: #32664f"/>
-    </g>
+" clip-path="url(#pe76839d80f)" style="fill: #f6dda1"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 687.6 144.36 
+L 896.4 144.36 
+L 896.4 324.36 
+L 687.6 324.36 
+z
+" clip-path="url(#pe76839d80f)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 903.6 136.08 
+L 1112.4 136.08 
+L 1112.4 316.08 
+L 903.6 316.08 
+z
+" clip-path="url(#pe76839d80f)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 146.16 359.28 
+L 357.84 359.28 
+L 357.84 421.92 
+L 146.16 421.92 
+z
+" clip-path="url(#pe76839d80f)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 362.16 359.28 
+L 573.84 359.28 
+L 573.84 421.92 
+L 362.16 421.92 
+z
+" clip-path="url(#pe76839d80f)" style="fill: #ebeae4"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 578.16 359.28 
+L 789.84 359.28 
+L 789.84 421.92 
+L 578.16 421.92 
+z
+" clip-path="url(#pe76839d80f)" style="fill: #ebeae4"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 794.16 359.28 
+L 1005.84 359.28 
+L 1005.84 421.92 
+L 794.16 421.92 
+z
+" clip-path="url(#pe76839d80f)" style="fill: #ebeae4"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 39.6 440.64 
+L 1112.4 440.64 
+L 1112.4 511.2 
+L 39.6 511.2 
+z
+" clip-path="url(#pe76839d80f)" style="fill: #20312a"/>
    </g>
    <g id="text_1">
     <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #ffffff" x="37.44" y="27" transform="rotate(-0 37.44 27)">WHERE WILL IT TRAVEL?</text>
@@ -118,57 +147,124 @@ z
     <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #d9e4db" x="1089.36" y="27" transform="rotate(-0 1089.36 27)">Q6</text>
    </g>
    <g id="text_8">
-    <text style="font-weight: 700; font-size: 30px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="37.44" y="92.100937" transform="rotate(-0 37.44 92.100937)">Is more complexity worth it? Not confirmed</text>
+    <text style="font-weight: 700; font-size: 30px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="37.44" y="92.100937" transform="rotate(-0 37.44 92.100937)">Most of the gain comes early; more complexity not confirmed</text>
    </g>
    <g id="text_9">
-    <text style="font-size: 19px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #32664f" x="39.6" y="132.12" transform="rotate(-0 39.6 132.12)">Same 11 inputs · 453 evaluation titles</text>
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #32664f" x="39.6" y="127.08" transform="rotate(-0 39.6 127.08)">Hits per 10 recommended markets · 453 titles</text>
    </g>
    <g id="text_10">
-    <text style="font-weight: 700; font-size: 21px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="57.6" y="189.72" transform="rotate(-0 57.6 189.72)">M3  Logistic regression</text>
+    <text style="font-weight: 700; font-size: 22px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="51.12" y="204.84" transform="rotate(-0 51.12 204.84)">M0</text>
    </g>
    <g id="text_11">
-    <text style="font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="57.6" y="232.2" transform="rotate(-0 57.6 232.2)">12 fitted coefficients</text>
+    <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #20312a" x="236.16" y="204.84" transform="rotate(-0 236.16 204.84)">4.45</text>
    </g>
    <g id="text_12">
-    <text style="font-weight: 700; font-size: 19px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #20312a" x="549.36" y="191.16" transform="rotate(-0 549.36 191.16)">6.23 hits</text>
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="51.12" y="242.815" transform="rotate(-0 51.12 242.815)">Market averages only</text>
    </g>
    <g id="text_13">
-    <text style="font-weight: 700; font-size: 21px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="602.64" y="189.72" transform="rotate(-0 602.64 189.72)">ANN  Neural networks</text>
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="51.12" y="330.84" transform="rotate(-0 51.12 330.84)">Not adopted</text>
    </g>
    <g id="text_14">
-    <text style="font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="602.64" y="232.2" transform="rotate(-0 602.64 232.2)">5 networks averaged × 209 parameters each</text>
+    <text style="font-weight: 700; font-size: 22px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="267.12" y="196.56" transform="rotate(-0 267.12 196.56)">M1</text>
    </g>
    <g id="text_15">
-    <text style="font-weight: 700; font-size: 19px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #20312a" x="1094.4" y="191.16" transform="rotate(-0 1094.4 191.16)">6.25 hits</text>
+    <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #20312a" x="452.16" y="196.56" transform="rotate(-0 452.16 196.56)">6.13</text>
    </g>
    <g id="text_16">
-    <text style="font-weight: 700; font-size: 21px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="39.6" y="317.88" transform="rotate(-0 39.6 317.88)">ANN − M3 · paired difference in hits per 10 markets</text>
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #20312a" transform="translate(267.12 234.535)">+ language, country,</text>
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #20312a" transform="translate(267.12 253.415)">region history</text>
    </g>
    <g id="text_17">
-    <text style="font-size: 19px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="39.6" y="354.6" transform="rotate(-0 39.6 354.6)">+0.02 hits  ·  95% interval [−0.03, +0.06]</text>
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="267.12" y="322.56" transform="rotate(-0 267.12 322.56)">Simpler alternative</text>
    </g>
    <g id="text_18">
-    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #20312a" x="156.24" y="453.24" transform="rotate(-0 156.24 453.24)">−0.07</text>
+    <text style="font-weight: 700; font-size: 22px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="483.12" y="188.28" transform="rotate(-0 483.12 188.28)">M2</text>
    </g>
    <g id="text_19">
-    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #20312a" x="582.84" y="453.24" transform="rotate(-0 582.84 453.24)">0</text>
+    <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #20312a" x="668.16" y="188.28" transform="rotate(-0 668.16 188.28)">6.19</text>
    </g>
    <g id="text_20">
-    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #20312a" x="1009.44" y="453.24" transform="rotate(-0 1009.44 453.24)">+0.07</text>
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #20312a" transform="translate(483.12 226.255)">+ genre, episodes</text>
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #20312a" transform="translate(483.12 245.74375)">(known before release)</text>
    </g>
    <g id="text_21">
-    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="39.6" y="500.04" transform="rotate(-0 39.6 500.04)">With vs without synopsis: −0.01 hits; interval includes zero.</text>
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #32664f" x="483.12" y="314.28" transform="rotate(-0 483.12 314.28)">Recommended default</text>
    </g>
    <g id="text_22">
-    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="39.6" y="533.88" transform="rotate(-0 39.6 533.88)">Both groups: M2 vs M0 · US English +1.1 hits; other titles +2.0. No between-group test.</text>
+    <text style="font-weight: 700; font-size: 22px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="699.12" y="180" transform="rotate(-0 699.12 180)">M3</text>
    </g>
    <g id="text_23">
-    <text style="font-weight: 700; font-size: 19px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #32664f" x="39.6" y="594.36" transform="rotate(-0 39.6 594.36)">No added value confirmed, so we keep the list that is easier to explain.</text>
+    <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #20312a" x="884.16" y="180" transform="rotate(-0 884.16 180)">6.23</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #20312a" transform="translate(699.12 217.975)">+ comparables</text>
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #20312a" transform="translate(699.12 236.855)">(synopsis embeddings,</text>
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #20312a" transform="translate(699.12 255.735)">similarity search)</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="699.12" y="306" transform="rotate(-0 699.12 306)">On hold</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="915.12" y="171.72" transform="rotate(-0 915.12 171.72)">ANN</text>
+   </g>
+   <g id="text_27">
+    <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #20312a" x="1100.16" y="171.72" transform="rotate(-0 1100.16 171.72)">6.25</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #20312a" transform="translate(915.12 209.695)">Same 11 inputs as M3 ·</text>
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #20312a" transform="translate(915.12 230.125)">5 networks ×</text>
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #20312a" transform="translate(915.12 247.31375)">209 parameters</text>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="915.12" y="297.72" transform="rotate(-0 915.12 297.72)">On hold</text>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #32664f" x="252" y="382.68" transform="rotate(-0 252 382.68)">M0 → M1  +1.69 hits</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #32664f" x="252" y="409.32" transform="rotate(-0 252 409.32)">95% CI [1.45, 1.93]</text>
+   </g>
+   <g id="text_32">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="468" y="382.68" transform="rotate(-0 468 382.68)">M1 → M2  +0.06 hits</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="468" y="409.32" transform="rotate(-0 468 409.32)">95% CI [−0.01, +0.13]</text>
+   </g>
+   <g id="text_34">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="684" y="382.68" transform="rotate(-0 684 382.68)">M2 → M3  +0.04 hits</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="684" y="409.32" transform="rotate(-0 684 409.32)">95% CI [0.00, 0.09]</text>
+   </g>
+   <g id="text_36">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="900" y="382.68" transform="rotate(-0 900 382.68)">M3 → ANN  +0.02 hits</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="900" y="409.32" transform="rotate(-0 900 409.32)">95% CI [−0.03, +0.06]</text>
+   </g>
+   <g id="text_38">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(57.6 469.871719)">M2 reaches 99% of ANN's hits (6.19 vs 6.25) without</text>
+    <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(57.6 490.356562)">synopsis embeddings, comparable search or neural networks.</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="39.6" y="538.2" transform="rotate(-0 39.6 538.2)">M2 is not shown to beat M1.</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="590.4" y="538.2" transform="rotate(-0 590.4 538.2)">ANN − M2 not tested separately.</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="39.6" y="565.56" transform="rotate(-0 39.6 565.56)">M3 without synopsis (M3a) 6.24; M3 − M3a −0.01 [−0.04, +0.03].</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="590.4" y="565.56" transform="rotate(-0 590.4 565.56)">M3: 12 coefficients; ANN: 1,045 parameters in total</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="39.6" y="600.12" transform="rotate(-0 39.6 600.12)">Both groups: M2 vs M0 · US English +1.1 hits; other titles +2.0. No between-group test.</text>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="p5effc1686d">
+  <clipPath id="pe76839d80f">
    <rect x="0" y="0" width="1152" height="648"/>
   </clipPath>
  </defs>

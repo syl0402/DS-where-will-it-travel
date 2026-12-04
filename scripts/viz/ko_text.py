@@ -188,6 +188,33 @@ EXACT.update(REGION_CODES)
 EXACT.update(TITLES)
 EXACT.update(GENRES)
 
+EXACT.update({  # slides 10, 11 and 14 after the model-choice revision
+    "Most of the gain comes early; more complexity not confirmed": "개선은 대부분 앞 단계에서, 더 복잡한 모델의 이득은 확인되지 않음",
+    "Hits per 10 recommended markets · 453 titles": "추천 10곳당 적중 수 · 453편",
+    "Market averages only": "시장 평균만",
+    "+ language, country,\nregion history": "+ 언어·제작국·\n지역 이력",
+    "+ genre, episodes\n(known before release)": "+ 장르·회차 수\n(공개 전에 아는 정보)",
+    "+ comparables\n(synopsis embeddings,\nsimilarity search)": "+ 유사작\n(줄거리 임베딩,\n유사작 탐색)",
+    "Same 11 inputs as M3 ·\n5 networks ×\n209 parameters": "M3와 같은 입력 11개 ·\n신경망 5개 ×\n파라미터 209개",
+    "Not adopted": "채택 안 함", "Simpler alternative": "더 단순한 대안",
+    "Recommended default": "기본 권장", "On hold": "보류",
+    "M2  Recommended default": "M2  기본 권장",
+    "· same order for every title": "· 작품 특성과 무관한 순서",
+    "M0 order is shared within a quarter, before exclusions and tie-breaking.": "M0 순서는 같은 분기 작품이 공유(시장 제외·동점 처리 전).",
+    "Pre-set rule: M3 only if it beats M2; otherwise M2.\nInterval includes 0 → M2.": "미리 정한 규칙: M3가 M2보다 나을 때만 M3, 아니면 M2.\n구간이 0을 포함 → M2.",
+    "M2 reaches 99% of ANN's hits (6.19 vs 6.25) without\nsynopsis embeddings, comparable search or neural networks.":
+        "M2는 줄거리 임베딩, 유사작 탐색, 신경망 없이\nANN 적중의 99%에 도달합니다 (6.19 대 6.25).",
+    "M2 is not shown to beat M1.": "M2가 M1보다 낫다고 확인하지 못함.",
+    "ANN − M2 not tested separately.": "ANN − M2는 따로 검정하지 않음.",
+    "M3 without synopsis (M3a) 6.24; M3 − M3a −0.01 [−0.04, +0.03].": "줄거리를 뺀 M3(M3a) 6.24곳, M3 − M3a −0.01 [−0.04, +0.03].",
+    "M3: 12 coefficients; ANN: 1,045 parameters in total": "M3 계수 12개, ANN 파라미터 모두 1,045개",
+    "Default: M2 list · If simplicity matters most: M1 ·\nOn hold: comparables, synopsis embeddings, neural networks (gain not confirmed)":
+        "기본: M2 목록 · 단순함이 가장 중요하면: M1 ·\n보류: 유사작, 줄거리 임베딩, 신경망 (이득 확인 안 됨)",
+    "Start with language, country and genre history before adding complex AI.": "복잡한 AI를 들이기 전에 언어·제작국·장르 이력부터 쓴다.",
+    "Availability and promotion unobserved; the pre-set rule was applied to evaluation-period results, so performance may be slightly optimistic.":
+        "제공 여부와 홍보는 관측하지 못했고, 미리 정한 규칙을 평가 기간 결과로 적용해 성과가 다소 낙관적일 수 있음.",
+})
+
 _names = "|".join(sorted(map(re.escape, MARKETS), key=len, reverse=True))
 _langs = "|".join(sorted(map(re.escape, LANGUAGES), key=len, reverse=True))
 _genres = "|".join(sorted(map(re.escape, GENRES), key=len, reverse=True))
@@ -237,6 +264,6 @@ RULES = [  # applied in order to strings without an exact match
     (r"^(%s)(  ·  n=\d+)$" % _langs, lambda m: LANGUAGES[m[1]] + m[2]),
     (r"^(%s) (\d+%%)" % _langs, lambda m: f"{LANGUAGES[m[1]]} {m[2]}"),
     (r"(%s)" % _genres, lambda m: GENRES[m[1]]),
-    (r"95% interval", "95% 구간"),
+    (r"95% interval", "95% 구간"), (r"^95% CI ", "95% 구간 "),
     (r"([+−]?\d+\.\d+) hits", r"\1곳"),
 ]

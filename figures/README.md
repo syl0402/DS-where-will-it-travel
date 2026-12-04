@@ -81,12 +81,12 @@ RQ1 포스터 사례: Celebrity (rq1_poster_case.csv, 규칙으로 선정). 같�
 | 7 | `r_07_rq1_association` | `rq1_groups`, `sample_timeline` | 묶음별 상관 차이와 기술적 구간 및 표본 흐름을 표시한다. |
 | 8 | `r_08_tangerines_indonesia` | `lead_evidence`, `lead_ranks`, `market_names` | 인도네시아 순위 86→3→1과 그때 사용한 이력 정보를 단계별로 읽는다. 유사작 이력은 참고이며 실제 진입은 공개하지 않는다. |
 | 9 | `r_09_tangerines_rank_changes` | `lead_ranks`, `market_names` | 상위 10곳 목록에서 바뀐 시장 수는 10→1→0이다. 선은 목록에 남은 시장의 순위 이동을 나타낸다. |
-| 10 | `r_10_hits_per_ten` | `rq2_metrics`, `rq2_diffs`, `results.json` | 평가 작품 453편의 평균 적중 수와 M2−M0의 짝지은 비교를 강조하고, M3−M2의 구간을 0선과 함께 제시한다. |
-| 11 | `r_11_paired_model_complexity` | `model_complexity`, `rq2_metrics`, `rq2_diffs`, `rq3_groups`, `results.json` | 같은 입력을 쓴 ANN과 M3의 짝지은 적중 차이를 제시한다. 평가 작품은 453편이며 구간은 0을 포함한다. |
+| 10 | `r_10_hits_per_ten` | `rq2_metrics`, `rq2_diffs`, `results.json` | 평가 작품 453편에서 기본 목록 M0와 권고 기본값 M2를 비교한다. M3−M2 구간이 0을 포함하므로 사전 규칙에 따라 M2를 유지한다. |
+| 11 | `r_11_paired_model_complexity` | `model_complexity`, `rq2_metrics`, `rq2_diffs`, `rq3_groups`, `results.json` | 평가 작품 453편의 복잡도 계단에서 M0→M1의 짝지은 차이가 가장 크다. M2의 평균 적중은 ANN의 약 99%이며 이후 단계의 구간은 0을 포함한다. |
 | 12a | `r_12a_tangerines_card` | `lead_titles`, `lead_ranks`, `lead_comparables`, `market_names`, TMDB 포스터 | M2 검토 목록과 참고 작품을 소개한다. 작품의 진입과 적중은 공개하지 않는다. |
 | 12b | `r_12b_tangerines_reveal` | 12a 원본 및 `rq2_hits_distribution`, `results.json` | 같은 위치에서 M0 1/10, M2 10/10을 공개한다. 친숙함으로 고른 사례임을 밝히고 전체 453편의 적중 분포를 병기한다. |
 | 13 | `r_13_rule_selected_cases` | `case_compare`, `case_titles`, `lead_titles`, `results.json`, TMDB 포스터 | 규칙 선정 세 작품의 M0→M2 적중을 비교하고 친숙한 대표작은 다른 표식으로 구분한다. |
-| 14 | `r_14_review_workflow` | `lead_ranks`, `lead_comparables`, `market_names`, `slide_copy.md` | 첫 장의 네 질문에 답하고 검토 목록의 활용 순서를 제안한다. |
+| 14 | `r_14_review_workflow` | `lead_ranks`, `lead_comparables`, `market_names`, `slide_copy.md` | 네 질문과 활용 순서에 기본 M2·단순한 대안 M1·추가 복잡도 보류를 연결한다. 제공 여부·홍보 미관측과 평가 기간에 판정 규칙을 적용한 한계를 명시한다. |
 | A1 | `r_A1_tangerines_full_card` | 12b 원본 및 `lead_evidence` | 상세 이력과 참고 작품 정보를 보여 준다. M2가 쓰는 이력값과 M3 순위·유사작 이력 참고값을 구분한다. |
 | A2 | `r_A2_cashero_full_card` | `case_titles`, `case_ranks`, `case_evidence`, `case_comparables`, `market_names`, `rq2_hits_distribution`, `results.json`, TMDB 포스터 | 121편 중 50% 위치 작품의 상세 카드. |
 | A3 | `r_A3_the_royals_full_card` | A2와 같은 원본 | 121편 중 75% 위치 작품의 상세 카드. |

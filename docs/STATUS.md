@@ -17,7 +17,7 @@
 - 포스터 경로 1,147/1,149편. sentence-transformers 5.7.0 설치 완료, 기존 패키지 버전 변화 없음
 
 ## 시각화 작업 상태 (Codex는 🟢만 작업)
-🟢 10·11·14장 수정 (2026-12-04): 모델별 판단(M0 미채택 / M1 대안 / M2 기본 / M3·M3a·ANN 보류), 11장 복잡도 계단, 14장 권고 띠·시사점·한계. 문구는 ../team_guide/slide_copy.md 10·11·14행. 끝나면 Claude가 한국어판·PDF를 다시 만듦
+✅ 10·11·14장 수정 (2026-12-04, Codex 제작, Claude 검토·한국어판·PDF 재생성 완료): 모델별 판단(M0 미채택 / M1 대안 / M2 기본 / M3·M3a·ANN 보류), 11장 복잡도 계단, 14장 권고 띠·시사점·한계. 문구는 ../team_guide/slide_copy.md 10·11·14행.
 ✅ 최종 그림 1~14장(12a·12b)과 부록 A1~A4, figures/final (2026-12-04 검토 완료)
 ✅ 슬라이드 PDF 조립: slides/where_will_it_travel.pdf (19쪽 = 본편 15 + 부록 4, 16:9, 무손실, scripts/s6_pdf.py). 대본은 PDF에 없고 ../team_guide/slide_copy.md에 있음
 ✅ 한국어판 PDF: slides/where_will_it_travel_ko.pdf (같은 19쪽, figures/final_ko, scripts/viz/ko_slides.py). 영어 그림을 고치면 ko_slides.py → s6_pdf.py --ko 순서로 다시 만듦

@@ -25,8 +25,8 @@ L.style.FIG = L.style.ROOT / "figures" / "final_ko"
 L.style.FIG.mkdir(exist_ok=True)
 
 # English words allowed to stay: names, model labels, sources and non-Korean title names
-KEEP = re.compile(r"\b(M\d|ANN|TMDB|Top|Netflix|Technology|Blog|K-pop|WHERE|WILL|IT|TRAVEL|L|G|T|n|Q\d|"
-                  r"Feels|Like|Ishq|Guns|Gulaabs|Maamla|Legal|Hai|Feedback|Hold|Tight|Hound's|Hill)\b")
+KEEP = re.compile(r"(?<![A-Za-z])(M\d|ANN|AI|TMDB|Top|Netflix|Technology|Blog|K-pop|WHERE|WILL|IT|TRAVEL|L|G|T|n|Q\d|"
+                  r"Feels|Like|Ishq|Guns|Gulaabs|Maamla|Legal|Hai|Feedback|Hold|Tight|Hound's|Hill)(?![A-Za-z])")
 MAX_RATIO = 1.04
 _orig_text = matplotlib.axes.Axes.text
 _pairs, problems, wider = [], [], []
