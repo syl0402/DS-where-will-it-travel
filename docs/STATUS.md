@@ -41,6 +41,6 @@
 | 데이터 / 누락 변수 / 선행연구 | data_dictionary.md / omitted_variables.md / literature.md |
 | 수업 | course_guidelines.md, course_topics.md |
 | 코드 | ../scripts/wt_core.py, s0_check.py |
-✅ Project Brief (2026-12-04): report/Project Brief.pdf (4쪽, 강의식 기법 카드, 사용자 승인; 2026-12-04 최종 개정: 세로형 모형 도식 b04, 모델 종합 판단표, 같은 결론 흐름). 만드는 법: report/build_project_brief.py → report/to_pdf.ps1 -Name project_brief
+✅ Project Brief (2026-12-04): report/Project Brief.pdf (4쪽, 강의식 기법 카드, 사용자 승인; 2026-12-04 최종 개정: 세로형 모형 도식 b04, 모델 종합 판단표, 같은 결론 흐름). 만드는 법: report/build_project_brief.py → report/to_pdf.ps1 -Name project_brief → 나온 project_brief.pdf를 "Project Brief.pdf"로 이름 변경(중복 파일 두지 않음)
 ✅ 발표 자료 M1 우선 반영 (2026-12-04): 슬라이드 10·11·14(영·한), slide_copy.md 대본 10·11·14, presentation_guide.md Q&A
 ✅ 보조 p값 (2026-12-04): scripts/s9_pvalues.py → results.json supplementary_pvalues (짝지은 t-검정, 확인용 부호 뒤집기). 간결판 표 7·8·5.4절, 상세판 표 15·16·5.5절, Project Brief ⑥·비교표, method_rationale, 가이드 Q&A에 반영. 사전 규칙 불변
