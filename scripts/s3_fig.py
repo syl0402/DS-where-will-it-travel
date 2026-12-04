@@ -18,5 +18,5 @@ for c, col, lab in [("train_loss", v.SUPPORT, "Training (2022, 253 titles)"), ("
     ax.plot(g.mean(), color=col, lw=2, label=lab)
 ax.set(xlabel="Epoch (fixed at 30; band = range over 5 seeds)", ylabel="Log loss")
 ax.legend(frameon=False)
-ax.set_title(f"Validation loss is lowest at epoch {R['ann_curve']['best_valid_epoch']} and then flat or rising", fontsize=14)
+ax.set_title(f"Validation loss levels off near {R['ann_curve']['epoch30']['valid_loss']:.2f} while training loss keeps falling", fontsize=13)
 fig.savefig(w.ROOT / "figures/analysis/ann_curve.png")
