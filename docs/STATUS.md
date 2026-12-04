@@ -17,7 +17,7 @@
 - 포스터 경로 1,147/1,149편. sentence-transformers 5.7.0 설치 완료, 기존 패키지 버전 변화 없음
 
 ## 시각화 작업 상태 (Codex는 🟢만 작업)
-🟢 최종 그림과 카드 (4~13장). 순서: 카드 3장 → 9·10·11·12장 → 4~8장. 지침 ../figures/README.md, 문구 ../team_guide/slide_copy.md
+🟢 최종 그림과 카드 (1~14장). 순서: 12장 폭싹 카드 → 8·9·10·11장 → 13·14장 → 1~7장 → 부록(Cashero 카드). 지침 ../figures/README.md, 문구 ../team_guide/slide_copy.md
 🟡 HTML(선택), 슬라이드 파일 (그림 확인 뒤)
 
 ## 발표 메시지

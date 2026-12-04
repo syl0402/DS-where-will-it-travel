@@ -3,7 +3,7 @@
 
 ## Codex 지침
 - **담당자의 여섯 질문(Q1~Q6)이 이야기의 축이다**(team_guide/presentation_guide.md). 모든 장 위쪽에 같은 모양의 작은 질문 띠를 두고, 제목은 기법 이름이 아니라 담당자의 질문이나 답으로 쓴다. 화면 문구는 team_guide/slide_copy.md(최신). 모델에는 쉬운 이름을 붙인다: M0 Base list, M1 + Language & country, M2 + Genre, M3 + Comparables
-- 이야기 순서와 장별 그림은 docs/project_plan.md 9절. **한 대표 작품이 도입부(결과 숨김) → M0~M3 순위 변화 → 카드(결과 공개)로 이어진다.** 사례 3편과 EDA·RQ1 사례를 바꾸지 않는다
+- 이야기 순서와 장별 그림은 docs/project_plan.md 9절. 장 번호와 문구가 다르면 slide_copy.md가 우선. **발표를 이끄는 작품은 폭싹 속았수다(When Life Gives You Tangerines, lead_*.csv)**: 1장(결과 숨김) → 8장(인도네시아 한 칸) → 9장(순위 변화, 적중 숨김) → 12장 카드(결과 공개) → 14장. 규칙으로 고른 3편(case_*.csv)과 EDA·RQ1 사례는 바꾸지 않으며 13장 비교 그림과 부록에서 쓴다. 12장에는 "Chosen for familiarity; an illustration, not evidence"를 적는다
 - 카드: 9-2절의 구역을 모두 넣는다. 확률·신뢰도 표시 금지, 순위로 표시. 유사도는 "얼마나 닮았나"로만 쓴다
 - RQ2 그림은 "10곳 중 몇 곳"으로 쓰고 무작위와 상한을 함께 그린다. 시장 10칸 도식 포함
 - 포스터는 TMDB 출처를 적고, 없으면 제목 상자로 대신한다
@@ -14,7 +14,9 @@
 - 11장: model_complexity.csv로 같은 입력의 **M3(계수 12개)와 ANN(신경망당 209개 × 5개 평균 = 1,045개)**을 먼저 비교한다. M0는 '적합한 모형 계수 0개'(이력 계산은 필요). 가로축은 순서형이며 막대 높이만으로 우열을 말하지 않는다. 정확한 비교는 rq2_diffs의 짝지은 구간
 - HTML은 선택이며 같은 3편만, 오프라인 단일 파일
 
-- 8장은 Cashero–태국 한 칸을 단계별로(case_evidence, case_ranks). 높은 값이 순위의 원인이라고 쓰지 않는다
+- 13장은 카드 두 장이 아니라 **한 장짜리 비교 그림**(case_compare.csv): 규칙으로 고른 세 작품의 M0 → M2 적중을 점과 선으로, 포스터와 25/50/75% position, 가능한 최대 10. Tangerines는 다른 모양(familiar lead)으로 구분하고 121편·10~60곳 조건을 작은 글로 적는다
+- 14장: 1장의 질문 4개와 답을 같은 순서로 두고 4단계 활용 순서 도식을 함께
+- 8장은 Tangerines–인도네시아 한 칸을 단계별로(lead_evidence, lead_ranks). 유사작 72%는 M3 참고값. 높은 값이 순위의 원인이라고 쓰지 않는다
 - 시장은 market_names.csv의 이름으로 쓴다. CSV는 `keep_default_na=False`로 읽는다
 
 ## Claude가 준비한 자료 (figures/data, 완료)
@@ -24,9 +26,11 @@
 | eda_entry_counts / eda_contrast_pair | 시장 수 구간, n / 두 작품, 시장, 진입 | 5 |
 | rq1_poster_case | 대상, 방식(G, G+T), 순위, 제목, 장르, 줄거리, 포스터, 시장 | 6 |
 | rq1_groups | 묶음, n, 제외 편수, 방식, 차이, 구간 | 7 |
-| case_titles | 역할(50/75/25), tmdb_id, 제목, 언어, 장르, 줄거리, 포스터, P@10, 상한 | 1, 12, 13 |
-| case_ranks | 작품, 시장, 지역, M0~M3 순위, 실제 진입 | 9, 12, 13 |
-| case_comparables / case_evidence | 유사작 3편, L·G·T, 시장별 진입 / 시장별 이력 값, 채택 규칙 사용 여부 | 12, 13 |
+| **lead_titles / lead_ranks / lead_evidence / lead_comparables** | 발표를 이끄는 작품. case_*와 같은 형식(scripts/s5_lead.py) | 1, 12 / 8, 9, 12 / 8, 12 / 12 |
+| case_compare | 작품, 선정 방법, 포스터, 진입 수, 적중 M0·M2 | 13 |
+| case_titles | 역할(50/75/25), tmdb_id, 제목, 언어, 장르, 줄거리, 포스터, P@10, 상한 | 13, 부록 |
+| case_ranks | 작품, 시장, 지역, M0~M3 순위, 실제 진입 | 부록 |
+| case_comparables / case_evidence | 유사작 3편, L·G·T, 시장별 진입 / 시장별 이력 값, 채택 규칙 사용 여부 | 부록 |
 | rq2_metrics / rq2_diffs | 모형, P@10, 구간, 무작위, 상한 / 비교, 차이, 구간, n | 10, 11 |
 | model_complexity / rq2_hits_distribution | 모형, 입력 수, 추정한 값의 수, 적중, 구간 / 적중 수별 편수 | 11, 12 |
 | market_names / sample_timeline | 시장 코드, 이름, 지역 / 집합, 기간, 편수 | 8~13 / 3 |
@@ -50,10 +54,10 @@
 | rq2_hits | 10곳 중 무작위 3.69, M0 4.45, M1 6.13, **M2 6.19(채택)**, M3 6.23, M3a 6.24, ANN 6.25, 상한 7.17 | M1 이후의 막대는 거의 같다. 막대의 구간이 겹치는 것으로 차이를 판단하지 말고 rq2_diffs의 짝지은 구간을 본다 |
 | rq2_hits_distribution (scripts/s5_hits.py) | M2 적중 평균 6.2, 중앙값 8, 10곳 모두 197편(43%), 0곳 90편(이 중 74편은 해외 미진입) | 분포가 양 끝에 몰림. 세 사례(8, 10, 10)는 모두 평균보다 높다. 상한에 도달한 작품 308편에는 해외 미진입 74편이 들어 있다 |
 | rq2_diffs | 주 비교 M3−M2 +0.4%p [0.0, 0.9] | 하한이 정확히 0이라 규칙상 "추가 가치를 확인하지 못함". 1%p 미만이라 하한과 관계없이 규칙은 M2. 두 칸의 축 눈금이 다르다 |
-| case_lead_ranks | Cashero의 상위 10곳 중 바뀐 시장은 10→1→0곳, 순서는 움직임(태국 6위→1위) | 필수 모형 설명 그림(9장). **적중은 표시하지 않고 12장에서 공개.** M3는 참고 |
+| case_lead_ranks | Cashero의 상위 10곳 중 바뀐 시장은 10→1→0곳, 순서는 움직임(태국 6위→1위) | 부록(Cashero). 발표 9장의 필수 모형 설명 그림은 lead_ranks로 그린다(바뀐 시장 10→1→0, **적중은 숨기고 12장에서 공개**) |
 | rq3_groups | M2−M0은 네 집단 모두 양(+) | 집단 간 차이는 검정하지 않음. '멂' 104편 중 103편이 미국 영어가 아님 |
 
-사례: 대표 Cashero(한국), 잘 맞은 예 The Royals(인도), 덜 맞은 예 Heweliusz(폴란드). **대표와 잘 맞은 예가 모두 10/10**이라 12·13장에서 동점이 많았다고 밝힌다. 사례 선정 기준 M2, 표시 순위 기준 M2, M3는 참고. 121편 중 선정. 포스터 figures/posters/{tmdb_id}.jpg (TMDB 출처 표기).
+규칙 사례: 50% 위치 Cashero(한국), 잘 맞은 예 The Royals(인도), 덜 맞은 예 Heweliusz(폴란드). **대표와 잘 맞은 예가 모두 10/10**이라 13장에서 동점이 많았다고 밝힌다. 사례 선정 기준 M2, 표시 순위 기준 M2, M3는 참고. 121편 중 선정. 포스터 figures/posters/{tmdb_id}.jpg (TMDB 출처 표기).
 
 부록 ann_curve (scripts/s3_fig.py): 선택된 ANN의 학습 손실은 30 epoch까지 줄지만 검증 손실은 0.49 부근에서 평평해진다(최저 24 epoch 0.487, 30 epoch 0.490). 손실이 뚜렷하게 다시 오르지는 않는다. 두 곡선의 간격에는 연도별 진입률 차이(2022년 20.8%, 2023년 28.9%)도 섞여 있어 전부 과적합이라 읽지 않는다. 숫자는 figures/data/ann_curves.csv.
 

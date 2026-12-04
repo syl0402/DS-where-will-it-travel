@@ -32,6 +32,8 @@ data/processed/embeddings.parquet: tmdb_id, text_sha256, e0~e383 (정규화, 202
 
 data/processed/posters.parquet: TMDB 포스터 경로(표시용). models.joblib: 재학습한 모형(main 502편, sens 541편), 해시는 results.json의 rq2_selection.
 
+figures/data/lead_*.csv, case_compare.csv: 발표 대표작(폭싹 속았수다) 자료. scripts/s5_lead.py가 고정 모형으로 만들며 저장된 적중과 일치할 때만 저장. results.json talk_lead.
+
 ## 알려진 오류: 잔망루피 제작국 (2026-12-04 확인, 수정하지 않음)
 tmdb 306662 Zanmang Loopy, 2025-11-25 공개. TMDB 제작국이 KP(북한)이나 언어가 한국어이고 한국 캐릭터라 KR의 오류로 판단(공식 문서 대조는 하지 않음). 주 표본 1,149편과 제공 "No" 포함 1,267편에서 KP는 이 한 편뿐.
 

@@ -7,7 +7,7 @@ import wt_core as w
 
 D = w.ROOT / "figures/posters"
 D.mkdir(exist_ok=True)
-L = [pd.read_csv(v.DATA / f"{n}.csv")[["tmdb_id", "poster_path"]] for n in ("case_titles", "case_comparables")]
+L = [pd.read_csv(v.DATA / f"{n}.csv")[["tmdb_id", "poster_path"]] for n in ("case_titles", "case_comparables", "lead_titles", "lead_comparables")]
 r = pd.read_csv(v.DATA / "rq1_poster_case.csv")
 L.append(r[r["rank"] <= 3][["tmdb_id", "poster_path"]])
 allp = pd.read_parquet(w.ROOT / "data/processed/posters.parquet")

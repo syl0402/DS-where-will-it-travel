@@ -835,5 +835,40 @@
    "networks_averaged": 5,
    "parameters_total": 1045
   }
- ]
+ ],
+ "talk_lead": {
+  "tmdb_id": 219246,
+  "name": "When Life Gives You Tangerines",
+  "decision_date": "2025-01-01",
+  "history_titles": 865,
+  "history_korean": 58,
+  "n_overseas": 42,
+  "hits": {
+   "M0": 1,
+   "M1": 10,
+   "M2": 10,
+   "M3": 10,
+   "M3a": 10,
+   "ANN": 10
+  },
+  "changed_top10": [
+   10,
+   1,
+   0
+  ],
+  "market": "ID",
+  "market_ranks": {
+   "M0": 86,
+   "M1": 3,
+   "M2": 1,
+   "M3": 1
+  },
+  "market_rates": {
+   "base": 0.1718931475029036,
+   "h_lang": 0.6961819958335638,
+   "h_origin": 0.6747610113463772,
+   "h_genre": 0.31780605812169654,
+   "h_comp": 0.7239643825009678
+  }
+ }
 }

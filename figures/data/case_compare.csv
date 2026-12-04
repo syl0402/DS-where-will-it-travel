@@ -1,0 +1,5 @@
+﻿role,selected_by,tmdb_id,name,origin,lang,genres,poster_file,n_overseas,ceiling_hits,hits_M0,hits_M2
+talk_lead,"familiarity, subject, business story (not by results)",219246,When Life Gives You Tangerines,KR,ko,Drama,posters/219246.jpg,42,10,1,10
+weak,rule: 25% position of 121 titles,217528,Heweliusz,PL,pl,Drama|Mystery,posters/217528.jpg,30,10,3,8
+lead,rule: 50% position of 121 titles,238458,Cashero,KR,ko,Action & Adventure|Drama,posters/238458.jpg,51,10,7,10
+good,rule: 75% position of 121 titles,261545,The Royals,IN,hi,Drama|Comedy,posters/261545.jpg,57,10,5,10
