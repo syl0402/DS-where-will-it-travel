@@ -1,8 +1,10 @@
 """Assemble the final slide PNGs into one PDF deck (lossless, 16:9).
 
 Order: slides 1-11, 12a, 12b, 13, 14, then appendix A1-A4.
-Run: .venv/Scripts/python -u -X utf8 scripts/s6_pdf.py
+Run: .venv/Scripts/python -u -X utf8 scripts/s6_pdf.py        (English deck)
+     .venv/Scripts/python -u -X utf8 scripts/s6_pdf.py --ko   (Korean copy from figures/final_ko)
 """
+import sys
 from pathlib import Path
 
 import matplotlib
@@ -13,8 +15,9 @@ from matplotlib.backends.backend_pdf import PdfPages
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
-SRC = ROOT / "figures" / "final"
-OUT = ROOT / "slides" / "where_will_it_travel.pdf"
+KO = "--ko" in sys.argv
+SRC = ROOT / "figures" / ("final_ko" if KO else "final")
+OUT = ROOT / "slides" / ("where_will_it_travel_ko.pdf" if KO else "where_will_it_travel.pdf")
 
 ORDER = [
     "r_01_tangerines_prerelease", "r_02_review_scope", "r_03_sample_timeline",

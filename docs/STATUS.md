@@ -19,6 +19,7 @@
 ## 시각화 작업 상태 (Codex는 🟢만 작업)
 ✅ 최종 그림 1~14장(12a·12b)과 부록 A1~A4, figures/final (2026-12-04 검토 완료)
 ✅ 슬라이드 PDF 조립: slides/where_will_it_travel.pdf (19쪽 = 본편 15 + 부록 4, 16:9, 무손실, scripts/s6_pdf.py). 대본은 PDF에 없고 ../team_guide/slide_copy.md에 있음
+✅ 한국어판 PDF: slides/where_will_it_travel_ko.pdf (같은 19쪽, figures/final_ko, scripts/viz/ko_slides.py). 영어 그림을 고치면 ko_slides.py → s6_pdf.py --ko 순서로 다시 만듦
 ⬜ 리허설 시간 측정(목표 약 17:30), 5단계 최종 검토·외부 검토
 
 ## 발표 메시지

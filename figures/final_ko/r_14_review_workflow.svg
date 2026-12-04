@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1152pt" height="648pt" viewBox="0 0 1152 648" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-04T13:32:48.015280</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 648 
+L 1152 648 
+L 1152 0 
+L 0 0 
+z
+" style="fill: #f8f6ef"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 0 0 
+L 1152 0 
+L 1152 44.64 
+L 0 44.64 
+z
+" clip-path="url(#pf9f3f8ee39)" style="fill: #20312a"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 856.8 8.64 
+L 1103.04 8.64 
+L 1103.04 36 
+L 856.8 36 
+z
+" clip-path="url(#pf9f3f8ee39)" style="fill: #f6dda1"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 39.6 128.16 
+L 1112.4 128.16 
+L 1112.4 180 
+L 39.6 180 
+z
+" clip-path="url(#pf9f3f8ee39)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 52.56 138.24 
+L 57.6 138.24 
+L 57.6 169.92 
+L 52.56 169.92 
+z
+" clip-path="url(#pf9f3f8ee39)" style="fill: #32664f"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 39.6 187.92 
+L 1112.4 187.92 
+L 1112.4 239.76 
+L 39.6 239.76 
+z
+" clip-path="url(#pf9f3f8ee39)" style="fill: #f0eee4"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 52.56 198 
+L 57.6 198 
+L 57.6 229.68 
+L 52.56 229.68 
+z
+" clip-path="url(#pf9f3f8ee39)" style="fill: #32664f"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 39.6 247.68 
+L 1112.4 247.68 
+L 1112.4 299.52 
+L 39.6 299.52 
+z
+" clip-path="url(#pf9f3f8ee39)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 52.56 257.76 
+L 57.6 257.76 
+L 57.6 289.44 
+L 52.56 289.44 
+z
+" clip-path="url(#pf9f3f8ee39)" style="fill: #32664f"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 39.6 307.44 
+L 1112.4 307.44 
+L 1112.4 359.28 
+L 39.6 359.28 
+z
+" clip-path="url(#pf9f3f8ee39)" style="fill: #f0eee4"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 52.56 317.52 
+L 57.6 317.52 
+L 57.6 349.2 
+L 52.56 349.2 
+z
+" clip-path="url(#pf9f3f8ee39)" style="fill: #32664f"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 39.6 413.28 
+L 292.32 413.28 
+L 292.32 521.28 
+L 39.6 521.28 
+z
+" clip-path="url(#pf9f3f8ee39)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 312.48 413.28 
+L 565.2 413.28 
+L 565.2 521.28 
+L 312.48 521.28 
+z
+" clip-path="url(#pf9f3f8ee39)" style="fill: #e8eee5"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 585.36 413.28 
+L 838.08 413.28 
+L 838.08 521.28 
+L 585.36 521.28 
+z
+" clip-path="url(#pf9f3f8ee39)" style="fill: #f6dda1"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 858.24 413.28 
+L 1110.96 413.28 
+L 1110.96 521.28 
+L 858.24 521.28 
+z
+" clip-path="url(#pf9f3f8ee39)" style="fill: #e8eee5"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start; fill: #ffffff" x="37.44" y="27" transform="rotate(-0 37.44 27)">WHERE WILL IT TRAVEL?</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 12px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #d9e4db" x="672.48" y="27" transform="rotate(-0 672.48 27)">Q1</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 12px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #d9e4db" x="712.8" y="27" transform="rotate(-0 712.8 27)">Q2</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 12px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #d9e4db" x="753.12" y="27" transform="rotate(-0 753.12 27)">Q3</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 12px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #d9e4db" x="793.44" y="27" transform="rotate(-0 793.44 27)">Q4</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 12px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #d9e4db" x="833.76" y="27" transform="rotate(-0 833.76 27)">Q5</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="866.16" y="27" transform="rotate(-0 866.16 27)">Q6  목록을 어떻게 쓸까?</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 30px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="37.44" y="95.431406" transform="rotate(-0 37.44 95.431406)">검토 목록을 만들고 쓰는 법</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="69.84" y="161.64" transform="rotate(-0 69.84 161.64)">어느 시장을 먼저 볼까?</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start; fill: #32664f" x="534.24" y="161.64" transform="rotate(-0 534.24 161.64)">인도네시아, 싱가포르, 홍콩… (10곳)</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="69.84" y="221.4" transform="rotate(-0 69.84 221.4)">가까운 나라 말고도 갈 만한 시장이 있을까?</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start; fill: #32664f" x="534.24" y="221.4" transform="rotate(-0 534.24 221.4)">카타르와 사우디아라비아가 목록에 있음</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="69.84" y="281.16" transform="rotate(-0 69.84 281.16)">어떤 과거 작품을 참고할까?</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start; fill: #32664f" x="534.24" y="281.16" transform="rotate(-0 534.24 281.16)">너의 시간 속으로, 이두나!, 연애대전 (참고용)</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="69.84" y="340.92" transform="rotate(-0 69.84 340.92)">어느 지역팀에 먼저 연락할까?</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start; fill: #32664f" x="534.24" y="340.92" transform="rotate(-0 534.24 340.92)">인도네시아 담당 지역팀</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 14px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start; fill: #32664f" x="39.6" y="398.52" transform="rotate(-0 39.6 398.52)">우리의 제안이며, 검증하지 않았습니다.</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #20312a" transform="translate(132.848516 462.946172)">M2 목록</text>
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #20312a" transform="translate(140.46 483.101797)">만들기</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #32664f" x="302.4" y="472.68" transform="rotate(-0 302.4 472.68)">→</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #20312a" transform="translate(393.351719 463.153359)">비슷한 작품</text>
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #20312a" transform="translate(404.84 483.101797)">살펴보기</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #32664f" x="575.28" y="472.68" transform="rotate(-0 575.28 472.68)">→</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #20312a" transform="translate(657.731719 453.123359)">지역팀과 함께</text>
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #20312a" transform="translate(650.294219 472.727813)">공개 여부, 더빙,</text>
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #20312a" transform="translate(657.731719 493.260625)">홍보 확인하기</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #32664f" x="848.16" y="472.68" transform="rotate(-0 848.16 472.68)">→</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #20312a" transform="translate(950.6 463.041797)">기록하고</text>
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #20312a" transform="translate(950.6 483.101797)">갱신하기</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 20px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start; fill: #20312a" x="39.6" y="572.76" transform="rotate(-0 39.6 572.76)">순서를 줄 뿐, 진출 여부를 정하지 않습니다.</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start; fill: #32664f" x="39.6" y="608.04" transform="rotate(-0 39.6 608.04)">수요가 낮아도, 공개되지 않아도 똑같이 0으로 나타납니다.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pf9f3f8ee39">
+   <rect x="0" y="0" width="1152" height="648"/>
+  </clipPath>
+ </defs>
+</svg>

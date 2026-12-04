@@ -63,6 +63,11 @@
 
 RQ1 포스터 사례: Celebrity (rq1_poster_case.csv, 규칙으로 선정). 같은 기간 작품의 사후 비교(Mask Girl은 Celebrity보다 늦게 공개)라고 표시하고, Mask Girl의 5위→1위를 강조. 슬라이드 7: 표본 흐름 502→327→234편, 전체 행에 +0.13 [0.11, 0.15]. poster_path는 TMDB 경로, 이미지는 posters/에 내려받는다(4단계). G 상위 3: Somebody, Daily Dose of Sunshine, Doona! / G+T 상위 3: Mask Girl, Doona!, Remarriage & Desires.
 
+## 한국어판 (figures/final_ko)
+- 팀 리허설·공유용 복사본. 파일 이름과 순서는 figures/final과 같고, 화면 문구만 한국어다.
+- 만드는 법: `scripts/viz/ko_slides.py`가 영어 그림 코드(lead/model/story_slides)를 그대로 실행하면서 그려지는 문구를 `scripts/viz/ko_text.py` 번역표로 바꾼다. 번역되지 않은 영어가 남으면 실패한다. 이어서 `scripts/s6_pdf.py --ko`.
+- 숫자는 영어판과 같은 자료에서 읽는다. 영어 그림을 고치면 한국어판도 다시 만든다. 새 문구를 넣으면 ko_text.py에도 추가한다.
+
 ## 최종 그림
 
 | 장 | 파일 (PNG + SVG) | 원본 | 메시지 |
